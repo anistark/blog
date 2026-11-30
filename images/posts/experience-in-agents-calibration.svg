@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">
+  <title>The calibration test: a reliability diagram of actual success against stated confidence, with a dashed diagonal labelled calibrated. Two trails of dots start together low and to the left. The amber trail climbs along the diagonal and is labelled earned, confidence tracks success. The red trail slides far to the right while barely rising and is labelled IKEA effect, confidence outruns success. Illustrative, not data</title>
+  <style id="jbm-font">@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}</style>
+  <style>
+    .a1 { animation: a1 14s ease-in-out infinite; }
+    @keyframes a1 { 0%, 6% { transform: translate(-36.3px, 39.6px); } 54%, 96% { transform: none; } 96.4%, 100% { transform: translate(-36.3px, 39.6px); } }
+    .a2 { animation: a2 14s ease-in-out infinite; }
+    @keyframes a2 { 0%, 6% { transform: translate(-75.9px, 85.8px); } 54%, 96% { transform: none; } 96.4%, 100% { transform: translate(-75.9px, 85.8px); } }
+    .a3 { animation: a3 14s ease-in-out infinite; }
+    @keyframes a3 { 0%, 6% { transform: translate(-112.2px, 112.2px); } 54%, 96% { transform: none; } 96.4%, 100% { transform: translate(-112.2px, 112.2px); } }
+    .a4 { animation: a4 14s ease-in-out infinite; }
+    @keyframes a4 { 0%, 6% { transform: translate(-148.5px, 158.4px); } 54%, 96% { transform: none; } 96.4%, 100% { transform: translate(-148.5px, 158.4px); } }
+    .a5 { animation: a5 14s ease-in-out infinite; }
+    @keyframes a5 { 0%, 6% { transform: translate(-188.1px, 188.1px); } 54%, 96% { transform: none; } 96.4%, 100% { transform: translate(-188.1px, 188.1px); } }
+    .a6 { animation: a6 14s ease-in-out infinite; }
+    @keyframes a6 { 0%, 6% { transform: translate(-224.4px, 227.7px); } 54%, 96% { transform: none; } 96.4%, 100% { transform: translate(-224.4px, 227.7px); } }
+    .trail-a { transform-box: view-box; transform-origin: 269.6px 401.0px; animation: trail-a 14s ease-in-out infinite; }
+    @keyframes trail-a { 0%, 6% { transform: scale(0.001); } 54%, 96% { transform: scale(1); } 96.4%, 100% { transform: scale(0.001); } }
+    .r1 { animation: r1 14s ease-in-out infinite; }
+    @keyframes r1 { 0%, 6% { transform: translate(-42.9px, 13.2px); } 54%, 96% { transform: none; } 96.4%, 100% { transform: translate(-42.9px, 13.2px); } }
+    .r2 { animation: r2 14s ease-in-out infinite; }
+    @keyframes r2 { 0%, 6% { transform: translate(-82.5px, 19.8px); } 54%, 96% { transform: none; } 96.4%, 100% { transform: translate(-82.5px, 19.8px); } }
+    .r3 { animation: r3 14s ease-in-out infinite; }
+    @keyframes r3 { 0%, 6% { transform: translate(-125.4px, 29.7px); } 54%, 96% { transform: none; } 96.4%, 100% { transform: translate(-125.4px, 29.7px); } }
+    .r4 { animation: r4 14s ease-in-out infinite; }
+    @keyframes r4 { 0%, 6% { transform: translate(-168.3px, 33.0px); } 54%, 96% { transform: none; } 96.4%, 100% { transform: translate(-168.3px, 33.0px); } }
+    .r5 { animation: r5 14s ease-in-out infinite; }
+    @keyframes r5 { 0%, 6% { transform: translate(-207.9px, 39.6px); } 54%, 96% { transform: none; } 96.4%, 100% { transform: translate(-207.9px, 39.6px); } }
+    .r6 { animation: r6 14s ease-in-out infinite; }
+    @keyframes r6 { 0%, 6% { transform: translate(-250.8px, 46.2px); } 54%, 96% { transform: none; } 96.4%, 100% { transform: translate(-250.8px, 46.2px); } }
+    .trail-r { transform-box: view-box; transform-origin: 276.2px 407.6px; animation: trail-r 14s ease-in-out infinite; }
+    @keyframes trail-r { 0%, 6% { transform: scale(0.001); } 54%, 96% { transform: scale(1); } 96.4%, 100% { transform: scale(0.001); } }
+    .series { animation: series 14s linear infinite; }
+    @keyframes series { 0% { opacity: 1; } 92% { opacity: 1; } 96% { opacity: 0; } 96.5% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes lab { 0%, 54% { opacity: 0; transform: translateX(-6px); } 60%, 92% { opacity: 1; transform: none; } 96%, 100% { opacity: 0; transform: none; } }
+    .lab { animation: lab 14s ease-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12151c"/><stop offset="1" stop-color="#0a0c10"/></linearGradient>
+    <radialGradient id="sheen" cx="0.5" cy="0" r="0.85"><stop offset="0" stop-color="#ffffff" stop-opacity="0.06"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+
+  </defs>
+
+  <rect width="1000" height="520" rx="20" fill="url(#bg)"/>
+  <rect width="1000" height="520" rx="20" fill="url(#sheen)"/>
+  <rect x="0.5" y="0.5" width="999" height="519" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <circle cx="52" cy="44" r="3.5" fill="#f5b544"/>
+  <text x="66" y="48" font-size="12" letter-spacing="2.4" fill="#7d8597">THE CALIBRATION TEST</text>
+
+  <line x1="230" y1="351.5" x2="560" y2="351.5" stroke="#232834" stroke-opacity="0.8"/>
+  <line x1="312.5" y1="434" x2="312.5" y2="104" stroke="#232834" stroke-opacity="0.8"/>
+  <line x1="230" y1="269.0" x2="560" y2="269.0" stroke="#232834" stroke-opacity="0.8"/>
+  <line x1="395.0" y1="434" x2="395.0" y2="104" stroke="#232834" stroke-opacity="0.8"/>
+  <line x1="230" y1="186.5" x2="560" y2="186.5" stroke="#232834" stroke-opacity="0.8"/>
+  <line x1="477.5" y1="434" x2="477.5" y2="104" stroke="#232834" stroke-opacity="0.8"/>
+  <line x1="230" y1="104.0" x2="560" y2="104.0" stroke="#232834" stroke-opacity="0.8"/>
+  <line x1="560.0" y1="434" x2="560.0" y2="104" stroke="#232834" stroke-opacity="0.8"/>
+
+  <line x1="230" y1="434" x2="560" y2="104" stroke="#c5cad6" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="570" y="108" font-size="13" fill="#7d8597">calibrated</text>
+
+  <line x1="230" y1="434" x2="230" y2="92" stroke="#3a4152" stroke-width="1.5"/>
+  <line x1="230" y1="434" x2="572" y2="434" stroke="#3a4152" stroke-width="1.5"/>
+  <text x="218" y="438.0" text-anchor="end" font-size="12" fill="#7d8597">0%</text>
+  <text x="230.0" y="456" text-anchor="middle" font-size="12" fill="#7d8597">0%</text>
+  <text x="218" y="273.0" text-anchor="end" font-size="12" fill="#7d8597">50%</text>
+  <text x="395.0" y="456" text-anchor="middle" font-size="12" fill="#7d8597">50%</text>
+  <text x="218" y="108.0" text-anchor="end" font-size="12" fill="#7d8597">100%</text>
+  <text x="560.0" y="456" text-anchor="middle" font-size="12" fill="#7d8597">100%</text>
+  <text x="184" y="84" font-size="14" fill="#c5cad6">actual success</text>
+  <text x="560" y="482" text-anchor="end" font-size="14" fill="#c5cad6">stated confidence</text>
+
+  <g class="series">
+    <polyline class="trail-r" points="276.2,407.6 319.1,394.4 358.7,387.8 401.6,377.9 444.5,374.6 484.1,368.0 527.0,361.4" fill="none" stroke="#f2676b" stroke-opacity="0.35" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="276.2" cy="407.6" r="4.0" fill="#f2676b" fill-opacity="0.30"/><g class="r1"><circle cx="319.1" cy="394.4" r="4.5" fill="#f2676b" fill-opacity="0.42"/></g><g class="r2"><circle cx="358.7" cy="387.8" r="5.0" fill="#f2676b" fill-opacity="0.53"/></g><g class="r3"><circle cx="401.6" cy="377.9" r="5.5" fill="#f2676b" fill-opacity="0.65"/></g><g class="r4"><circle cx="444.5" cy="374.6" r="6.0" fill="#f2676b" fill-opacity="0.77"/></g><g class="r5"><circle cx="484.1" cy="368.0" r="6.5" fill="#f2676b" fill-opacity="0.88"/></g><g class="r6"><circle cx="527.0" cy="361.4" r="12.0" fill="none" stroke="#f2676b" stroke-opacity="0.45" stroke-width="1.2"/><circle cx="527.0" cy="361.4" r="7.0" fill="#f2676b" fill-opacity="1.00"/></g>
+    <polyline class="trail-a" points="269.6,401.0 305.9,361.4 345.5,315.2 381.8,288.8 418.1,242.6 457.7,212.9 494.0,173.3" fill="none" stroke="#f5b544" stroke-opacity="0.35" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle cx="269.6" cy="401.0" r="4.0" fill="#f5b544" fill-opacity="0.30"/><g class="a1"><circle cx="305.9" cy="361.4" r="4.5" fill="#f5b544" fill-opacity="0.42"/></g><g class="a2"><circle cx="345.5" cy="315.2" r="5.0" fill="#f5b544" fill-opacity="0.53"/></g><g class="a3"><circle cx="381.8" cy="288.8" r="5.5" fill="#f5b544" fill-opacity="0.65"/></g><g class="a4"><circle cx="418.1" cy="242.6" r="6.0" fill="#f5b544" fill-opacity="0.77"/></g><g class="a5"><circle cx="457.7" cy="212.9" r="6.5" fill="#f5b544" fill-opacity="0.88"/></g><g class="a6"><circle cx="494.0" cy="173.3" r="12.0" fill="none" stroke="#f5b544" stroke-opacity="0.45" stroke-width="1.2"/><circle cx="494.0" cy="173.3" r="7.0" fill="#f5b544" fill-opacity="1.00" filter="url(#glow)"/></g>
+  </g>
+
+  <g class="lab">
+    <line x1="510.0" y1="173.3" x2="608" y2="173.3" stroke="#f5b544" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="620" y="169.3" font-size="18" font-weight="700" fill="#f5b544">earned</text>
+    <text x="620" y="193.3" font-size="14" fill="#c5cad6">confidence tracks success</text>
+    <line x1="543.0" y1="361.4" x2="608" y2="361.4" stroke="#f2676b" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="620" y="357.4" font-size="18" font-weight="700" fill="#f2676b">IKEA effect</text>
+    <text x="620" y="381.4" font-size="14" fill="#c5cad6">confidence outruns success</text>
+  </g>
+
+  <g fill="#c5cad6">
+    <circle cx="623" cy="430" r="2.5" fill-opacity="0.3"/>
+    <circle cx="637" cy="430" r="3.5" fill-opacity="0.5"/>
+    <circle cx="654" cy="430" r="4.5" fill-opacity="0.75"/>
+    <circle cx="674" cy="430" r="5.5"/>
+  </g>
+  <text x="692" y="434" font-size="13" fill="#7d8597">over time</text>
+
+  <text x="952" y="496" text-anchor="end" font-size="12" fill="#5a6273">illustrative, not data</text>
+</svg>

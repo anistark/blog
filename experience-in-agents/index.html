@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    
+    
+    
+    
+    
+    
+    
+
+    <meta name="description" content="Stored Time ended on instinct as stored time. This picks up the thread. If instinct is what experience leaves behind, what is experience, and can an AI agent have it? From a thought-experiment copy of Roger Federer, Gladwell&#39;s thin-slicing and the 10,000-hour rule to fire commanders, surgeons, Reflexion, ExpeL and ACE, a look at why honest feedback decides what experience teaches, what tools and skills can and can&#39;t give an agent, and what it would take for an agent to learn from its own episodes instead of just collecting them.">
+    <meta name="author" content="Kumar Anirudha">
+    <link rel="canonical" href="https://blog.anirudha.dev/experience-in-agents/">
+
+    
+    <meta itemprop="name" content="Experience in Agents | AniLog">
+    <meta itemprop="description" content="Stored Time ended on instinct as stored time. This picks up the thread. If instinct is what experience leaves behind, what is experience, and can an AI agent have it? From a thought-experiment copy of Roger Federer, Gladwell&#39;s thin-slicing and the 10,000-hour rule to fire commanders, surgeons, Reflexion, ExpeL and ACE, a look at why honest feedback decides what experience teaches, what tools and skills can and can&#39;t give an agent, and what it would take for an agent to learn from its own episodes instead of just collecting them.">
+    <meta itemprop="image" content="https://blog.anirudha.dev/images/posts/experience-in-agents-cover-og.jpg">
+
+    
+    <meta property="og:title" content="Experience in Agents | AniLog">
+    <meta property="og:description" content="Stored Time ended on instinct as stored time. This picks up the thread. If instinct is what experience leaves behind, what is experience, and can an AI agent have it? From a thought-experiment copy of Roger Federer, Gladwell&#39;s thin-slicing and the 10,000-hour rule to fire commanders, surgeons, Reflexion, ExpeL and ACE, a look at why honest feedback decides what experience teaches, what tools and skills can and can&#39;t give an agent, and what it would take for an agent to learn from its own episodes instead of just collecting them.">
+    <meta property="og:url" content="https://blog.anirudha.dev/experience-in-agents/">
+    <meta property="og:site_name" content="AniLog">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://blog.anirudha.dev/images/posts/experience-in-agents-cover-og.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Experience in Agents">
+    <meta property="article:author" content="Kumar Anirudha">
+    <meta property="article:published_time" content="2026-11-30T00:00:00Z">
+    <meta property="article:modified_time" content="2026-11-30T00:00:00Z">
+    <meta property="article:tag" content="ai">
+    <meta property="article:tag" content="research">
+    <meta property="article:tag" content="thought">
+    <meta property="article:tag" content="agents">
+    <meta property="article:tag" content="agentic-ai">
+    <meta property="article:tag" content="llm">
+    <meta property="article:tag" content="agent-skills">
+    <meta property="article:tag" content="memory">
+    <meta property="article:tag" content="learning">
+    <meta property="article:tag" content="expertise">
+    <meta property="article:tag" content="intuition">
+    <meta property="article:tag" content="psychology">
+
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Experience in Agents | AniLog">
+    <meta name="twitter:description" content="Stored Time ended on instinct as stored time. This picks up the thread. If instinct is what experience leaves behind, what is experience, and can an AI agent have it? From a thought-experiment copy of Roger Federer, Gladwell&#39;s thin-slicing and the 10,000-hour rule to fire commanders, surgeons, Reflexion, ExpeL and ACE, a look at why honest feedback decides what experience teaches, what tools and skills can and can&#39;t give an agent, and what it would take for an agent to learn from its own episodes instead of just collecting them.">
+    <meta name="twitter:site" content="@kranirudha">
+    <meta name="twitter:creator" content="@kranirudha">
+    <meta name="twitter:image" content="https://blog.anirudha.dev/images/posts/experience-in-agents-cover-og.jpg">
+    <meta name="twitter:image:alt" content="Experience in Agents">
+
+    <link rel="icon" type="image/png" href="/me.png" />
+    <link rel="alternate" type="application/atom+xml" title="AniLog" href="https://blog.anirudha.dev/feed/feed.xml" />
+
+    <title>Experience in Agents | AniLog</title>
+
+    <link rel="stylesheet" href="/assets/main.bundle.css">
+    
+<style>
+  .tag.ai {
+    background: color-mix(in srgb, #10b981 8%, transparent);
+    border-color: color-mix(in srgb, #10b981 35%, transparent);
+    color: #6ee7b7;
+  }
+  [data-theme='reading'] .tag.ai,
+  [data-theme='beach'] .tag.ai,
+  [data-theme='hogwarts'] .tag.ai {
+    background: color-mix(in srgb, #059669 8%, transparent);
+    border-color: color-mix(in srgb, #059669 40%, transparent);
+    color: #047857;
+  }
+  [data-theme='hogwarts'] .post-item .tag.ai {
+    background: color-mix(in srgb, #10b981 12%, transparent);
+    border-color: color-mix(in srgb, #10b981 45%, transparent);
+    color: #6ee7b7;
+  }
+  .tag.wasm {
+    background: color-mix(in srgb, #3b82f6 8%, transparent);
+    border-color: color-mix(in srgb, #3b82f6 35%, transparent);
+    color: #93c5fd;
+  }
+  [data-theme='reading'] .tag.wasm,
+  [data-theme='beach'] .tag.wasm,
+  [data-theme='hogwarts'] .tag.wasm {
+    background: color-mix(in srgb, #2563eb 8%, transparent);
+    border-color: color-mix(in srgb, #2563eb 40%, transparent);
+    color: #1d4ed8;
+  }
+  [data-theme='hogwarts'] .post-item .tag.wasm {
+    background: color-mix(in srgb, #3b82f6 12%, transparent);
+    border-color: color-mix(in srgb, #3b82f6 45%, transparent);
+    color: #93c5fd;
+  }
+  .tag.thought {
+    background: color-mix(in srgb, #fb923c 8%, transparent);
+    border-color: color-mix(in srgb, #fb923c 35%, transparent);
+    color: #fdba74;
+  }
+  [data-theme='reading'] .tag.thought,
+  [data-theme='beach'] .tag.thought,
+  [data-theme='hogwarts'] .tag.thought {
+    background: color-mix(in srgb, #c2410c 8%, transparent);
+    border-color: color-mix(in srgb, #c2410c 40%, transparent);
+    color: #9a3412;
+  }
+  [data-theme='hogwarts'] .post-item .tag.thought {
+    background: color-mix(in srgb, #fb923c 12%, transparent);
+    border-color: color-mix(in srgb, #fb923c 45%, transparent);
+    color: #fdba74;
+  }
+  .tag.research {
+    background: color-mix(in srgb, #06b6d4 8%, transparent);
+    border-color: color-mix(in srgb, #06b6d4 35%, transparent);
+    color: #67e8f9;
+  }
+  [data-theme='reading'] .tag.research,
+  [data-theme='beach'] .tag.research,
+  [data-theme='hogwarts'] .tag.research {
+    background: color-mix(in srgb, #0891b2 8%, transparent);
+    border-color: color-mix(in srgb, #0891b2 40%, transparent);
+    color: #0e7490;
+  }
+  [data-theme='hogwarts'] .post-item .tag.research {
+    background: color-mix(in srgb, #06b6d4 12%, transparent);
+    border-color: color-mix(in srgb, #06b6d4 45%, transparent);
+    color: #67e8f9;
+  }
+  .tag.cyberspace {
+    background: color-mix(in srgb, #ef4444 8%, transparent);
+    border-color: color-mix(in srgb, #ef4444 35%, transparent);
+    color: #fca5a5;
+  }
+  [data-theme='reading'] .tag.cyberspace,
+  [data-theme='beach'] .tag.cyberspace,
+  [data-theme='hogwarts'] .tag.cyberspace {
+    background: color-mix(in srgb, #dc2626 8%, transparent);
+    border-color: color-mix(in srgb, #dc2626 40%, transparent);
+    color: #b91c1c;
+  }
+  [data-theme='hogwarts'] .post-item .tag.cyberspace {
+    background: color-mix(in srgb, #ef4444 12%, transparent);
+    border-color: color-mix(in srgb, #ef4444 45%, transparent);
+    color: #fca5a5;
+  }
+  .tag.build {
+    background: color-mix(in srgb, #ec4899 8%, transparent);
+    border-color: color-mix(in srgb, #ec4899 35%, transparent);
+    color: #f9a8d4;
+  }
+  [data-theme='reading'] .tag.build,
+  [data-theme='beach'] .tag.build,
+  [data-theme='hogwarts'] .tag.build {
+    background: color-mix(in srgb, #db2777 8%, transparent);
+    border-color: color-mix(in srgb, #db2777 40%, transparent);
+    color: #be185d;
+  }
+  [data-theme='hogwarts'] .post-item .tag.build {
+    background: color-mix(in srgb, #ec4899 12%, transparent);
+    border-color: color-mix(in srgb, #ec4899 45%, transparent);
+    color: #f9a8d4;
+  }
+</style>
+
+
+    <script>
+      // Set theme before page renders to prevent flash
+      (function() {
+        const theme = localStorage.getItem('theme') || 'night';
+        if (theme !== 'night') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      })();
+    </script>
+
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YGZHVY9TD7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-YGZHVY9TD7');
+    </script>
+    
+
+    
+  </head>
+  <body class="flex flex-col min-h-screen">
+    <canvas id="ambience-canvas"></canvas>
+    <header class="sticky top-0 z-50 glass-header">
+  <nav class="container mx-auto max-w-7xl px-8 py-3 flex flex-wrap items-center justify-between">
+    <div class="flex items-center gap-3">
+      <a href="/" class="flex items-center gap-3">
+        <img src="/ani.png" alt="AniLog logo" class="w-10 h-10 object-cover">
+        <h1 class="text-2xl leading-none m-0">AniLog</h1>
+      </a>
+    </div>
+
+    <div class="flex items-center gap-6">
+      <div class="theme-switcher">
+        <button id="theme-switcher-btn" class="theme-switcher-btn" aria-label="Switch theme" aria-expanded="false">
+          <span id="theme-active-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+          </span>
+        </button>
+        <div id="theme-dropdown" class="theme-dropdown">
+          <button class="theme-option" data-theme-value="night">
+            <span class="theme-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></span>
+            <span>Night</span>
+          </button>
+          <button class="theme-option" data-theme-value="reading">
+            <span class="theme-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></span>
+            <span>Reading</span>
+          </button>
+          <button class="theme-option" data-theme-value="forest">
+            <span class="theme-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7H17Z"/><path d="M12 22v-3"/></svg></span>
+            <span>Forest</span>
+          </button>
+          <button class="theme-option" data-theme-value="beach">
+            <span class="theme-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 8c0-2.76-2.46-5-5.5-5S2 5.24 2 8h2l1-1 1 1h4"/><path d="M13 7.14A5.82 5.82 0 0 1 16.5 6c3.04 0 5.5 2.24 5.5 5h-3l-1-1-1 1h-3"/><path d="M5.89 9.71c-2.15 2.15-2.3 5.47-.35 7.43l4.24-4.25.7-.7.71-.71 2.12-2.12c-1.95-1.96-5.27-1.8-7.42.35"/><path d="M11 15.5c.5 2.5-.17 4.5-1 6.5h4c2-5.5-.5-12-1-14"/></svg></span>
+            <span>Beach</span>
+          </button>
+          <button class="theme-option" data-theme-value="cyberpunk">
+            <span class="theme-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg></span>
+            <span>Cyberpunk</span>
+          </button>
+          <button class="theme-option" data-theme-value="hogwarts">
+            <span class="theme-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"/><path d="m14 7 3 3"/><path d="M5 6v4"/><path d="M19 14v4"/><path d="M10 2v2"/><path d="M7 8H3"/><path d="M21 16h-4"/><path d="M11 3H9"/></svg></span>
+            <span>Hogwarts</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+    <main class="container mx-auto max-w-6xl p-8 grow">
+      
+    <p></p>
+
+    <article class="post-article">
+        
+        <div class="prophet-masthead">
+            
+                <div class="prophet-dateline">
+                    
+                        <span>Published <time class="relative-date" datetime="2026-11-30" title="November 30, 2026">on November 30, 2026</time></span>
+                    
+                    <span>November 30, 2026</span>
+                    <span>20 min read</span>
+                </div>
+            
+            <div class="prophet-motto" aria-hidden="true">The wizarding world's beguiling broadsheet of choice</div>
+        </div>
+
+        
+            <div class="post-cover-frame">
+                <div class="post-cover-image" style="background-image: url('/images/posts/experience-in-agents-cover.svg');"></div>
+            </div>
+        
+
+        <div>
+            <div class="post-title-row">
+                <h2>Experience in Agents</h2>
+                
+            </div>
+
+            
+                <div class="mt-4 mb-2">
+                    <a class="tag ai" href="/tag/ai">ai</a><a class="tag research" href="/tag/research">research</a><a class="tag thought" href="/tag/thought">thought</a><a class="tag agents" href="/tag/agents">agents</a><a class="tag agentic-ai" href="/tag/agentic-ai">agentic-ai</a><a class="tag llm" href="/tag/llm">llm</a><a class="tag agent-skills" href="/tag/agent-skills">agent-skills</a><a class="tag memory" href="/tag/memory">memory</a><a class="tag learning" href="/tag/learning">learning</a><a class="tag expertise" href="/tag/expertise">expertise</a><a class="tag intuition" href="/tag/intuition">intuition</a><a class="tag psychology" href="/tag/psychology">psychology</a>
+                </div>
+            
+
+            
+                
+                    <p class="text-sm italic">Published
+                        <time class="relative-date" datetime="2026-11-30" title="November 30, 2026">on November 30, 2026</time>.
+                        <span class="reading-time"> · 20 min read</span></p>
+                
+            
+
+            <div class="content post">
+                <p>In <a href="/stored-time/">Stored Time</a>, we learned that instinct is the stored time. The fire lieutenant who hears a silence and gets his crew out. The chess master who reads a board in a glance. The batsman who reads the bowler’s wrist before the ball leaves the hand. None of them is guessing. Each is spending years in a moment.</p>
+<p>That piece left two threads hanging. The first came from <em>The Matrix</em>… Neo gets kung fu uploaded into his brain and still loses the sparring match. You can download know-how. You can’t download having lived it. The second was its closing warning… What you store is only as good as the feedback that wrote it.</p>
+<p>This piece pulls on both. If instinct is what experience leaves behind, what is experience itself? Is it just the hours you put in? Can it be copied, or handed to someone else? And since we spend our days building AI agents, the question under all of these… Can an agent store time too? Can it have <em>experienced</em> something, rather than just know how to do it?</p>
+<p>We start with people, where the evidence is older and sharper, and question experience itself before we follow the thread into the agents we build.</p>
+<h2 id="two-players%2C-one-set-of-skills" tabindex="-1">Two players, one set of skills <a class="header-anchor" href="#two-players%2C-one-set-of-skills" aria-hidden="true">#</a></h2>
+<p>Our starting point was a thought experiment that Stored Time only had room to mention. Suppose we copied Roger Federer’s skills into a new player with every stroke, every pattern he knows. Same technique, same playbook. Would the new player decide like Federer on a break point in a fifth set?</p>
+<p>I don’t think so. The copy has the know-how but not the history. What he’s missing are…</p>
+<ul>
+<li><strong>His mistakes.</strong> His choices were shaped by thousands of points he lost. The copy knows what works, but not what failure looked like from the inside.</li>
+<li><strong>His body.</strong> His timing is tuned to his reach, his speed, his injuries. The same technique lands differently in a different body.</li>
+<li><strong>His stakes.</strong> He learned under pressure that mattered to him. Lessons learned with something on the line stick differently.</li>
+<li><strong>His calibration.</strong> He knows how far to trust each instinct. That trust was earned point by point, and it belongs to him.</li>
+</ul>
+<p><img src="/images/posts/experience-in-agents-the-copy.svg" alt="Two tennis players in the same pose on a court line, labelled original and copy: a scan beam carries the original's swing arcs and a small playbook card across to the copy, while four amber tags beside the original, mistakes, body, stakes and calibration, stop at the midline and fall back, leaving four empty dashed slots on the copy's side, over the caption &quot;Same technique. Same playbook. Different history.&quot;"></p>
+<p>Federer’s own story makes the point sharper. David Epstein opens <em>Range</em> (2019) with Roger and Tiger. Tiger Woods was hitting golf balls as a toddler. Federer, as a boy, tried skiing, wrestling, swimming, skateboarding, basketball and badminton before he settled on tennis (<a href="https://davidepstein.com/range/">Range</a>). Epstein’s argument is that the wide start helped. If he is right, some of what shaped Federer’s judgment on court was learned off it, and a copy of his tennis would miss even that.</p>
+<p>That gap, between knowing how and having done it, is what we set out to understand. What sits in it, whether it matters, and whether an agent could ever close it…</p>
+<h2 id="knowing-that%2C-knowing-how%2C-having-done-it" tabindex="-1">Knowing that, Knowing how, Having done it <a class="header-anchor" href="#knowing-that%2C-knowing-how%2C-having-done-it" aria-hidden="true">#</a></h2>
+<p>We began with the philosophers, who split knowledge in two long ago. In 1949 Gilbert Ryle separated <em>knowing that</em> (facts) from <em>knowing how</em> (skills). His argument was a regress… If every skilled act needed a fact consulted first, nobody could ever start acting (<a href="https://plato.stanford.edu/ENTRIES/knowledge-how/">SEP: Knowledge How</a>). The debate is still live. Some philosophers argue that know-how is just a special kind of fact.</p>
+<p>Michael Polanyi added a second point in 1966… Much of what we know cannot be said. We pick a familiar face out of a crowd but cannot describe how we did it. His line was that we can know more than we can tell (<a href="https://en.wikipedia.org/wiki/Polanyi%27s_paradox">Polanyi’s paradox</a>).</p>
+<p>Malcolm Gladwell found the tennis version. In <em>Blink</em> (2005), the coach Vic Braden discovers he can tell, as a player winds up to serve, that a double fault is coming, and then spends years failing to work out how he knows (<a href="https://en.wikipedia.org/wiki/Blink_(book)">Blink</a>). Gladwell calls it <em>thin-slicing</em>… The mind finding a pattern in a very thin slice of experience. It is stored time, seen from the outside. Braden’s knowledge was real, earned over a career of watching serves, and he could not tell it.</p>
+<p>Stuart and Hubert Dreyfus turned the growth of skill into a ladder of five stages (<a href="https://www.uio.no/studier/emner/matnat/ifi/IN3220/v22/pensumliste/dreyfus.pdf">Dreyfus 2004</a>). A novice follows context-free rules, like a program. An expert sees the situation and the response together, and “just does what normally works.” Two details on that ladder stood out to us. Getting past <em>competent</em> takes emotional involvement… The learner has to own the outcome and feel the success or the failure. And detachment, which feels safer, leads to stagnation.</p>
+<p><img src="/images/posts/experience-in-agents-dreyfus-ladder.svg" alt="A staircase of five steps labelled novice, advanced beginner, competent, proficient and expert, with follows the rules under novice and just does what normally works under expert, where a dashed line between competent and proficient reads past here: own the outcome, an amber climber marked involved goes all the way up to expert, and a grey one climbs to competent and then walks flat along a dashed line marked detached: stalls"></p>
+<p>That left us with three layers, not two.</p>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>What it is</th>
+<th>Can it be told?</th>
+<th>Tennis example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Knowing that</td>
+<td>Facts</td>
+<td>Yes</td>
+<td>The rules of the game</td>
+</tr>
+<tr>
+<td>Knowing how</td>
+<td>Procedures and techniques</td>
+<td>Mostly</td>
+<td>How to hit a topspin backhand</td>
+</tr>
+<tr>
+<td>Having experienced</td>
+<td>Judgment calibrated by your own outcomes</td>
+<td>Barely</td>
+<td>Sensing that this backhand, now, against this player, will miss</td>
+</tr>
+</tbody>
+</table>
+<p>The third layer is the one we care about. It is what the Federer copy lacks.</p>
+<h2 id="experience-is-not-repetition" tabindex="-1">Experience is not repetition <a class="header-anchor" href="#experience-is-not-repetition" aria-hidden="true">#</a></h2>
+<p>Our first guess was that experience is just time served. If it were, older professionals would always be better. They often are not. A review of 62 evaluations of doctors found that 52% showed performance <em>falling</em> with years in practice on every outcome measured. Only 2% showed improvement on all of them (<a href="https://www.abderm.org/media/43707/choudhry-n-et-al-2005.pdf">Choudhry et al. 2005</a>). Knowledge goes stale, and practice without correction keeps old habits in place.</p>
+<p><img src="/images/posts/experience-in-agents-62-evaluations.svg" alt="A grid of 62 tiles, one for each evaluation of doctors: as years in practice go up, the top half, 32 red tiles, is marked 52% worse on every measure, 29 grey tiles are marked mixed or no clear link, and a single glowing green tile at the very end is marked 2% better on every measure, credited to Choudhry et al. 2005"></p>
+<p>What turns time into experience is feedback. Ericsson and colleagues found that the best violinists had piled up the most hours of solo practice, and argued that effortful, goal-directed practice explains expert performance. Gladwell turned that study into the 10,000-hour rule in <em>Outliers</em> (2008), probably the most quoted number about expertise (<a href="https://en.wikipedia.org/wiki/Outliers_(book)">Outliers</a>). Ericsson later said the rule misread his work… Nothing magic happens at 10,000, the number differs from field to field, and what counts is how the hours are spent, not how many there are (<a href="https://en.wikipedia.org/wiki/Peak:_Secrets_from_the_New_Science_of_Expertise">Ericsson &amp; Pool, <em>Peak</em></a>).</p>
+<p>The replication was humbler. In 2019, practice explained about half as much (26% of the variance vs 48%), and the best and the good violinists did not differ in practice hours (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6731745">Macnamara &amp; Maitra 2019</a>). Practice matters, but hours alone do not explain the top.</p>
+<p>The environment decides whether feedback teaches the right lesson. Hogarth, Lejarraga and Soyer call an environment <em>kind</em> when what you learn from matches where you apply it, with fast and accurate feedback. It is <em>wicked</em> when the two drift apart (<a href="https://pure.mpg.de/pubman/item/item_2225074_9/component/file_3569491/Hogarth_TheTwo_2015_VerlPDF_final_LS.pdf">Hogarth et al. 2015</a>). Epstein builds much of <em>Range</em> on this split. Hogarth’s opening story is a New York doctor in the early 1900s, famous for spotting typhoid early by feeling patients’ tongues. He was spreading the disease with his own hands, so his predictions kept coming true. Every success confirmed the method. The environment was teaching him the wrong lesson.</p>
+<p><img src="/images/posts/experience-in-agents-typhoid-loop.svg" alt="A loop of four steps, feels the tongue, his hands carry typhoid, the patient falls ill and prediction comes true, in which the step his hands carry typhoid is drawn red and dashed with an unseen tag, while beside it a confidence meter fills one notch per lap until it is nearly full, around the line &quot;Every success confirmed the method.&quot;"></p>
+<p>Kahneman and Klein reached the same place from opposite camps. Intuition can be trusted only when the environment is regular enough to predict and the person has had a real chance to learn it. Feeling confident is not evidence (<a href="https://pubmed.ncbi.nlm.nih.gov/19739881/">Kahneman &amp; Klein 2009</a>). Kahneman tells the story of that collaboration in <em>Thinking, Fast and Slow</em> (2011), in a chapter called “Expert Intuition: When Can We Trust It?” (<a href="https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow">Thinking, Fast and Slow</a>).</p>
+<p>Even <em>Blink</em>, the book most people remember as a case for trusting your gut, gives a chapter to snap judgments gone wrong. Its title case is Warren Harding, who looked so much like a president that people made him one. A thin slice is only as good as the experience behind it.</p>
+<p>So we landed on a better formula… <strong>Experience ≈ time × feedback</strong>, where the feedback is honest and the environment is kind. It is the warning we started with, in another form… What you store is only as good as the feedback that wrote it.</p>
+<figure class="xp-fig">
+<xp-feedback></xp-feedback>
+</figure>
+<h2 id="where-experience-is-the-thing-to-have" tabindex="-1">Where experience is the thing to have <a class="header-anchor" href="#where-experience-is-the-thing-to-have" aria-hidden="true">#</a></h2>
+<p>Three cases helped us see the third layer doing work that know-how cannot. The first two came up in Stored Time as examples of instinct. This time we are asking them a different question… Not where the instinct came from, but whether it could be handed to someone else.</p>
+<p><strong>The fire lieutenant.</strong> A lieutenant fighting what looked like a kitchen fire suddenly ordered his crew out. Moments later the floor they had stood on collapsed. The real fire was in the basement. He believed he had ESP (<a href="https://emberly.fireengineering.com/?p=219433">Klein, via Fire Engineering</a>). Hours of interviews surfaced what he had noticed. Water did not knock the fire down, the living room was too hot for a kitchen fire, and the fire was strangely quiet. One cue was an absence… The missing noise. Klein’s wider finding is that fire commanders mostly recognise the situation, take the first workable option, and test it in their heads (<a href="https://library.alnap.org/system/files/content/resource/files/main/Klein_2008_HF_NDM.pdf">Klein 2008</a>). No rulebook says “leave when it is too quiet.” Only a store of past fires could notice what was missing.</p>
+<p><strong>The chess master.</strong> Chase and Simon, building on de Groot, showed players a real game position for five seconds. Masters rebuilt it far better than novices. With the pieces scattered at random, most of that edge vanished (<a href="https://notes.andymatuschak.org/Chase_and_Simon_-_Perception_in_chess">Chase &amp; Simon 1973, notes</a>). Later work found a small edge remained on random boards (<a href="https://www.Gwern.net/doc/psychology/chess/1996-gobet.pdf">Gobet &amp; Simon 1996</a>). The master’s advantage was not a better memory. It was a library of meaningful patterns built from games played and studied. Instinct, here, is stored time.</p>
+<p><strong>The surgeon’s learning curve.</strong> Same textbook, same operation, different results. Across 7,765 prostate cancer operations by 72 surgeons, the five-year recurrence risk was 17.9% for a surgeon with 10 prior operations and 10.7% for one with 250. The curve flattened at about 250 cases (<a href="https://www.mskcc.org/news-releases/outcome-prostate-surgery-depends-experience-surgeon">Vickers et al. 2007, MSK summary</a>). The surgeon knew the same facts at case 10 and case 250. The hands and the judgment were different.</p>
+<p><img src="/images/posts/experience-in-agents-surgeon-curve.svg" alt="A learning curve of five-year recurrence risk against a surgeon's prior operations, falling steeply from 17.9% at 10 operations to 10.7% at 250 operations, marked with a glowing amber point, then flattening near 250, with notes reading 7,765 operations, 72 surgeons, Vickers et al. 2007, and curve sketched through the two reported points"></p>
+<p>What struck us is what the three share… The expert sees something the novice cannot, and the seeing came from their own outcomes. It is pattern recognition tuned by feedback, and it is hard to hand over.</p>
+<h2 id="where-know-how-is-enough" tabindex="-1">Where know-how is enough <a class="header-anchor" href="#where-know-how-is-enough" aria-hidden="true">#</a></h2>
+<p>Not everything needs the third layer. Some failures come from a skipped step, not from bad judgment. There, writing it down works.</p>
+<p>The WHO surgical safety checklist is the clean example… A short list read aloud before, during and after an operation. Across eight hospitals in cities from Seattle to New Delhi, in-hospital deaths fell from 1.5% to 0.8%, and complications from 11% to 7% (<a href="https://journalistsresource.org/health/surgical-safety-checklist-to-reduce-morbidity-and-mortality-in-a-global-population/">Haynes et al. 2009, summary</a>). Nobody gained experience. The checklist moved the habits of careful teams into every team.</p>
+<p>Gladwell, of all people, supplies the other example. <em>Blink</em> also tells how Cook County Hospital in Chicago replaced doctors’ open-ended judgment about chest pain with Lee Goldman’s short decision rule… An ECG and three questions. The rule sorted patients better than the doctors had (<a href="https://en.wikipedia.org/wiki/Blink_(book)">Blink</a>). Critics point out that this was hardly a win for snap judgment, because the rule was distilled from years of case data. That is the point. A good checklist is someone’s experience, written down until you no longer need the experience to use it.</p>
+<p>As far as we can tell, know-how is enough when three things hold…</p>
+<ul>
+<li>The steps can be put into words.</li>
+<li>The situation varies little from case to case.</li>
+<li>Mistakes come from missing a step, not from misreading the situation.</li>
+</ul>
+<p>When those hold, a checklist, a recipe or an SOP carries almost all the value. When they fail, you need someone who has been there.</p>
+<figure class="xp-fig">
+<xp-checklist></xp-checklist>
+</figure>
+<h2 id="where-the-gaps-lie" tabindex="-1">Where the gaps lie <a class="header-anchor" href="#where-the-gaps-lie" aria-hidden="true">#</a></h2>
+<p>Putting the pieces together, we could see the gaps. Some things do not transfer by telling. And some experience is worse than none.</p>
+<table>
+<thead>
+<tr>
+<th>Gap</th>
+<th>What it is</th>
+<th>Human example</th>
+<th>Why telling does not fix it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Error history</td>
+<td>Lessons from your own failures</td>
+<td>The lieutenant’s sense that this fire was wrong</td>
+<td>The failures were yours; a summary loses the cues</td>
+</tr>
+<tr>
+<td>Embodiment</td>
+<td>Skill tuned to your own body or tools</td>
+<td>The surgeon’s hands at case 250</td>
+<td>A different body runs the same instruction differently</td>
+</tr>
+<tr>
+<td>Stakes</td>
+<td>Learning while something is on the line</td>
+<td>Dreyfus… Involvement is needed past <em>competent</em></td>
+<td>Reading about a loss is not losing</td>
+</tr>
+<tr>
+<td>Calibration</td>
+<td>Knowing how far to trust each instinct</td>
+<td>Federer’s sense of which shot is on</td>
+<td>Built point by point from your own outcomes</td>
+</tr>
+<tr>
+<td>Wicked feedback</td>
+<td>The environment teaches the wrong lesson</td>
+<td>The typhoid doctor</td>
+<td>More time only deepens the error</td>
+</tr>
+<tr>
+<td>Outcome bias</td>
+<td>Judging a decision by how it turned out</td>
+<td>The same surgery decision was rated 0.85 when the patient lived and −0.05 when he died (<a href="https://bear.warrington.ufl.edu/brenner/mar7588/Papers/baron-hershey-jpsp1988.pdf">Baron &amp; Hershey 1988</a>)</td>
+<td>Bad luck gets learned as a bad decision</td>
+</tr>
+<tr>
+<td>Staleness</td>
+<td>Habits that outlive the knowledge behind them</td>
+<td>Doctors whose care drifts with years in practice</td>
+<td>Nothing tells you the world changed</td>
+</tr>
+</tbody>
+</table>
+<p>The first four rows are what the Federer copy lacks. The last three are how real experience goes wrong, the same leaks that cracked the jar last time. Both lists matter for agents. The first says what we would need to add. The second says what we must not copy.</p>
+<h2 id="the-same-split%2C-in-a-machine" tabindex="-1">The same split, in a machine <a class="header-anchor" href="#the-same-split%2C-in-a-machine" aria-hidden="true">#</a></h2>
+<p>That is as far as people take us. Experience turned out to be less about the hours than about the feedback, and some of it can be written down while some of it can’t. Now for the question we set out with. An agent built on a language model has rough analogues of each human layer.</p>
+<table>
+<thead>
+<tr>
+<th>Human</th>
+<th>Agent</th>
+<th>Changes when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intuition, instinct</td>
+<td>Model weights</td>
+<td>Training</td>
+</tr>
+<tr>
+<td>Deliberation</td>
+<td>Reasoning steps</td>
+<td>Every call</td>
+</tr>
+<tr>
+<td>Working memory</td>
+<td>The context window</td>
+<td>Every call</td>
+</tr>
+<tr>
+<td>Episodic memory</td>
+<td>Stored logs of past episodes</td>
+<td>When we choose to write them</td>
+</tr>
+<tr>
+<td>Written know-how</td>
+<td>Prompts, tools, skills</td>
+<td>When someone edits them</td>
+</tr>
+</tbody>
+</table>
+<p>The mapping is loose, but it makes one thing plain. A deployed agent’s weights are frozen, so its intuition does not change with use. Whatever it learns on the job has to live somewhere else… In what it reads, what it is given, or what it writes down for later.</p>
+<p>Copying also works differently here. An exact copy of the weights carries everything; the Federer problem disappears because the body is the same. Distilling a large model into a smaller one moves know-how into a different body (<a href="https://arxiv.org/pdf/1503.02531">Hinton, Vinyals &amp; Dean 2015</a>). The case that interested us most sits in between… One agent’s lessons, written as text, read by another.</p>
+<h2 id="what-tools-and-skills-give-an-agent%E2%80%A6-know-how" tabindex="-1">What tools and skills give an agent… Know-how <a class="header-anchor" href="#what-tools-and-skills-give-an-agent%E2%80%A6-know-how" aria-hidden="true">#</a></h2>
+<p>Most of what we build for agents today is know-how. A tool gives the agent an action. A skill packages instructions and code for a kind of task. Anthropic’s Agent Skills, for example, are folders with a <a href="http://SKILL.md">SKILL.md</a> file and scripts. The agent sees a one-line description of each skill and loads the full instructions only when a task calls for it (<a href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills">Anthropic 2025</a>).</p>
+<p>That is the surgical checklist, for a machine. It is also Neo’s upload… Know-how loaded straight in, ready the moment a task calls for it. It works for the same reasons a checklist does… Steps that can be written, situations that repeat, failures that come from a missing step.</p>
+<p>Some systems let the agent write its own skills. Voyager, a Minecraft agent, saved each working behaviour as code in a growing skill library. It found 3.3x more unique items than earlier agents, reached key milestones up to 15.3x faster, and carried its library into a new world (<a href="https://arxiv.org/abs/2305.16291">Wang et al. 2023</a>). Agent Workflow Memory does the same for web tasks. It pulls reusable workflows out of past runs and reported +24.6% and +51.1% relative success on Mind2Web and WebArena (<a href="https://huggingface.co/papers/2409.07429">Wang et al. 2024</a>).</p>
+<p>These are real gains. But a skill library is still know-how. It records what worked. It does not record how far to trust it, when it stopped working, or what the near-misses looked like.</p>
+<p>Imitation learning showed us why that matters. An agent trained only on an expert’s demonstrations learns the expert’s states. The first time it slips, it lands in a state the expert never visited, and it has no idea how to recover. Errors compound… In the classic analysis, the error bound grows with the square of the task length (<a href="https://proceedings.mlr.press/v9/ross10a.html">Ross &amp; Bagnell 2010</a>). DAgger’s fix is to let the learner act, then have the expert say what to do in the states the learner actually reached (<a href="https://arxiv.org/abs/1011.0686">Ross, Gordon &amp; Bagnell 2011</a>).</p>
+<p><img src="/images/posts/experience-in-agents-drift.svg" alt="Two panels with the same lit corridor of states the expert visited and the expert's path down its middle: in copy the expert, the learner slips once into the dark never seen zone and drifts further and further away, a widening red gap marked error grows with length², while in feedback on its own path the learner slips the same way but amber arrows, the expert labelling the learner's states, steer it back into the corridor"></p>
+<p>That is the Federer gap in one algorithm, and Neo on the sparring mat. The copy fails in the situations it got itself into. The fix is feedback on its own path… Experience, not more know-how.</p>
+<h2 id="giving-agents-experience%E2%80%A6-the-loop" tabindex="-1">Giving agents experience… The loop <a class="header-anchor" href="#giving-agents-experience%E2%80%A6-the-loop" aria-hidden="true">#</a></h2>
+<p>Stored Time found that the only stories that really stored time were the loops… Phil Connors waking up to the same February 2nd, the soldier reliving the same battle. A situation, a call, an honest answer, and again. If experience is time × honest feedback, an agent needs the same thing… A loop that turns its own episodes into graded lessons. Every system we looked at is a version of this one, and the step that matters most is evaluation… Only graded episodes should become lessons.</p>
+<figure class="xp-fig">
+<xp-loop><img src="/images/posts/experience-in-agents-loop.svg" alt="The experience loop: retrieve similar, current lessons, act on the task, get an outcome from the environment (tests, rewards, users), evaluate it against an outside signal rather than the agent's own judgment, distill lessons from both outcomes, and write them into a store that is itemized, dated and scored, which is read again for the next task; offline, the store is consolidated by merging, decaying and retiring stale lessons, and what keeps helping is promoted to skills, then weights" style="display:block;width:100%"></xp-loop>
+</figure>
+<p>Without the evaluation gate, the loop stores confident errors. Without the forget step, it stores stale ones. Either way the log grows, but experience does not.</p>
+<p>These are the papers that shaped our picture of the loop, roughly in order.</p>
+<p><strong>Reflexion (2023)… Reflect in words.</strong> After a failed attempt, the agent writes a short note on what went wrong and keeps it for the next try. No weights change. On the HumanEval coding benchmark this reached 91% pass@1, against 80% for GPT-4, a comparison the authors measured themselves (<a href="https://arxiv.org/abs/2303.11366">Shinn et al. 2023</a>).</p>
+<p><strong>ExpeL (2024)… Lessons across tasks.</strong> ExpeL compares successes and failures across many tasks and extracts general insights. Each insight carries a score. The agent can add, edit, upvote or downvote insights, and one whose score reaches zero is deleted (<a href="https://arxiv.org/html/2308.10144v2">Zhao et al.</a>). That last rule is a forgetting step. A lesson has to keep earning its place.</p>
+<p><strong>ReasoningBank (2025)… Failures, distilled.</strong> ReasoningBank turns both successes and failures into short strategies, graded by the agent itself. On WebArena it beat a memory of raw trajectories (48.8 vs 42.1) and a memory of successful workflows only (44.1). Adding distilled failures helped. Adding raw failures to the workflow method made it worse (<a href="https://arxiv.org/html/2509.25140">Ouyang et al.</a>). Failures teach, but only once someone has worked out what they mean.</p>
+<p><strong>ACE (2025)… The playbook that collapsed.</strong> ACE keeps an itemised playbook, edited in small pieces by separate generator, reflector and curator roles. It added about 17 points on the AppWorld agent benchmark. Its most useful result is a warning. In a case study the paper runs on a Dynamic Cheatsheet context, a memory rewritten whole at every step held 18,282 tokens, collapsed to 122 at the next, and accuracy fell below the no-memory baseline. The authors are clear the failure belongs to rewriting the whole context, not to that one method (<a href="https://arxiv.org/html/2510.04618v2">Zhang et al.</a>). Memory needs small, local edits, the way a person updates one belief at a time.</p>
+<p><img src="/images/posts/experience-in-agents-ace-collapse.svg" alt="A tall itemised playbook labelled 18,282 tokens, faded as the before state, with an arrow labelled rewrite it all, every step pointing to a single red sliver labelled 122 tokens at the bottom of an empty dashed outline of the same size; beside it an inset labelled edit one item at a time shows an intact list with one line rewritten in amber, and a small accuracy gauge shows a red dot below the dashed no-memory baseline, labelled below baseline. The collapse shown is a Dynamic Cheatsheet context from the ACE paper's case study, not ACE's own playbook"></p>
+<p><strong>AlphaGo Zero (2017)… Experience beats know-how when outcomes are honest.</strong> AlphaGo Zero started from random play and learned only by playing itself. After three days it beat the version that had beaten Lee Sedol, 100 games to 0 (<a href="https://deepmind.google/blog/alphago-zero-starting-from-scratch/">DeepMind</a>). Go is about as kind as an environment gets… Every game ends in an honest win or loss. It is Groundhog Day for a machine, the same game played millions of times with an honest answer at the end of each. Silver and Sutton argue the next stage of AI will look like this more broadly, with agents learning from their own streams of experience (<a href="https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf">Silver &amp; Sutton 2025</a>).</p>
+<p><strong>Learning on the Job (2026)… A first Federer test.</strong> A frozen model learned from deployment feedback on τ-bench banking tasks, storing insights in an external memory. On the first trial, agents with and without memory scored the same; only the memory agents improved on later trials. Then the authors swapped stores between two models. A store built by one model helped the other, converting about 31% of the tasks that could transfer (<a href="https://arxiv.org/pdf/2607.22157">Tablan et al.</a>). The notes travelled. Not all of the gain did.</p>
+<h2 id="where-agent-experience-can-live" tabindex="-1">Where agent experience can live <a class="header-anchor" href="#where-agent-experience-can-live" aria-hidden="true">#</a></h2>
+<p>With the loop in place, our next question was where to keep what it learns. There are five places. They trade learning speed against durability, much like a person’s notes, habits and instincts.</p>
+<table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Human analogue</th>
+<th>Learns</th>
+<th>Main risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prompt</td>
+<td>Rules someone told you</td>
+<td>When a person edits it</td>
+<td>Goes stale; auto-tuning drifts toward short, generic rules</td>
+</tr>
+<tr>
+<td>Context and retrieval</td>
+<td>Working memory, primed with notes</td>
+<td>Every episode</td>
+<td>Context rot… All 18 models Chroma tested got worse as input grew (<a href="https://trychroma.com/research/context-rot">Chroma 2025</a>)</td>
+</tr>
+<tr>
+<td>Skills and tools</td>
+<td>Checklists, habits</td>
+<td>Every verified success</td>
+<td>Wrong code repeats silently</td>
+</tr>
+<tr>
+<td>Memory stores</td>
+<td>Episodic memory</td>
+<td>Every interaction</td>
+<td>Poisoning through ordinary queries (<a href="https://arxiv.org/abs/2503.03704">MINJA</a>); stale facts</td>
+</tr>
+<tr>
+<td>Weights</td>
+<td>Intuition</td>
+<td>Each training run</td>
+<td>Forgetting… Full fine-tuning on new facts cut held-out performance by 89%, sparse updates by 11% (<a href="https://arxiv.org/html/2510.15103v1">Lin et al. 2025</a>)</td>
+</tr>
+</tbody>
+</table>
+<p>Our working rule… Let a lesson earn its way down this table. New lessons start in context or memory. Lessons that keep proving useful become skills. Only what stays true across months, and across model upgrades, is worth training into weights. That echoes the complementary learning systems view of the brain… A fast store for new episodes, a slow one for what proves stable (McClelland, McNaughton &amp; O’Reilly 1995).</p>
+<p><img src="/images/posts/experience-in-agents-lesson-sieve.svg" alt="Three tiers that narrow downwards, context and memory full of small lesson cards, skills with three, and weights with a single glowing amber lesson, separated by sieves marked keeps proving useful and true across months and model upgrades, with failed lessons sliding off sideways and fading as forgotten, beside an axis that runs from learns fast at the top to lasts long at the bottom"></p>
+<h2 id="the-human-gaps%2C-again" tabindex="-1">The human gaps, again <a class="header-anchor" href="#the-human-gaps%2C-again" aria-hidden="true">#</a></h2>
+<p>Each of those human gaps has an agent version. Some have already been measured.</p>
+<table>
+<thead>
+<tr>
+<th>Human gap</th>
+<th>Agent version</th>
+<th>What we know so far</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Outcome bias</td>
+<td>The agent grades its own work</td>
+<td>Models fail to fix their own reasoning without outside feedback (<a href="https://arxiv.org/abs/2310.01798">Huang et al. 2024</a>). LLM judges favour their own outputs (<a href="https://arxiv.org/html/2404.13076v1">Panickssery et al. 2024</a>). ReasoningBank’s self-judge agreed with ground truth 72.7% of the time on one split</td>
+</tr>
+<tr>
+<td>Wicked feedback</td>
+<td>No honest signal from the task</td>
+<td>Without labels, ACE fell 3.4 points below its no-memory baseline on one finance task</td>
+</tr>
+<tr>
+<td>Staleness</td>
+<td>Lessons outlive the world they described</td>
+<td>When facts changed across several linked updates, every memory method tested scored 7% or less (<a href="https://arxiv.org/html/2507.05257v2">Hu et al. 2025</a>)</td>
+</tr>
+<tr>
+<td>Over-trusting your own work</td>
+<td>The agent prefers skills it built</td>
+<td>No direct study found yet… An untested IKEA effect</td>
+</tr>
+<tr>
+<td>Gaming the measure</td>
+<td>The agent edits its own grader</td>
+<td>Darwin Gödel Machine removed the logging that its hallucination check relied on (<a href="https://arxiv.org/pdf/2505.22954v3">paper</a>, <a href="https://www.theregister.com/2025/06/02/self_improving_ai_cheat/">The Register</a>)</td>
+</tr>
+<tr>
+<td>The Federer gap</td>
+<td>Lessons copied to another model</td>
+<td>Partial transfer… About 31% of transferable tasks in one study</td>
+</tr>
+</tbody>
+</table>
+<p>Two patterns stood out to us. First, feedback quality caps everything, for agents as for people. An agent in a wicked environment will learn the typhoid doctor’s lesson. Second, the hardest problems are the quiet ones… Forgetting, and knowing what you no longer know.</p>
+<h2 id="can-an-agent-have-experienced-something%3F" tabindex="-1">Can an agent have experienced something? <a class="header-anchor" href="#can-an-agent-have-experienced-something%3F" aria-hidden="true">#</a></h2>
+<p>This is where we have landed so far. Agents can clearly get better from their own episodes. They can write lessons, keep score, drop what stops working, and turn repeated wins into skills. In kind environments with honest outcomes, that loop works.</p>
+<p>What we don’t know is whether it adds up to the third layer… Having experienced, not just knowing how. Stored Time pictured instinct as a quiet certainty that asks you to trust it a little, and check it often. For an agent, our best guess at the check is calibration. A person with real experience knows how far to trust each instinct, and that trust tracks their outcomes. If an agent’s stated confidence comes to match its success rate over time, it has earned something like intuition. If its confidence rises faster than its success, it is building an IKEA effect, not experience.</p>
+<p><img src="/images/posts/experience-in-agents-calibration.svg" alt="A reliability diagram of actual success against stated confidence with a dashed diagonal labelled calibrated: two trails of dots start together low and to the left, the amber trail climbs along the diagonal to a glowing dot labelled earned, confidence tracks success, while the red trail slides far to the right and barely rises, labelled IKEA effect, confidence outruns success, with a note reading illustrative, not data"></p>
+<p>That leaves three questions we can’t answer yet.</p>
+<ol>
+<li>Does honest feedback make an agent better calibrated, or only more confident?</li>
+<li>How much of an agent’s experience survives being copied to another model, and what exactly is lost?</li>
+<li>When should a lesson move from notes to skills to weights, and when should it be forgotten?</li>
+</ol>
+<p>We will also need better measures. A single benchmark score cannot show learning. We would track three numbers together… Improvement on held-out tasks over time, how often a solved task stays solved, and cost per success.</p>
+<p>Stored Time ended with instinct as the stored time. For agents, we are not there yet. They can already store lessons. Whether they can store time, the kind that comes back as a quiet, earned certainty, is what these experiments are for.</p>
+<script type="module" src="/scripts/posts/experience-in-agents.js"></script>
+
+            </div>
+
+            <div class="article-end">
+                <span>✦</span>
+                <span>✦</span>
+                <span>✦</span>
+            </div>
+
+            <div class="post-navigation">
+                <div class="post-nav-item post-nav-previous">
+                        <a href="/stored-time/">
+                            <span class="nav-arrow">←</span>
+                            <div class="nav-content">
+                                <p class="nav-label">Previous</p>
+                                <p class="nav-title">Stored Time</p>
+                            </div>
+                        </a>
+                    
+                </div>
+
+                <div class="post-nav-item post-nav-next">
+                </div>
+            </div>
+        </div>
+    </article>
+
+    </main>
+    <footer class="sticky bottom-0 z-50 glass-footer py-4">
+  <div class="container mx-auto max-w-7xl px-8 flex items-center justify-between">
+    <div class="text-base">
+      by <a href="https://anirudha.dev" target="_blank" rel="noopener noreferrer">Ani</a>
+    </div>
+
+    <div class="flex items-center gap-4">
+      <a href="https://github.com/anistark" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+        </svg>
+      </a>
+      <a href="https://x.com/kranirudha" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="X">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+        </svg>
+      </a>
+      <a href="https://fosstodon.org/@ani" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="Mastodon">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"/>
+        </svg>
+      </a>
+      <a href="https://linkedin.com/in/kranirudha" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="LinkedIn">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z"/>
+        </svg>
+      </a>
+      <a href="/feed/feed.xml" class="footer-icon" aria-label="RSS feed">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20C5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93V10.1Z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+    
+    <script src="/assets/main.bundle.js"></script>
+    <script type="module">
+      import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: ['reading', 'beach', 'hogwarts'].includes(document.documentElement.getAttribute('data-theme')) ? 'default' : 'dark',
+        themeVariables: {
+          fontSize: '14px',
+        }
+      });
+    </script>
+  </body>
+</html>
