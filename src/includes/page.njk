@@ -94,7 +94,7 @@
   <body class="flex flex-col min-h-screen">
     <canvas id="ambience-canvas"></canvas>
     {% include 'header.njk' %}
-    <main class="container mx-auto {% block mainMaxWidth %}max-w-7xl{% endblock %} p-8 grow">
+    <main class="container mx-auto {% block mainMaxWidth %}max-w-[1600px]{% endblock %} p-8 grow">
       {% block body %}{% endblock %}
     </main>
     {% include 'footer.njk' %}

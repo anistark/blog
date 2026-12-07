@@ -8,6 +8,7 @@ import readingTime from './filters/reading-time.js';
 import titleCase from './filters/title-case.js';
 import socialCard from './filters/social-image.js';
 import githubCard from './filters/github-card.js';
+import bentoLayout from './filters/bento-layout.js';
 import site from './src/globals/site.json' with { type: 'json' };
 
 export default function (config) {
@@ -58,6 +59,7 @@ export default function (config) {
   config.addFilter('readingTime', readingTime);
   config.addFilter('titleCase', titleCase);
   config.addFilter('socialCard', socialCard);
+  config.addFilter('bentoLayout', bentoLayout);
 
   config.addNunjucksAsyncShortcode('githubCard', githubCard);
   config.addLiquidShortcode('githubCard', githubCard);

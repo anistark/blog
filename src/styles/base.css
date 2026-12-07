@@ -535,15 +535,26 @@ hr {
   padding: 1.5rem;
 }
 
-/* Make entire post item clickable */
-.post-item h2 > a::after {
-  content: '';
+/* Make the entire card clickable. .post-link is a sibling of .post-content
+   that covers the whole card, padding included. Clicks on the text fall
+   through to it; the title and tags stay their own links on top. It hangs off
+   .post-item rather than the title, so theme hover animations that transform
+   the title or content (Cyberpunk's glitch) can't shrink it. */
+.post-item .post-link {
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  inset: 0;
   z-index: 1;
+  display: block;
+  border-radius: inherit;
+  transform: none;
+}
+
+.post-item .post-content {
+  pointer-events: none;
+}
+
+.post-item .post-content a {
+  pointer-events: auto;
 }
 
 .post-item h2 > a:hover {
@@ -1562,6 +1573,11 @@ hr {
 
 .post-grid-card .post-excerpt {
   -webkit-line-clamp: 2;
+}
+
+/* Wide bento cards (see filters/bento-layout.js) get a longer excerpt. */
+.post-grid-card.bento-wide .post-excerpt {
+  -webkit-line-clamp: 3;
 }
 
 @media (max-width: 1023px) {

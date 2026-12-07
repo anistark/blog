@@ -1,3 +1,41 @@
+{# A card in the bento grid. `bento` comes from the bentoLayout filter (see
+   filters/bento-layout.js): the card's column-span classes for each
+   breakpoint, and whether it is wide on large screens, which gets it a longer
+   excerpt and more tags. The 3 passed to bentoLayout is the posts page 1 shows
+   above the grid. #}
+{% macro gridCard(post, bento, site) %}
+    {% set maxTags = 5 if bento.wide else 3 %}
+    <div class="post-item post-grid-card {{ bento.classes }} {% if bento.wide %}bento-wide{% endif %} {% if post.data.featuredImage %}has-background{% endif %}" {% if post.data.featuredImage %}style="background-image: url('{{ post.data.featuredImage }}');"{% endif %}>
+        <a class="post-link" href="{{ post.url | url }}" tabindex="-1" aria-hidden="true"></a>
+        <div class="post-content">
+            <h2 class="mb-2 text-lg md:text-xl {% if bento.wide %}lg:text-2xl{% endif %}">
+                <a class="block" href="{{ post.url | url }}">{{ post.data.title | titleCase }}</a>
+            </h2>
+            <p class="post-excerpt text-sm">{{ post.data.excerpt | truncate(240 if bento.wide else 100) }}</p>
+            <div class="flex flex-col gap-2 mt-auto pt-3">
+                <div class="flex flex-wrap items-center">
+                    {% set tagCount = 0 %}
+                    {% for tag in post.data.tags %}
+                        {%- if tag !== "post" and tagCount < maxTags -%}
+                            <a class="tag {{ tag | replace('.', '') }}" href="{{ site.baseUrl }}tag/{{ tag }}">{{ tag }}</a>
+                            {% set tagCount = tagCount + 1 %}
+                        {%- endif -%}
+                    {% endfor %}
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="created-date text-sm whitespace-nowrap" datetime="{{ post.data.date }}">
+                        {{ post.data.date | dateDisplay }}
+                    </span>
+                    <span class="text-sm opacity-40">·</span>
+                    <span class="reading-time text-sm whitespace-nowrap">
+                        {{ post.templateContent | readingTime }}
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endmacro %}
+
 <div id="posts-container">
     {% set visiblePosts = [] %}
     {% for post in posts %}
@@ -9,10 +47,11 @@
     {% if visiblePosts.length > 0 %}
         {% if pagination.pageNumber == 0 %}
             {# Page 1: Featured + Sidebar #}
-            <div class="magazine-top mb-8 grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div class="magazine-top mb-8 grid grid-cols-1 lg:grid-cols-3 2xl:grid-cols-4 gap-6">
                 {# Featured (large) post - takes 2/3 #}
                 {% set featured = visiblePosts[0] %}
-                <div class="post-item post-featured lg:col-span-2 {% if featured.data.featuredImage %}has-background{% endif %}" {% if featured.data.featuredImage %}style="background-image: url('{{ featured.data.featuredImage }}');"{% endif %}>
+                <div class="post-item post-featured lg:col-span-2 2xl:col-span-3 {% if featured.data.featuredImage %}has-background{% endif %}" {% if featured.data.featuredImage %}style="background-image: url('{{ featured.data.featuredImage }}');"{% endif %}>
+                    <a class="post-link" href="{{ featured.url | url }}" tabindex="-1" aria-hidden="true"></a>
                     <div class="post-content">
                         <div class="featured-label">Latest</div>
                         <h2 class="mb-4 text-2xl md:text-4xl">
@@ -47,6 +86,7 @@
                     {% for post in visiblePosts %}
                         {% if loop.index0 >= 1 and loop.index0 <= 2 %}
                             <div class="post-item post-sidebar flex-1 {% if post.data.featuredImage %}has-background{% endif %}" {% if post.data.featuredImage %}style="background-image: url('{{ post.data.featuredImage }}');"{% endif %}>
+                                <a class="post-link" href="{{ post.url | url }}" tabindex="-1" aria-hidden="true"></a>
                                 <div class="post-content">
                                     <h2 class="mb-2 text-lg md:text-xl">
                                         <a class="block" href="{{ post.url | url }}">{{ post.data.title | titleCase }}</a>
@@ -69,75 +109,18 @@
 
             {# Remaining posts (4th onward) in grid #}
             {% if visiblePosts.length > 3 %}
-                <div id="magazine-grid" class="magazine-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {% for post in visiblePosts %}
-                        {% if loop.index0 >= 3 %}
-                            <div class="post-item post-grid-card {% if post.data.featuredImage %}has-background{% endif %}" {% if post.data.featuredImage %}style="background-image: url('{{ post.data.featuredImage }}');"{% endif %}>
-                                <div class="post-content">
-                                    <h2 class="mb-2 text-lg md:text-xl">
-                                        <a class="block" href="{{ post.url | url }}">{{ post.data.title | titleCase }}</a>
-                                    </h2>
-                                    <p class="post-excerpt text-sm">{{ post.data.excerpt | truncate(100) }}</p>
-                                    <div class="flex flex-col gap-2 mt-3">
-                                        <div class="flex flex-wrap items-center">
-                                            {% set tagCount = 0 %}
-                                            {% for tag in post.data.tags %}
-                                                {%- if tag !== "post" and tagCount < 3 -%}
-                                                    <a class="tag {{ tag | replace('.', '') }}" href="{{ site.baseUrl }}tag/{{ tag }}">{{ tag }}</a>
-                                                    {% set tagCount = tagCount + 1 %}
-                                                {%- endif -%}
-                                            {% endfor %}
-                                        </div>
-                                        <div class="flex items-center gap-2">
-                                            <span class="created-date text-sm whitespace-nowrap" datetime="{{ post.data.date }}">
-                                                {{ post.data.date | dateDisplay }}
-                                            </span>
-                                            <span class="text-sm opacity-40">·</span>
-                                            <span class="reading-time text-sm whitespace-nowrap">
-                                                {{ post.templateContent | readingTime }}
-                                            </span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        {% endif %}
-                    {% endfor %}
+                <div id="magazine-grid" class="magazine-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 gap-6">
+                    {% set gridPosts = visiblePosts.slice(3) %}
+                    {% set bento = pagination.pages | bentoLayout(pagination.pageNumber, 3) %}
+                    {% for post in gridPosts %}{{ gridCard(post, bento[loop.index0], site) }}{% endfor %}
                 </div>
             {% endif %}
 
         {% else %}
             {# Page 2+: Grid-only layout (used by infinite scroll) #}
-            <div id="magazine-grid" class="magazine-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {% for post in visiblePosts %}
-                    <div class="post-item post-grid-card {% if post.data.featuredImage %}has-background{% endif %}" {% if post.data.featuredImage %}style="background-image: url('{{ post.data.featuredImage }}');"{% endif %}>
-                        <div class="post-content">
-                            <h2 class="mb-2 text-lg md:text-xl">
-                                <a class="block" href="{{ post.url | url }}">{{ post.data.title | titleCase }}</a>
-                            </h2>
-                            <p class="post-excerpt text-sm">{{ post.data.excerpt | truncate(100) }}</p>
-                            <div class="flex flex-col gap-2 mt-3">
-                                <div class="flex flex-wrap items-center">
-                                    {% set tagCount = 0 %}
-                                    {% for tag in post.data.tags %}
-                                        {%- if tag !== "post" and tagCount < 3 -%}
-                                            <a class="tag {{ tag | replace('.', '') }}" href="{{ site.baseUrl }}tag/{{ tag }}">{{ tag }}</a>
-                                            {% set tagCount = tagCount + 1 %}
-                                        {%- endif -%}
-                                    {% endfor %}
-                                </div>
-                                <div class="flex items-center gap-2">
-                                    <span class="created-date text-sm whitespace-nowrap" datetime="{{ post.data.date }}">
-                                        {{ post.data.date | dateDisplay }}
-                                    </span>
-                                    <span class="text-sm opacity-40">·</span>
-                                    <span class="reading-time text-sm whitespace-nowrap">
-                                        {{ post.templateContent | readingTime }}
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                {% endfor %}
+            <div id="magazine-grid" class="magazine-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 gap-6">
+                {% set bento = pagination.pages | bentoLayout(pagination.pageNumber, 3) %}
+                {% for post in visiblePosts %}{{ gridCard(post, bento[loop.index0], site) }}{% endfor %}
             </div>
         {% endif %}
     {% endif %}

@@ -46,7 +46,7 @@ export function handleInfiniteScroll() {
         gridContainer = document.createElement("div");
         gridContainer.id = "magazine-grid";
         gridContainer.className =
-          "magazine-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6";
+          "magazine-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 gap-6";
         postsContainer.appendChild(gridContainer);
       }
 

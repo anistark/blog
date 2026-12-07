@@ -1,7 +1,10 @@
 ---
 pagination:
   data: collections.postsWithoutDrafts
-  size: 9
+  # 17 lets the bento grid (filters/bento-layout.js) alternate wide and
+  # all-singles rows at four columns: page 1's 14 grid cards make four rows,
+  # later pages' 17 make five.
+  size: 17
   alias: posts
   reverse: true
 permalink: "/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% endif %}"
