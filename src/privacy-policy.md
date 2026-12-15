@@ -4,7 +4,7 @@ title: Privacy Policy
 path: privacy-policy
 ---
 
-**Last Updated: January 10, 2026**
+**Last Updated: December 15, 2026**
 
 ## Introduction
 
@@ -35,6 +35,16 @@ We use cookies solely for analytics purposes through Google Analytics. These coo
 
 You can disable cookies in your browser settings at any time.
 
+### Location, for the Present Theme Only
+
+The blog has an optional theme called Present, which draws the sky as it is where you are: the time of day, and the weather. It works like this:
+
+- Your location is only requested if you choose the Present theme, and only if you allow it in your browser's permission prompt. No other theme asks for it.
+- Your coordinates are rounded to two decimal places (roughly one kilometre) in your browser. Only the rounded coordinates are used.
+- The rounded coordinates are sent to [Open-Meteo](https://open-meteo.com/), a weather service, to fetch the current weather. Like any web request, it also carries your IP address. Open-Meteo's handling of requests is described in their [terms and privacy notice](https://open-meteo.com/en/terms).
+- The rounded coordinates and the last weather reading are kept in your browser's local storage, so the sky does not have to be fetched again on every page. They are not sent to us, and we do not store them anywhere.
+- You can stop at any time: use "Stop using my location" in the theme's readout in the header, switch to another theme, or withdraw the permission in your browser's site settings. If you decline, the theme still works from your device's clock, without weather.
+
 ## What We Don't Collect
 
 We want to be clear about what we do NOT collect:
@@ -43,7 +53,7 @@ We want to be clear about what we do NOT collect:
 - We do not require registration or user accounts
 - We do not collect payment information
 - We do not use tracking pixels or social media tracking
-- We do not sell or share your data with third parties (except Google Analytics as described)
+- We do not sell or share your data with third parties (except Google Analytics, and Open-Meteo if you turn on the Present theme, as described)
 
 ## How We Use Your Information
 
@@ -65,6 +75,10 @@ To opt out of Google Analytics tracking, you can:
 - Use browser extensions like [Google Analytics Opt-out Browser Add-on](https://tools.google.com/dlpage/gaoptout)
 - Enable "Do Not Track" in your browser settings
 - Block cookies in your browser settings
+
+### Open-Meteo
+
+The Present theme fetches the current weather from [Open-Meteo](https://open-meteo.com/), using your approximate location as described above. Nothing is requested from Open-Meteo unless you have chosen that theme and shared your location.
 
 ## Your Rights (GDPR Compliance)
 

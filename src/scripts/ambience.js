@@ -1,3 +1,6 @@
+import { createPresentRenderer } from './present/sky.js';
+import { getScene, onScene } from './present/index.js';
+
 export function initAmbience() {
   const canvas = document.getElementById('ambience-canvas');
   if (!canvas) return;
@@ -1388,9 +1391,19 @@ export function initAmbience() {
   })();
 
   // ============================================================
+  //  PRESENT — the sky over the reader right now (see present/)
+  // ============================================================
+  const present = createPresentRenderer({
+    ctx,
+    getSize: () => ({ width, height }),
+    getScene,
+    onScene,
+  });
+
+  // ============================================================
   //  MAIN LOOP
   // ============================================================
-  const renderers = { night, forest, beach, cyberpunk, hogwarts };
+  const renderers = { night, forest, beach, cyberpunk, hogwarts, present };
 
   function getTheme() {
     return document.documentElement.getAttribute('data-theme') || 'night';
@@ -1428,6 +1441,7 @@ export function initAmbience() {
 
   function onThemeChange() {
     const theme = getTheme();
+    if (theme !== currentTheme) renderers[currentTheme]?.dispose?.();
     currentTheme = theme;
     if (theme === 'reading') {
       stop();

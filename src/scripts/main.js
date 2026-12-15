@@ -5,6 +5,7 @@ import { handleInfiniteScroll } from './infinite-scroll.js';
 import { initAmbience } from './ambience.js';
 import { handleRelativeDates } from './relative-date.js';
 import { handleRiftMagic } from './rift-magic.js';
+import { initPresent } from './present/index.js';
 import './terminal-block.js';
 import './code-block.js';
 
@@ -13,6 +14,7 @@ if (DEV_MODE) console.log('Dev mode is currently enabled.');
 handlePrivacyPolicyNoticeDismissal();
 handleThemeToggle();
 handleInfiniteScroll();
+initPresent();
 initAmbience();
 handleRelativeDates();
 handleRiftMagic();

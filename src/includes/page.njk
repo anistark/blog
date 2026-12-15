@@ -75,6 +75,15 @@
         if (theme !== 'night') {
           document.documentElement.setAttribute('data-theme', theme);
         }
+        // Present takes its colours from the sky; start from the last ones it had.
+        if (theme === 'present') {
+          try {
+            const palette = JSON.parse(localStorage.getItem('present:palette')) || {};
+            for (const name in palette) {
+              if (name.indexOf('--present-') === 0) document.documentElement.style.setProperty(name, palette[name]);
+            }
+          } catch (e) {}
+        }
       })();
     </script>
 

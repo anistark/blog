@@ -20,6 +20,12 @@ pnpm run new-post "New Post Title"
 
 Create a new post page in draft mode.
 
+### Present theme
+
+The Present theme draws the sky over the reader: sun and moon placed from their location and clock, weather from [Open-Meteo](https://open-meteo.com/). It asks for location when chosen, rounds it to about a kilometre before using it, and falls back to the clock alone if declined. The code is in `src/scripts/present/` and `src/styles/present.css`.
+
+To see a sky other than the real one, add `?sky=` with a weather and/or a time, for example `?sky=storm,21:30` or `?sky=snow`. Weathers: `clear`, `pleasant`, `partly-cloudy`, `cloudy`, `overcast`, `fog`, `drizzle`, `rain`, `heavy-rain`, `showers`, `storm`, `hail`, `sleet`, `snow`, `heavy-snow`, `breezy`, `windy`, `cold`, `hot`.
+
 ### [MIT License ](./LICENSE)
 
 ## Credits/References:
@@ -29,8 +35,12 @@ Create a new post page in draft mode.
 - **Forest theme** — [Photo by Luca Bravo](https://unsplash.com/photos/landscape-photography-of-forest-LAKQ3i-xn84) on Unsplash
 - **Beach theme** — [Photo by Cristofer Maximilian](https://unsplash.com/photos/coconut-tree-near-shore-within-mountain-range-RN6ts8IZ4_0) on Unsplash
 
+### Weather
+
+- **[Open-Meteo](https://open-meteo.com/)** — current weather for the Present theme, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 ### Icons
 
-- **[Lucide](https://lucide.dev/)** — UI icons (theme switcher: moon, book-open, tree-pine, palmtree, cpu, wand-sparkles)
+- **[Lucide](https://lucide.dev/)** — UI icons (theme switcher: moon, book-open, tree-pine, palmtree, cloud-sun, cpu, wand-sparkles; the Present theme's weather readout)
 - **[Simple Icons](https://simpleicons.org/)** — Brand icons (GitHub, X, Mastodon)
 - LinkedIn icon uses a standard inline SVG (not available in Simple Icons)
