@@ -45,7 +45,18 @@ export default function (config) {
       const modeAttr = variant && shellVariants.has(variant) ? ` mode="${variant}"` : '';
       return `<terminal-block${modeAttr}>${escaped}</terminal-block>`;
     }
-    const rendered = defaultFence(tokens, idx, options, env, self);
+    // The syntax highlight plugin emits `text` blocks unescaped, so a placeholder
+    // like <path> would be parsed as a tag and vanish from the page.
+    const escapingText = {
+      ...options,
+      highlight: (str, lang, attrs) =>
+        options.highlight(
+          lang.split('/')[0] === 'text' ? markdownIt.utils.escapeHtml(str) : str,
+          lang,
+          attrs
+        ),
+    };
+    const rendered = defaultFence(tokens, idx, escapingText, env, self);
     const lang = markdownIt.utils.escapeHtml(info.split(/\s+/)[0] || 'text');
     return `<code-block lang="${lang}">${rendered}</code-block>`;
   };
