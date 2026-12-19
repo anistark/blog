@@ -6,7 +6,7 @@ date: 2026-12-19
 updatedDate: 2026-12-19
 featuredImage: /images/posts/soru-cover.png
 socialImage: /images/posts/soru-cover-og.jpg
-draft: true
+draft: false
 tags:
   - post
   - build
