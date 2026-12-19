@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">
+  <title>A grid of 62 tiles, one per evaluation of doctors. As years in practice go up, 32 red tiles, 52%, show doctors getting worse on every measure; 29 grey tiles show mixed results or no clear link; and a single glowing green tile, 2%, shows doctors getting better on every measure</title>
+  <style id="jbm-font">@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}</style>
+  <style>
+    .pop { transform-box: fill-box; transform-origin: 50% 50%; }
+    @keyframes r0 { 0%, 3% { opacity: 0; transform: translateY(5px); } 7%, 92% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
+    .r0 { animation: r0 14s ease-out infinite; }
+    @keyframes r1 { 0%, 5% { opacity: 0; transform: translateY(5px); } 9%, 92% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
+    .r1 { animation: r1 14s ease-out infinite; }
+    @keyframes r2 { 0%, 7% { opacity: 0; transform: translateY(5px); } 11%, 92% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
+    .r2 { animation: r2 14s ease-out infinite; }
+    @keyframes r3 { 0%, 9% { opacity: 0; transform: translateY(5px); } 13%, 92% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
+    .r3 { animation: r3 14s ease-out infinite; }
+    @keyframes g4 { 0%, 20% { opacity: 0; transform: translateY(5px); } 24%, 92% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
+    .g4 { animation: g4 14s ease-out infinite; }
+    @keyframes g5 { 0%, 22% { opacity: 0; transform: translateY(5px); } 26%, 92% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
+    .g5 { animation: g5 14s ease-out infinite; }
+    @keyframes g6 { 0%, 24% { opacity: 0; transform: translateY(5px); } 28%, 92% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
+    .g6 { animation: g6 14s ease-out infinite; }
+    @keyframes g7 { 0%, 26% { opacity: 0; transform: translateY(5px); } 30%, 92% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
+    .g7 { animation: g7 14s ease-out infinite; }
+    @keyframes lred { 0%, 13% { opacity: 0; transform: translateX(-6px); } 18%, 92% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
+    .lred { animation: lred 14s ease-out infinite; }
+    @keyframes lgrey { 0%, 30% { opacity: 0; transform: translateX(-6px); } 35%, 92% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
+    .lgrey { animation: lgrey 14s ease-out infinite; }
+    @keyframes green { 0%, 40% { opacity: 0; transform: scale(0.4); } 46%, 92% { opacity: 1; transform: scale(1); } 97%, 100% { opacity: 0; transform: scale(1); } }
+    .green { animation: green 14s ease-out infinite; }
+    @keyframes ring { 0%, 45% { opacity: 0; transform: scale(1.6); } 50%, 92% { opacity: 1; transform: scale(1); } 97%, 100% { opacity: 0; transform: scale(1); } }
+    .ring { animation: ring 14s ease-out infinite; }
+    @keyframes lgreen { 0%, 48% { opacity: 0; transform: translateX(-6px); } 54%, 92% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; transform: none; } }
+    .lgreen { animation: lgreen 14s ease-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12151c"/><stop offset="1" stop-color="#0a0c10"/></linearGradient>
+    <radialGradient id="sheen" cx="0.5" cy="0" r="0.85"><stop offset="0" stop-color="#ffffff" stop-opacity="0.06"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/></linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2676b"/><stop offset="1" stop-color="#f2676b" stop-opacity="0.72"/></linearGradient>
+  </defs>
+
+  <rect width="1000" height="460" rx="20" fill="url(#bg)"/>
+  <rect width="1000" height="460" rx="20" fill="url(#sheen)"/>
+  <rect x="0.5" y="0.5" width="999" height="459" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <circle cx="52" cy="44" r="3.5" fill="#f5b544"/>
+  <text x="66" y="48" font-size="12" letter-spacing="2.4" fill="#7d8597">62 EVALUATIONS OF DOCTORS</text>
+
+  <g>
+    <rect x="150" y="96" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="190" y="96" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="230" y="96" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="270" y="96" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="310" y="96" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="350" y="96" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="390" y="96" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="430" y="96" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="150" y="136" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="190" y="136" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="230" y="136" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="270" y="136" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="310" y="136" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="350" y="136" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="390" y="136" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="430" y="136" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="150" y="176" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="190" y="176" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="230" y="176" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="270" y="176" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="310" y="176" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="350" y="176" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="390" y="176" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="430" y="176" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="150" y="216" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="190" y="216" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="230" y="216" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="270" y="216" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="310" y="216" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="350" y="216" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="390" y="216" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="430" y="216" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="150" y="256" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="190" y="256" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="230" y="256" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="270" y="256" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="310" y="256" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="350" y="256" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="390" y="256" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="430" y="256" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="150" y="296" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="190" y="296" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="230" y="296" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="270" y="296" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="310" y="296" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="350" y="296" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="390" y="296" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="430" y="296" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="150" y="336" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="190" y="336" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="230" y="336" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="270" y="336" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="310" y="336" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="350" y="336" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="390" y="336" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="430" y="336" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="150" y="376" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="190" y="376" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="230" y="376" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="270" y="376" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="310" y="376" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="350" y="376" width="34" height="34" rx="7" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+  </g>
+  <g>
+    <g class="r0"><rect x="150" y="96" width="34" height="34" rx="7" fill="url(#red)"/><path d="M157 97.5 H177" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r0"><rect x="190" y="96" width="34" height="34" rx="7" fill="url(#red)"/><path d="M197 97.5 H217" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r0"><rect x="230" y="96" width="34" height="34" rx="7" fill="url(#red)"/><path d="M237 97.5 H257" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r0"><rect x="270" y="96" width="34" height="34" rx="7" fill="url(#red)"/><path d="M277 97.5 H297" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r0"><rect x="310" y="96" width="34" height="34" rx="7" fill="url(#red)"/><path d="M317 97.5 H337" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r0"><rect x="350" y="96" width="34" height="34" rx="7" fill="url(#red)"/><path d="M357 97.5 H377" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r0"><rect x="390" y="96" width="34" height="34" rx="7" fill="url(#red)"/><path d="M397 97.5 H417" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r0"><rect x="430" y="96" width="34" height="34" rx="7" fill="url(#red)"/><path d="M437 97.5 H457" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r1"><rect x="150" y="136" width="34" height="34" rx="7" fill="url(#red)"/><path d="M157 137.5 H177" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r1"><rect x="190" y="136" width="34" height="34" rx="7" fill="url(#red)"/><path d="M197 137.5 H217" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r1"><rect x="230" y="136" width="34" height="34" rx="7" fill="url(#red)"/><path d="M237 137.5 H257" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r1"><rect x="270" y="136" width="34" height="34" rx="7" fill="url(#red)"/><path d="M277 137.5 H297" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r1"><rect x="310" y="136" width="34" height="34" rx="7" fill="url(#red)"/><path d="M317 137.5 H337" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r1"><rect x="350" y="136" width="34" height="34" rx="7" fill="url(#red)"/><path d="M357 137.5 H377" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r1"><rect x="390" y="136" width="34" height="34" rx="7" fill="url(#red)"/><path d="M397 137.5 H417" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r1"><rect x="430" y="136" width="34" height="34" rx="7" fill="url(#red)"/><path d="M437 137.5 H457" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r2"><rect x="150" y="176" width="34" height="34" rx="7" fill="url(#red)"/><path d="M157 177.5 H177" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r2"><rect x="190" y="176" width="34" height="34" rx="7" fill="url(#red)"/><path d="M197 177.5 H217" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r2"><rect x="230" y="176" width="34" height="34" rx="7" fill="url(#red)"/><path d="M237 177.5 H257" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r2"><rect x="270" y="176" width="34" height="34" rx="7" fill="url(#red)"/><path d="M277 177.5 H297" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r2"><rect x="310" y="176" width="34" height="34" rx="7" fill="url(#red)"/><path d="M317 177.5 H337" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r2"><rect x="350" y="176" width="34" height="34" rx="7" fill="url(#red)"/><path d="M357 177.5 H377" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r2"><rect x="390" y="176" width="34" height="34" rx="7" fill="url(#red)"/><path d="M397 177.5 H417" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r2"><rect x="430" y="176" width="34" height="34" rx="7" fill="url(#red)"/><path d="M437 177.5 H457" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r3"><rect x="150" y="216" width="34" height="34" rx="7" fill="url(#red)"/><path d="M157 217.5 H177" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r3"><rect x="190" y="216" width="34" height="34" rx="7" fill="url(#red)"/><path d="M197 217.5 H217" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r3"><rect x="230" y="216" width="34" height="34" rx="7" fill="url(#red)"/><path d="M237 217.5 H257" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r3"><rect x="270" y="216" width="34" height="34" rx="7" fill="url(#red)"/><path d="M277 217.5 H297" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r3"><rect x="310" y="216" width="34" height="34" rx="7" fill="url(#red)"/><path d="M317 217.5 H337" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r3"><rect x="350" y="216" width="34" height="34" rx="7" fill="url(#red)"/><path d="M357 217.5 H377" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r3"><rect x="390" y="216" width="34" height="34" rx="7" fill="url(#red)"/><path d="M397 217.5 H417" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g class="r3"><rect x="430" y="216" width="34" height="34" rx="7" fill="url(#red)"/><path d="M437 217.5 H457" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+  </g>
+  <g>
+    <g class="g4"><rect x="150" y="256" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g4"><rect x="190" y="256" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g4"><rect x="230" y="256" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g4"><rect x="270" y="256" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g4"><rect x="310" y="256" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g4"><rect x="350" y="256" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g4"><rect x="390" y="256" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g4"><rect x="430" y="256" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g5"><rect x="150" y="296" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g5"><rect x="190" y="296" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g5"><rect x="230" y="296" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g5"><rect x="270" y="296" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g5"><rect x="310" y="296" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g5"><rect x="350" y="296" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g5"><rect x="390" y="296" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g5"><rect x="430" y="296" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g6"><rect x="150" y="336" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g6"><rect x="190" y="336" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g6"><rect x="230" y="336" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g6"><rect x="270" y="336" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g6"><rect x="310" y="336" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g6"><rect x="350" y="336" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g6"><rect x="390" y="336" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g6"><rect x="430" y="336" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g7"><rect x="150" y="376" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g7"><rect x="190" y="376" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g7"><rect x="230" y="376" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g7"><rect x="270" y="376" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+    <g class="g7"><rect x="310" y="376" width="34" height="34" rx="7" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.13"/></g>
+  </g>
+  <g class="ring pop"><rect x="344" y="370" width="46" height="46" rx="11" fill="none" stroke="#5ad08a" stroke-opacity="0.55" stroke-width="1.5"/></g>
+  <g class="green pop"><rect x="350" y="376" width="34" height="34" rx="7" fill="#5ad08a" filter="url(#glow)"/><path d="M357 377.5 H377" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/></g>
+
+  <text x="540" y="110" font-size="14" fill="#7d8597">as years in practice go up</text>
+
+  <g class="lred">
+    <line x1="478" y1="173" x2="532" y2="173" stroke="#f2676b" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="596" y="182" text-anchor="end" font-size="26" font-weight="700" fill="#f2676b">52%</text>
+    <text x="612" y="179" font-size="16" fill="#eef1f6">worse on every measure</text>
+  </g>
+  <g class="lgrey">
+    <line x1="478" y1="313" x2="598" y2="313" stroke="#7d8597" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="612" y="319" font-size="16" fill="#7d8597">mixed or no clear link</text>
+  </g>
+  <g class="lgreen">
+    <line x1="394" y1="393" x2="550" y2="393" stroke="#5ad08a" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="596" y="402" text-anchor="end" font-size="26" font-weight="700" fill="#5ad08a">2%</text>
+    <text x="612" y="399" font-size="16" fill="#eef1f6">better on every measure</text>
+  </g>
+
+  <text x="150" y="436" font-size="12" fill="#5a6273">one tile = one evaluation</text>
+  <text x="952" y="436" text-anchor="end" font-size="12" fill="#5a6273">Choudhry et al. 2005</text>
+</svg>
