@@ -164,6 +164,12 @@ a {
   color: var(--text-heading);
 }
 
+/* The site name in the header, an h1 on the listing and a span elsewhere. */
+.site-title {
+  @apply font-bold;
+  color: var(--text-heading);
+}
+
 h1 {
   @apply text-5xl;
   line-height: 1;
@@ -916,6 +922,54 @@ hr {
   }
 }
 
+/* How to cite the post */
+.cite-post {
+  padding: 1.5rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+}
+
+.cite-post h2 {
+  @apply text-xl;
+  margin: 0 0 0.75rem;
+  line-height: 1.75rem;
+}
+
+.cite-post p {
+  margin: 0 0 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.cite-post .cite-request {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.cite-post .cite-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.cite-post .cite-actions[hidden] {
+  display: none;
+}
+
+.cite-post button {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.875rem;
+  color: var(--text-heading);
+  background: transparent;
+  border: 1px solid var(--border-color-hover);
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.cite-post button:hover {
+  border-color: var(--accent-primary);
+}
+
 /* Post navigation */
 .post-navigation {
   display: flex;
@@ -1115,8 +1169,11 @@ hr {
   gap: 1rem;
 }
 
-.post-title-row h2 {
+/* The page's h1, set at the size of a section heading. */
+.post-title-row h1 {
+  @apply text-3xl;
   margin: 0;
+  line-height: 2.25rem;
 }
 
 .draft-badge {

@@ -16,7 +16,7 @@ tags:
 
 Communication is a key in any ecosystem. Now with more cross-chain communication getting sorted using bridges, it's high time to sort on-chain communications as well. Particularly, referencing of composable smart contract functionalities within the same chain.
 
-# On-Chain Immutability
+## On-Chain Immutability
 
 Blockchains in general are isolated networks. Smart contracts are even further isolated in the network given that they record data that are immutable. Any update to their state records a new transaction cumulatively records the updated state. This is known and also creates a historical trail for later review and audit. There's no problem is this process expect it's not possible to update the smart contract code itself.
 
@@ -50,7 +50,7 @@ mapping(uint256 => address) private _owners;
 
 Anyway, regardless of the implementation, this is industry standard at the moment. If in case you'd want to add some conditions or enhance this function in your own contract, you'd need to override this further.
 
-## Overriden
+### Overriden
 
 Say we want to check for temporary ownership, like a rental ownership, which is time bound. We can not edit the original mapping of course. There's 2 ways:
 
@@ -86,7 +86,7 @@ Great, now our existing function `ownerOf` can serve as the modified version of 
 
 However, here's where things get interesting...
 
-# Imported Smart Contracts
+## Imported Smart Contracts
 
 The problem in above way is that we would need to burn all tokens from old smart contract and re-mint in new one in order for them to enable `expiry` in ownership. Which would lead to losing all history of the said tokens. So, how do we deal with this?
 
@@ -130,7 +130,7 @@ So, what's happening here is overloading (*not really since we're using a differ
 
 ![](/images/posts/a3be6cb7-aa15-476d-8a38-ae3f0221cc0b.png)
 
-# Shared State
+## Shared State
 
 Here's where the concept of Shared State comes in. Here's to proposing a shared state system which allows to update the state of original contract if the same state is being dealt with on an extended contract.
 

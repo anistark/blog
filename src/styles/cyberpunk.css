@@ -61,7 +61,8 @@
 [data-theme='cyberpunk'] h3,
 [data-theme='cyberpunk'] h4,
 [data-theme='cyberpunk'] h5,
-[data-theme='cyberpunk'] h6 {
+[data-theme='cyberpunk'] h6,
+[data-theme='cyberpunk'] .site-title {
   font-family: var(--cp-display);
   letter-spacing: 0.02em;
 }
@@ -74,7 +75,7 @@
 }
 
 /* Chromatic aberration on the big headings. */
-[data-theme='cyberpunk'] .post-title-row h2,
+[data-theme='cyberpunk'] .post-title-row h1,
 [data-theme='cyberpunk'] .content > h2 {
   text-shadow: -2px 0 rgba(0, 255, 65, 0.7), 2px 0 rgba(0, 240, 255, 0.55);
 }
@@ -149,7 +150,7 @@
   box-shadow: 0 -8px 32px rgba(0, 240, 255, 0.12);
 }
 
-[data-theme='cyberpunk'] .glass-header h1 {
+[data-theme='cyberpunk'] .site-title {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -160,7 +161,7 @@
   filter: drop-shadow(0 0 6px rgba(0, 240, 255, 0.45));
 }
 
-[data-theme='cyberpunk'] .glass-header a:hover h1 {
+[data-theme='cyberpunk'] .glass-header a:hover .site-title {
   animation: cp-glitch 0.6s steps(2, end) both;
 }
 
@@ -412,7 +413,8 @@
 [data-theme='cyberpunk'] .terminal-dot-yellow { background: var(--cp-yellow); }
 [data-theme='cyberpunk'] .terminal-dot-green { background: var(--cp-cyan); }
 
-/* Post navigation, GitHub card, draft badge */
+/* Citation, post navigation, GitHub card, draft badge */
+[data-theme='cyberpunk'] .cite-post,
 [data-theme='cyberpunk'] .post-nav-item a,
 [data-theme='cyberpunk'] .github-card {
   border-radius: 0;
@@ -434,6 +436,7 @@
   color: var(--cp-yellow);
 }
 
+[data-theme='cyberpunk'] .cite-post button,
 [data-theme='cyberpunk'] .github-card-avatar-wrap,
 [data-theme='cyberpunk'] .github-card-pill,
 [data-theme='cyberpunk'] .draft-badge {
@@ -459,7 +462,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  [data-theme='cyberpunk'] .glass-header a:hover h1,
+  [data-theme='cyberpunk'] .glass-header a:hover .site-title,
   [data-theme='cyberpunk'] .post-item::after,
   [data-theme='cyberpunk'] .post-item .post-content,
   [data-theme='cyberpunk'] .post-item h2 > a,

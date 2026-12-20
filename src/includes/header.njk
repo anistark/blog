@@ -3,7 +3,9 @@
     <div class="flex items-center gap-3">
       <a href="{{ site.baseUrl }}" class="flex items-center gap-3">
         <img src="{{ site.baseUrl }}ani.png" alt="{{ site.name }} logo" class="w-10 h-10 object-cover">
-        <h1 class="text-2xl leading-none m-0">{{ site.name }}</h1>
+        {# Only the post listing has no title of its own, so only there is the site name the h1. #}
+        {% set siteTitleTag = 'span' if title else 'h1' %}
+        <{{ siteTitleTag }} class="site-title text-2xl leading-none m-0">{{ site.name }}</{{ siteTitleTag }}>
       </a>
     </div>
 

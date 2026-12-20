@@ -1,0 +1,20 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>{{ site.url }}/</loc>
+    <lastmod>{{ (collections.postsWithoutDrafts | getNewestCollectionItemDate).toISOString().slice(0, 10) }}</lastmod>
+  </url>
+  <url>
+    <loc>{{ site.author.aboutPath | url | absoluteUrl(site.url) }}</loc>
+  </url>
+  {%- for post in collections.postsWithoutDrafts | reverse %}
+  <url>
+    <loc>{{ post.url | url | absoluteUrl(site.url) }}</loc>
+    <lastmod>{{ (post.data.updatedDate or post.date).toISOString().slice(0, 10) }}</lastmod>
+  </url>
+  {%- endfor %}
+</urlset>

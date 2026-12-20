@@ -27,7 +27,7 @@ In the anime *Hunter x Hunter*, the incentive system plays a crucial role in dri
 
 ![](https://storage.googleapis.com/papyrus_images/e86642535ce1826c72f6dfce2ebc8bc4.webp)
 
-# **The Hunter Exam**
+## **The Hunter Exam**
 
 The most prominent example of an incentive system in *Hunter x Hunter* is the Hunter Exam, which is designed to evaluate the potential of aspiring Hunters. This exam offers various incentives and motivations for participants, leading to a competitive environment.
 
@@ -88,7 +88,7 @@ Another significant incentive system is the auction and underworld dealings that
 
 > In *Hunter x Hunter*, the various incentive systems—ranging from the Hunter Exam to the Nen system and the underworld dealings—serve to shape character motivations, drive the plot, and explore deeper themes of morality, competition, and personal growth. The complexity of these systems reflects the series' intricate storytelling, making it a rich exploration of human desires and the consequences of pursuing them.
 
-# Tower of God
+## Tower of God
 
 ![](https://storage.googleapis.com/papyrus_images/4255d41e189d4a71c5019525b6fe3aff.webp)
 
@@ -129,7 +129,7 @@ The various tests within the Tower are structured to foster competition among re
 
 > In *Tower of God*, the incentive system is multifaceted, shaping the motivations and actions of characters as they navigate the challenges of the Tower. The interplay between personal desires, competition, and the hierarchical structure of regulars and rankers creates a rich narrative landscape. The series delves into the complexities of ambition, sacrifice, and the human experience, making the incentive system an integral part of its storytelling.
 
-# Solo Levelling
+## Solo Levelling
 
 ![](https://storage.googleapis.com/papyrus_images/5f1adb41dd6c0f8fbb953384332a7b81.jpg)
 

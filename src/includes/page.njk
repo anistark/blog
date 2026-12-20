@@ -49,6 +49,10 @@
     {%- endif %}{% endfor %}
     {%- endif %}
 
+    {%- if isArticle %}
+    <script type="application/ld+json">{{ { title: title, excerpt: excerpt, date: date, updatedDate: updatedDate, url: pageUrl, image: card.url, tags: tags } | articleSchema | safe }}</script>
+    {%- endif %}
+
     {# Twitter #}
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{ pageTitle | safe }}">
@@ -62,6 +66,8 @@
 
     <link rel="icon" type="image/png" href="{{ site.baseUrl }}me.png" />
     <link rel="alternate" type="application/atom+xml" title="{{ site.name }}" href="{{ site.url }}{{ site.feed.path }}" />
+
+    <link rel="describedby" type="text/plain" title="Guide for AI agents" href="{{ '/llms.txt' | url }}" />
 
     <title>{% if metaTitle %}{{ metaTitle | titleCase }}{% else %}{{ title | titleCase }}{% endif %}{% if metaTitle or title %} | {% endif %}{{ site.name }}</title>
 

@@ -5,7 +5,15 @@
   "baseUrl": "/",
   "author": {
     "handle": "@kranirudha",
-    "name": "Kumar Anirudha"
+    "name": "Kumar Anirudha",
+    "url": "https://anirudha.dev",
+    "aboutPath": "/about/",
+    "profiles": [
+      "https://github.com/anistark",
+      "https://x.com/kranirudha",
+      "https://fosstodon.org/@ani",
+      "https://linkedin.com/in/kranirudha"
+    ]
   },
   "images": {
     "og": "og.png"

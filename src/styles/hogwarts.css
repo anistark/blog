@@ -114,7 +114,8 @@
 [data-theme='hogwarts'] h3,
 [data-theme='hogwarts'] h4,
 [data-theme='hogwarts'] h5,
-[data-theme='hogwarts'] h6 {
+[data-theme='hogwarts'] h6,
+[data-theme='hogwarts'] .site-title {
   font-family: var(--hw-fell);
   font-weight: 400;
 }
@@ -145,7 +146,7 @@
   border-top: 3px double var(--hw-ink-soft);
 }
 
-[data-theme='hogwarts'] .glass-header h1 {
+[data-theme='hogwarts'] .site-title {
   font-family: var(--hw-fell-sc);
   letter-spacing: 0.04em;
 }
@@ -341,6 +342,10 @@
   letter-spacing: 0.1em;
 }
 
+[data-theme='hogwarts'] .prophet-motto::before {
+  content: "The wizarding world's beguiling broadsheet of choice";
+}
+
 [data-theme='hogwarts'] .prophet-motto {
   order: -2;
   text-align: center;
@@ -358,7 +363,7 @@
   margin: 0.6rem 0 0.1rem;
 }
 
-[data-theme='hogwarts'] .post-article .post-title-row h2 {
+[data-theme='hogwarts'] .post-article .post-title-row h1 {
   font-family: var(--hw-blackletter);
   font-size: clamp(2.3rem, 7vw, 4.5rem);
   line-height: 1.12;
@@ -506,6 +511,7 @@
 [data-theme='hogwarts'] .code-block,
 [data-theme='hogwarts'] .terminal-block,
 [data-theme='hogwarts'] .github-card,
+[data-theme='hogwarts'] .cite-post,
 [data-theme='hogwarts'] .post-nav-item a {
   background: rgba(255, 250, 235, 0.55);
   backdrop-filter: none;
@@ -532,6 +538,10 @@
 
 [data-theme='hogwarts'] .terminal-prompt {
   color: var(--hw-crimson);
+}
+
+[data-theme='hogwarts'] .cite-post button {
+  border-radius: 2px;
 }
 
 [data-theme='hogwarts'] .post-nav-item .nav-label {

@@ -33,7 +33,7 @@ However, designing effective incentive systems requires understanding our psycho
 
 Incentive systems are not one-size-fits-all. They must be adaptable, transparent, and aligned with the broader values and goals of the organization or community. When executed well, they can significantly enhance performance, engagement, and innovation. But, don't take my word for it. Let's take a trip through time.
 
-# The Origin Story
+## The Origin Story
 
 From the earliest days, we understood that offering something desirable—like food, shelter, or status—could motivate individuals or groups to act in certain ways. These foundational ideas evolved over time, shaping how modern societies and organizations drive productivity and success.
 
@@ -108,7 +108,7 @@ In the end, the incentive system in *Nosedive* proves unsustainable. Lacie’s o
 
 > The incentive system in *Black Mirror's* *Nosedive* illustrates how an over-reliance on ratings, approval, and superficial metrics can distort our behavior and relationships. While it rewards politeness, success, and conformity, it also suppresses individuality, authenticity, and emotional expression. The episode serves as a cautionary tale about how unchecked incentive systems, driven by external validation, can lead to societal and personal dysfunction.
 
-# Game Theory
+## Game Theory
 
 ![](https://storage.googleapis.com/papyrus_images/d4e6e283facf03e0a937ce8da978cbec.png)
 

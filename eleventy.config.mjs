@@ -7,6 +7,9 @@ import dateDisplay from './filters/date-display.js';
 import readingTime from './filters/reading-time.js';
 import titleCase from './filters/title-case.js';
 import socialCard from './filters/social-image.js';
+import citation from './filters/citation.js';
+import articleSchema from './filters/article-schema.js';
+import summary from './filters/summary.js';
 import githubCard from './filters/github-card.js';
 import bentoLayout from './filters/bento-layout.js';
 import site from './src/globals/site.json' with { type: 'json' };
@@ -71,6 +74,9 @@ export default function (config) {
   config.addFilter('titleCase', titleCase);
   config.addFilter('socialCard', socialCard);
   config.addFilter('bentoLayout', bentoLayout);
+  config.addFilter('citation', citation);
+  config.addFilter('articleSchema', articleSchema);
+  config.addFilter('summary', summary);
 
   config.addNunjucksAsyncShortcode('githubCard', githubCard);
   config.addLiquidShortcode('githubCard', githubCard);

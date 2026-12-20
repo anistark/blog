@@ -20,6 +20,10 @@ pnpm run new-post "New Post Title"
 
 Create a new post page in draft mode.
 
+### Citations and AI agents
+
+Every post ends with a "Cite this post" box, built by `filters/citation.js`. The author's name and links come from `src/globals/site.json`. The build also writes `/sitemap.xml`, `/robots.txt` and `/llms.txt`, which lists every published post with the first lines of its excerpt.
+
 ### Present theme
 
 The Present theme draws the sky over the reader: sun and moon placed from their location and clock, weather from [Open-Meteo](https://open-meteo.com/). It asks for location when chosen, rounds it to about a kilometre before using it, and falls back to the clock alone if declined. The code is in `src/scripts/present/` and `src/styles/present.css`.

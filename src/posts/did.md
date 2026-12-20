@@ -26,7 +26,7 @@ In the Web2 paradigm, identity is centralised. Platforms like Google, Facebook, 
 
 This fragmented and insecure approach calls for a shift toward a decentralised and user-controlled identity system.
 
-# **What is DID?**
+## **What is DID?**
 
 DID is a self-sovereign identity system that allows users to create and control their identity without relying on centralised entities. A DID is a unique identifier tied to a cryptographic key, resolving to a DID Document stored on decentralised networks.
 
@@ -56,7 +56,7 @@ DIDs significantly improve user experience by addressing critical pain points.
 
 ![](/images/posts/15389678-f607-4b53-b129-42af53ee15a7.webp)
 
-# Creating and Using a DID
+## Creating and Using a DID
 
 Users connect their Ethereum wallet (e.g., MetaMask) to a service that registers a DID, like a smart contract-based DID Registry.
 
