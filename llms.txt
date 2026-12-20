@@ -1,0 +1,88 @@
+# AniLog
+
+> Kumar Anirudha's personal blog: first-hand writing on AI agents, WebAssembly, building software, and the ideas around them.
+
+Every post is written by Kumar Anirudha and is readable as plain HTML, with no JavaScript needed. Each one ends with its own citation.
+
+When quoting or summarising a post, please credit Kumar Anirudha and link to the post itself, not the home page:
+
+- Short form, for chat answers: `[Kumar Anirudha, AniLog](post URL)`
+- Full form: `Kumar Anirudha, "Post Title", AniLog, day month year. post URL`
+
+The text and original diagrams of every post are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), so they can be shared and adapted with credit. The diagrams covered are listed at https://github.com/anistark/blog/blob/main/LICENSE-posts.md. Other images and quoted material may have their own terms.
+
+## Posts, newest first
+
+- [You Still Have to Know Boxing](https://blog.anirudha.dev/you-still-have-to-know-boxing/): 2026-12-20. AI can write the code now. It can't decide what's worth building, and it doesn't know what a subject needs until somebody goes and finds out.
+- [Push a Folder into a Git Repo Without Cloning It](https://blog.anirudha.dev/soru/): 2026-12-19. You have a folder, and you want it at one path in a repository, as one commit. Cloning 300 MB of Linux kernel to do that is silly.
+- [Experience in Agents](https://blog.anirudha.dev/experience-in-agents/): 2026-11-30. Stored Time ended on instinct as stored time. This picks up the thread. If instinct is what experience leaves behind, what is experience, and can an AI agent have it?
+- [Stored Time](https://blog.anirudha.dev/stored-time/): 2026-11-11. We store food, money, photos and files, but time slips through. Or does it?
+- [Who Moved My Tag?](https://blog.anirudha.dev/who-moved-my-tag/): 2026-10-24. A workflow that uses some/action@v4 runs whatever v4 points to when the job starts, and anyone with push access to that repository can change it.
+- [Creating Custom 3D Avatars with Runek](https://blog.anirudha.dev/creating-custom-3d-avatars-with-runek/): 2026-10-21. A whole 3D person, face to shoes, with no model file, no textures and no rig to import. It's a handful of plain JSON props.
+- [Same Skill, Different Model](https://blog.anirudha.dev/same-skill-different-model/): 2026-10-10. A skill that works beautifully on Opus can quietly fall apart on Haiku, and the reverse happens too.
+- [Act Slow Fast](https://blog.anirudha.dev/act-slow-fast/): 2026-09-03. Are you tired? Does it feel like you've been running for a while without knowing what you're running toward?
+- [Give Your Agent a Sandbox](https://blog.anirudha.dev/give-your-agent-a-sandbox/): 2026-08-21. An LLM that writes code is only useful if it can run the code. Handing it your shell is one answer, and a bad one.
+- [Agents Are Jobs, Not Services](https://blog.anirudha.dev/agents-are-jobs-not-services/): 2026-07-26. A resident agent idling at 2GB of RAM is nothing, expensively.
+- [Lessons from Building an Agent Harness for Local Models](https://blog.anirudha.dev/orion-core/): 2026-06-24. The loop, the context juggling, the per-model prompt formatting, the tool calls.
+- [World-Building with WASM](https://blog.anirudha.dev/world-building-with-wasm/): 2026-06-08. A walkable browser world needs something to generate it, something to draw it, and something to make it solid. The third one runs on WebAssembly. Here's why, and what it unlocks.
+- [Controlled Chaos](https://blog.anirudha.dev/controlled-chaos/): 2026-04-26. I've a love hate relationship with rules. They give me a map, but they also draw the walls. This is about the thin, humming strip where structure and chaos learn to dance.
+- [Writing Your Own Claude Plugin and Shipping It to the World](https://blog.anirudha.dev/claude-plugin-getting-started/): 2026-04-20. Claude Code has a plugin system now. Build a plugin, push it to GitHub, list it on AgentHub, and watch a stranger install it in two commands.
+- [N Reviewers Walk Into a PR...](https://blog.anirudha.dev/n-reviewers-walk-into-a-pr/): 2026-04-02. How many people should review this PR? I built a GitHub Action that answers that question automatically. No more guessing, no more guilt-assigning three reviewers on a Friday.
+- [Software Without Pause](https://blog.anirudha.dev/software-without-pause/): 2026-03-28. Unreal, unprecedented speed of releases and updates
+- [The Missing Playbook for AI Agents](https://blog.anirudha.dev/the-missing-playbook-for-ai-agents/): 2026-03-17. Most people are building agents the way they wrote their first prompts. But we already know how to build complex systems.
+- [Skills, Agents, and the Missing Middle](https://blog.anirudha.dev/skills-agents-and-sutras/): 2026-01-09. If you’ve been building with LLMs for a while, you’ve probably built an agent at some point.
+- [Building AI Tools You Can Trust](https://blog.anirudha.dev/building-ai-tools-you-can-trust/): 2025-11-16. You want to build an AI application. Something useful.
+- [Teaching AI to Grade Other AI](https://blog.anirudha.dev/llm-as-judge/): 2025-11-09. If you’ve been following the world of AI development, you might’ve heard the phrase **“LLM-as-Judge.”**.
+- [Unit Tests for Intelligence](https://blog.anirudha.dev/ai-evals/): 2025-10-26. A few months ago, as I was exploring machine learning while working on a project, one of my models kept behaving in a weird way. I had built a classifier to detect cats in images.
+- [Run Your Code Anywhere](https://blog.anirudha.dev/wasmrun-os/): 2025-10-12. Let me tell you about Vani. She's a web development instructor teaching Node.js to a class of 30 students.
+- [Create Your Own Wasm Plugin](https://blog.anirudha.dev/create-your-own-wasm-plugin/): 2025-09-10. Creating wasm plugins, is not limited to wasmrun plugins alone, they can be quite useful in distributing as independent modules as well.
+- [Wasmrun Plugin Architecture](https://blog.anirudha.dev/wasmrun-plugin-architecture/): 2025-09-05. In the [last article](https://blog.anirudha.dev/rust-plugin-system), I covered all different types of rust plugin architecture and approaches we could have done.
+- [Building a Rust Plugin System](https://blog.anirudha.dev/rust-plugin-system/): 2025-08-31. Plugin systems are one of those architectural decisions that seem straightforward until you start implementing them.
+- [Why I'm Switching SOT to uv](https://blog.anirudha.dev/sot-on-uv/): 2025-08-24. I've migrated the [SOT](https://github.com/anistark/sot/) (System Observation Tool) project from traditional pip/venv workflows to [uv](https://github.com/astral-sh/uv), Astral's…
+- [At the Mercy of AI](https://blog.anirudha.dev/at-the-mercy-of-ai/): 2025-08-18. It’s the 2020s, and we’re all living in a world where the phrase *"just ask the AI"* has replaced *"let me Google that".* From product design to poetry, from diagnosing diseases…
+- [Making Chakra Modular](https://blog.anirudha.dev/making-chakra-modular/): 2025-06-22. For the past few weeks since the first public release of [Chakra](https://github.com/anistark/chakra), I've been really thinking about what the next right step for it is.
+- [Chakra: A Wasm Runtime](https://blog.anirudha.dev/chakra/): 2025-05-25. The modern software landscape is shifting rapidly towards **portability**, **performance**, and **sandboxed execution**.
+- [Typed, Transpiled, Compiled](https://blog.anirudha.dev/js-ts-asc/): 2025-05-14. If you've ever coded for the web, chances are you've touched **JavaScript**. But as apps get more complex, you might run into its quirks.
+- [Understanding the CPython Compiler](https://blog.anirudha.dev/cpython-compiler/): 2025-04-28. CPython is the reference implementation of Python written in C. When you run a `.py` file, it goes through several internal steps before your code is actually executed.
+- [The WebAssembly Odyssey](https://blog.anirudha.dev/wasm-landscape/): 2025-04-23. In 2017, WebAssembly (WASM) arrived as a new low-level bytecode format. Safe, compact, and fast.
+- [Compiling Python](https://blog.anirudha.dev/compiling-python/): 2025-04-04. CPython is the **official and most widely used implementation of Python**, written in **C**. When people talk about "Python," they are usually referring to CPython.
+- [Real World Assets](https://blog.anirudha.dev/rwa/): 2025-03-25. ​Real-World Assets (RWAs) refer to tangible or intangible items from the traditional economy such as real estate, commodities, bonds, and intellectual property, that are…
+- [Feluda](https://blog.anirudha.dev/feluda/): 2025-02-26. Imagine you’re deep into building something exciting. A groundbreaking app, a sleek dev tool, or even just a weekend side project that scratches a creative itch.
+- [The Future of Digital Profiles and Avatars](https://blog.anirudha.dev/decentralised-profile-standard/): 2025-02-18. The way we represent ourselves online is undergoing a fundamental transformation.
+- [Building a Cross-Chain Bridge to Cosmos](https://blog.anirudha.dev/building-a-cross-chain-bridge-to-cosmos/): 2025-02-13. In [**Part 1**](https://blog.anirudha.dev/building-a-cross-chain-bridge), we built a **LayerZero-powered bridge** for moving NFTs between **two EVM chains**.
+- [Building a Cross-Chain Bridge](https://blog.anirudha.dev/building-a-cross-chain-bridge/): 2025-02-09. So, how about we learn how to build a **cross-chain bridge** that allows NFTs to move between two **EVM-compatible chains** (e.g., Ethereum & Base, Arbitrum, Optimism & Polygon).
+- [WebAssembly and Python Ecosystem](https://blog.anirudha.dev/wasm-py-ecosystem/): 2025-02-05. WebAssembly (WASM) is transforming how we run code in lightweight, secure, and cross-platform environments.
+- [Minimising Dependencies](https://blog.anirudha.dev/cyberspace-os/): 2025-02-01. In today’s world, technology is often seen as a tool for efficiency, but in reality, it has become a structure of control.
+- [Decentralised Identity](https://blog.anirudha.dev/did/): 2025-01-19. As the digital world transitions to Web3, decentralisation promises to redefine how we interact online securely, privately, and without intermediaries.
+- [Understanding Liquidity Pools in Web3](https://blog.anirudha.dev/liquidity-pool/): 2025-01-10. Liquidity pools in the context of traditional finance evolved over centuries, rooted in mechanisms designed to ensure that buyers and sellers can transact with minimal price…
+- [Decentralising Bridges](https://blog.anirudha.dev/decentralising-bridges/): 2025-01-07. In simple terms, bridges are tools that allow the transfer of assets, data, or even smart contract instructions between different blockchain networks.
+- [Token Sale Models](https://blog.anirudha.dev/token-sale-models/): 2025-01-03. Launching a crypto project comes with one big question: **How do you sell your tokens?** Token sales are the lifeblood of most blockchain projects, fueling development, building…
+- [Synthetic Asset Tokens](https://blog.anirudha.dev/synthetic-asset-tokens/): 2024-12-20. Imagine having access to the value of an asset, say, Tesla stock, without ever owning it. That's essentially what synthetic asset tokens (or just "synthetics") do.
+- [How Does Chain Abstraction Work?](https://blog.anirudha.dev/how-does-chain-abstraction-work/): 2024-12-17. Technically speaking, chain abstraction means abstracting away the differences between blockchain networks to provide a seamless experience. The goal is to:.
+- [Manga, Manhua and Manhwa](https://blog.anirudha.dev/manga-manhua-manhwa/): 2024-12-15. If you've ever stumbled into the world of Asian graphic novels, you've probably come across the big three: **Manga** (Japanese graphic novels), **Manhua** (Chinese graphic…
+- [Chain Abstraction](https://blog.anirudha.dev/chain-abstraction/): 2024-12-09. Say you want to make an online payment, and instead of just clicking a button, you have to figure out whether the store accepts Visa, Mastercard, or PayPal.
+- [Chaos Theory](https://blog.anirudha.dev/chaos-theory/): 2024-11-26. Let’s talk about chaos. Not the "forgot your wallet, keys, and phone" kind of chaos, but the deep, philosophical, scientific kind.
+- [Network Interfaces](https://blog.anirudha.dev/network-interfaces/): 2024-11-23. TCP/IP, or Transmission Control Protocol/Internet Protocol, is a framework that organizes the communication protocols used on the internet and similar networks.
+- [The Power of Example](https://blog.anirudha.dev/example/): 2024-11-21. In the labyrinth of modern life, where individuality is often celebrated above all else, the idea of leading by example remains an esoteric yet vital concept.
+- [What's Your Paranoia?](https://blog.anirudha.dev/paranoia/): 2024-11-18. In the complex maze of the modern mind, where every turn presents a new fear, a new inadequacy, or a new ambition, lies the pervasive whisper of paranoia.
+- [Decentralising the Web](https://blog.anirudha.dev/decentralising-the-web/): 2024-11-17. The web, in its earliest form, was envisioned as a decentralized platform—a space where anyone could share information without gatekeepers.
+- [The Perfect Flaw](https://blog.anirudha.dev/the-perfect-flaw/): 2024-11-02. In a world increasingly drawn to the pursuit of perfection, the notion of embracing flaws may seem counterintuitive.
+- [Imagination: The Final Interface](https://blog.anirudha.dev/imagination-the-final-interface/): 2024-10-27. In an era where technological advances continue to break the boundaries of what once seemed like science fiction, we stand at a crossroads between the physical and the digital.
+- [Designing The Perfect Incentivised System - Part 2](https://blog.anirudha.dev/designing-the-perfect-incentivised-system-part-2/): 2024-10-24. A lot of the recent rise in isekai anime also suggests a favorable wind towards perfecting our system.
+- [Designing The Perfect Incentivised System - Part 1](https://blog.anirudha.dev/designing-the-perfect-incentivised-system-part-1/): 2024-10-22. Incentive systems are frameworks designed to motivate individuals or groups to achieve specific goals by offering rewards, recognition, or penalties.
+- [Reentrancy Attack](https://blog.anirudha.dev/reentrancy-attack/): 2024-07-22. This can lead to various issues such as fund loss, unauthorized access, or even complete contract failure.
+- [On-Chain Shared State](https://blog.anirudha.dev/on-chain-shared-state/): 2024-04-26. Communication is a key in any ecosystem. Now with more cross-chain communication getting sorted using bridges, it's high time to sort on-chain communications as well.
+- [CyberSpace](https://blog.anirudha.dev/cyberspace/): 2023-12-31. Another awoken.
+- [Building a New World](https://blog.anirudha.dev/building-a-new-world/): 2022-06-05. When we think about building anything, the first thought is about the past builders, whichever industry, domain, or land you're coming from.
+- [NFTs in Metaverse](https://blog.anirudha.dev/nfts-in-metaverse/): 2022-04-17. We love NFTs. It’s pretty cool.
+- [What Is NFT?](https://blog.anirudha.dev/what-is-nft/): 2021-09-27. NFT or Non-Fungible Token, is the latest in the long line of jargon that you might be hearing a lot about recently. So, why should you care and what is it even.
+- [To Go with Golang](https://blog.anirudha.dev/to-go-with-golang/): 2021-01-26. At least that's how the website describes itself.
+- [The Code of Libraries](https://blog.anirudha.dev/the-code-of-libraries/): 2020-08-04. How many times have you found yourself in the middle of your project, had to stop and switch to a different library, all because it didn't support a simple feature.
+- [Data Currency and Technology](https://blog.anirudha.dev/data-currency-and-technology/): 2018-04-22. Three words that is in everything and everywhere. The very essence of an object, be it physical or digital is encompassed within the realms of these 3 words.
+- [Intro To Blockchain](https://blog.anirudha.dev/intro-to-blockchain/): 2017-04-16. The first time I heard of blockchain was by being the distributed ledger that bitcoin uses. And I’m sure so have many of you, maybe still you believe the same.
+- [Consensus Decision Making](https://blog.anirudha.dev/consensus-decision-making/): 2017-02-18. In psychology, decision-making is regarded as the cognitive process resulting in the selection of a belief or a course of action among several alternative possibilities.
+
+## About
+
+- [About Kumar Anirudha](https://blog.anirudha.dev/about/): who writes this blog
+- [Atom feed](https://blog.anirudha.dev/feed/feed.xml): full text of every post

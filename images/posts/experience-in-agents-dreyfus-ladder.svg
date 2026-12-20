@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">
+  <title>A staircase of five steps rising left to right, labelled novice, advanced beginner, competent, proficient and expert. Under novice: follows the rules. Under expert: just does what normally works. A dashed line between competent and proficient is labelled past here: own the outcome. Two climbers start together: the amber one, involved, climbs all five steps to expert; the grey one climbs to competent and then walks flat along a dashed line labelled detached: stalls. Source: Dreyfus 2004</title>
+  <style id="jbm-font">@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}</style>
+  <style>
+    .dot-a { transform: translate(836px, 116px); animation: dota 14s linear infinite; }
+    .dot-g { transform: translate(848px, 238px); animation: dotg 14s linear infinite; }
+    @keyframes dota { 0%, 6% { transform: translate(92px, 324px); opacity: 1; } 11.92% { transform: translate(220px, 324px); opacity: 1; } 14.32% { transform: translate(220px, 272px); opacity: 1; } 22.08% { transform: translate(388px, 272px); opacity: 1; } 24.49% { transform: translate(388px, 220px); opacity: 1; } 32.25% { transform: translate(556px, 220px); opacity: 1; } 34.66% { transform: translate(556px, 168px); opacity: 1; } 42.42% { transform: translate(724px, 168px); opacity: 1; } 44.82% { transform: translate(724px, 116px); opacity: 1; } 50.00% { transform: translate(836px, 116px); opacity: 1; } 94% { transform: translate(836px, 116px); opacity: 1; } 97% { transform: translate(836px, 116px); opacity: 0; } 98% { transform: translate(92px, 324px); opacity: 0; } 100% { transform: translate(92px, 324px); opacity: 1; } }
+    @keyframes dotg { 0%, 6% { transform: translate(92px, 342px); opacity: 1; } 12.75% { transform: translate(238px, 342px); opacity: 1; } 15.15% { transform: translate(238px, 290px); opacity: 1; } 22.92% { transform: translate(406px, 290px); opacity: 1; } 25.32% { transform: translate(406px, 238px); opacity: 1; } 45.75% { transform: translate(848px, 238px); opacity: 1; } 94% { transform: translate(848px, 238px); opacity: 1; } 97% { transform: translate(848px, 238px); opacity: 0; } 98% { transform: translate(92px, 342px); opacity: 0; } 100% { transform: translate(92px, 342px); opacity: 1; } }
+    .draw-a { stroke-dasharray: 952; animation: drawa 14s linear infinite; }
+    .draw-g { stroke-dasharray: 860; animation: drawg 14s linear infinite; }
+    @keyframes drawa { 0%, 6% { stroke-dashoffset: 952; } 50.00%, 100% { stroke-dashoffset: 0; } }
+    @keyframes drawg { 0%, 6% { stroke-dashoffset: 860; } 45.75%, 100% { stroke-dashoffset: 0; } }
+    .trail { animation: trail 14s ease-in-out infinite; }
+    @keyframes trail { 0%, 94% { opacity: 1; } 97%, 98% { opacity: 0; } 100% { opacity: 1; } }
+    .lab-a { animation: laba 14s ease-in-out infinite; }
+    @keyframes laba { 0%, 49% { opacity: 0; } 54%, 94% { opacity: 1; } 97%, 100% { opacity: 0; } }
+    .lab-g { animation: labg 14s ease-in-out infinite; }
+    @keyframes labg { 0%, 45% { opacity: 0; } 50%, 94% { opacity: 1; } 97%, 100% { opacity: 0; } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12151c"/><stop offset="1" stop-color="#0a0c10"/></linearGradient>
+    <radialGradient id="sheen" cx="0.5" cy="0" r="0.85"><stop offset="0" stop-color="#ffffff" stop-opacity="0.06"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="step" x1="0" y1="144" x2="0" y2="400" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/></linearGradient>
+    <mask id="reveal-a" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="500"><path class="draw-a" d="M92 324 L220 324 L220 272 L388 272 L388 220 L556 220 L556 168 L724 168 L724 116 L836 116" fill="none" stroke="#fff" stroke-width="16" stroke-linejoin="round"/></mask>
+    <mask id="reveal-g" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="500"><path class="draw-g" d="M92 342 L238 342 L238 290 L406 290 L406 238 L848 238" fill="none" stroke="#fff" stroke-width="16" stroke-linejoin="round"/></mask>
+  </defs>
+
+  <rect width="1000" height="500" rx="20" fill="url(#bg)"/>
+  <rect width="1000" height="500" rx="20" fill="url(#sheen)"/>
+
+  <circle cx="52" cy="44" r="3.5" fill="#f5b544"/>
+  <text x="66" y="48" font-size="12" letter-spacing="2.4" fill="#7d8597">FIVE STAGES</text>
+
+  <!-- the staircase -->
+  <path d="M80 400 V352 H248 V300 H416 V248 H584 V196 H752 V144 H920 V400 Z" fill="url(#step)"/>
+  <line x1="248" y1="352" x2="248" y2="400" stroke="#232834"/><line x1="416" y1="300" x2="416" y2="400" stroke="#232834"/><line x1="584" y1="248" x2="584" y2="400" stroke="#232834"/><line x1="752" y1="196" x2="752" y2="400" stroke="#232834"/>
+  <path d="M80 400 V352 H248 V300 H416 V248 H584 V196 H752 V144 H920 V400" fill="none" stroke="#3a4152" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="80" y1="352" x2="248" y2="352" stroke="#5a6273" stroke-width="2"/><line x1="248" y1="300" x2="416" y2="300" stroke="#5a6273" stroke-width="2"/><line x1="416" y1="248" x2="584" y2="248" stroke="#5a6273" stroke-width="2"/><line x1="584" y1="196" x2="752" y2="196" stroke="#5a6273" stroke-width="2"/><line x1="752" y1="144" x2="920" y2="144" stroke="#5a6273" stroke-width="2"/>
+  <line x1="56" y1="400" x2="944" y2="400" stroke="#3a4152" stroke-width="1.5"/>
+  <text x="164.0" y="382" text-anchor="middle" font-size="14" fill="#c5cad6">novice</text><text x="332.0" y="382" text-anchor="middle" font-size="14" fill="#c5cad6">advanced beginner</text><text x="500.0" y="382" text-anchor="middle" font-size="14" fill="#c5cad6">competent</text><text x="668.0" y="382" text-anchor="middle" font-size="14" fill="#c5cad6">proficient</text><text x="836.0" y="382" text-anchor="middle" font-size="14" fill="#c5cad6">expert</text>
+
+  <!-- threshold -->
+  <line x1="584" y1="72" x2="584" y2="400" stroke="#f5b544" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <text x="596" y="84" font-size="14" fill="#f5b544">past here: own the outcome</text>
+
+  <!-- trails -->
+  <g class="trail">
+    <g mask="url(#reveal-g)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M92 342 L238 342 L238 290 L406 290 L406 238 L574 238" stroke="#7d8597" stroke-opacity="0.75" stroke-width="2"/>
+      <path d="M574 238 L848 238" stroke="#7d8597" stroke-opacity="0.9" stroke-width="2" stroke-dasharray="5 6"/>
+    </g>
+    <g mask="url(#reveal-a)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M92 324 L220 324 L220 272 L388 272 L388 220 L556 220 L556 168 L724 168 L724 116 L836 116" stroke="#f5b544" stroke-opacity="0.85" stroke-width="2.5" filter="url(#glow)"/>
+    </g>
+  </g>
+
+  <!-- climbers -->
+  <g class="dot-g"><circle r="6.5" fill="#7d8597" stroke="#12151c" stroke-width="2"/></g>
+  <g class="dot-a"><circle r="7" fill="#f5b544" filter="url(#glow)"/><circle r="3" fill="#fff1d0"/></g>
+
+  <text class="lab-a" x="854" y="121" font-size="14" fill="#f5b544">involved</text>
+  <text class="lab-g" x="848" y="264" text-anchor="end" font-size="14" fill="#c5cad6">detached: stalls</text>
+
+  <!-- notes -->
+  <text x="164.0" y="430" text-anchor="middle" font-size="14" fill="#7d8597">follows the rules</text>
+  <text x="836.0" y="430" text-anchor="middle" font-size="14" fill="#7d8597">just does what</text>
+  <text x="836.0" y="450" text-anchor="middle" font-size="14" fill="#7d8597">normally works</text>
+
+  <text x="56" y="476" font-size="12" fill="#5a6273">Dreyfus 2004</text>
+  <rect x="0.5" y="0.5" width="999" height="499" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+</svg>

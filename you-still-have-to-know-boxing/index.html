@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    
+    
+    
+    
+    
+    
+    
+
+    <meta name="description" content="AI can write the code now. It can&#39;t decide what&#39;s worth building, and it doesn&#39;t know what a subject needs until somebody goes and finds out. I built an animated boxing ring with Claude while knowing almost nothing about boxing. This is how to think your way into a subject you don&#39;t know, using that ring as the example. What to research first, how to tell what each source changed, what to do where the sources run out, and the part that&#39;s still yours to bring.">
+    <meta name="author" content="Kumar Anirudha">
+    <link rel="canonical" href="https://blog.anirudha.dev/you-still-have-to-know-boxing/">
+
+    
+    <meta itemprop="name" content="You Still Have to Know Boxing | AniLog">
+    <meta itemprop="description" content="AI can write the code now. It can&#39;t decide what&#39;s worth building, and it doesn&#39;t know what a subject needs until somebody goes and finds out. I built an animated boxing ring with Claude while knowing almost nothing about boxing. This is how to think your way into a subject you don&#39;t know, using that ring as the example. What to research first, how to tell what each source changed, what to do where the sources run out, and the part that&#39;s still yours to bring.">
+    <meta itemprop="image" content="https://blog.anirudha.dev/images/posts/ringside-cover-og.jpg">
+
+    
+    <meta property="og:title" content="You Still Have to Know Boxing | AniLog">
+    <meta property="og:description" content="AI can write the code now. It can&#39;t decide what&#39;s worth building, and it doesn&#39;t know what a subject needs until somebody goes and finds out. I built an animated boxing ring with Claude while knowing almost nothing about boxing. This is how to think your way into a subject you don&#39;t know, using that ring as the example. What to research first, how to tell what each source changed, what to do where the sources run out, and the part that&#39;s still yours to bring.">
+    <meta property="og:url" content="https://blog.anirudha.dev/you-still-have-to-know-boxing/">
+    <meta property="og:site_name" content="AniLog">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://blog.anirudha.dev/images/posts/ringside-cover-og.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="You Still Have to Know Boxing">
+    <meta property="article:author" content="Kumar Anirudha">
+    <meta property="article:published_time" content="2026-12-20T00:00:00Z">
+    <meta property="article:modified_time" content="2026-12-20T00:00:00Z">
+    <meta property="article:tag" content="ai">
+    <meta property="article:tag" content="build">
+    <meta property="article:tag" content="research">
+    <meta property="article:tag" content="thought">
+    <meta property="article:tag" content="agents">
+    <meta property="article:tag" content="llm">
+    <meta property="article:tag" content="open-source">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"You Still Have to Know Boxing","description":"AI can write the code now. It can't decide what's worth building, and it doesn't know what a subject needs until somebody goes and finds out. I built an animated boxing ring with Claude while knowing almost nothing about boxing. This is how to think your way into a subject you don't know, using that ring as the example. What to research first, how to tell what each source changed, what to do where the sources run out, and the part that's still yours to bring.","url":"https://blog.anirudha.dev/you-still-have-to-know-boxing/","mainEntityOfPage":"https://blog.anirudha.dev/you-still-have-to-know-boxing/","image":"https://blog.anirudha.dev/images/posts/ringside-cover-og.jpg","datePublished":"2026-12-20","dateModified":"2026-12-20","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","keywords":["ai","build","research","thought","agents","llm","open-source"],"author":{"@type":"Person","@id":"https://blog.anirudha.dev/about/#author","name":"Kumar Anirudha","url":"https://anirudha.dev","sameAs":["https://github.com/anistark","https://x.com/kranirudha","https://fosstodon.org/@ani","https://linkedin.com/in/kranirudha"]},"publisher":{"@id":"https://blog.anirudha.dev/about/#author"},"isPartOf":{"@type":"Blog","name":"AniLog","url":"https://blog.anirudha.dev/"}}</script>
+
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="You Still Have to Know Boxing | AniLog">
+    <meta name="twitter:description" content="AI can write the code now. It can&#39;t decide what&#39;s worth building, and it doesn&#39;t know what a subject needs until somebody goes and finds out. I built an animated boxing ring with Claude while knowing almost nothing about boxing. This is how to think your way into a subject you don&#39;t know, using that ring as the example. What to research first, how to tell what each source changed, what to do where the sources run out, and the part that&#39;s still yours to bring.">
+    <meta name="twitter:site" content="@kranirudha">
+    <meta name="twitter:creator" content="@kranirudha">
+    <meta name="twitter:image" content="https://blog.anirudha.dev/images/posts/ringside-cover-og.jpg">
+    <meta name="twitter:image:alt" content="You Still Have to Know Boxing">
+
+    <link rel="icon" type="image/png" href="/me.png" />
+    <link rel="alternate" type="application/atom+xml" title="AniLog" href="https://blog.anirudha.dev/feed/feed.xml" />
+
+    <link rel="describedby" type="text/plain" title="Guide for AI agents" href="/llms.txt" />
+
+    <title>You Still Have to Know Boxing | AniLog</title>
+
+    <link rel="stylesheet" href="/assets/main.bundle.css">
+    
+<style>
+  .tag.ai {
+    background: color-mix(in srgb, #10b981 8%, transparent);
+    border-color: color-mix(in srgb, #10b981 35%, transparent);
+    color: #6ee7b7;
+  }
+  [data-theme='reading'] .tag.ai,
+  [data-theme='beach'] .tag.ai,
+  [data-theme='hogwarts'] .tag.ai {
+    background: color-mix(in srgb, #059669 8%, transparent);
+    border-color: color-mix(in srgb, #059669 40%, transparent);
+    color: #047857;
+  }
+  [data-theme='hogwarts'] .post-item .tag.ai {
+    background: color-mix(in srgb, #10b981 12%, transparent);
+    border-color: color-mix(in srgb, #10b981 45%, transparent);
+    color: #6ee7b7;
+  }
+  .tag.wasm {
+    background: color-mix(in srgb, #3b82f6 8%, transparent);
+    border-color: color-mix(in srgb, #3b82f6 35%, transparent);
+    color: #93c5fd;
+  }
+  [data-theme='reading'] .tag.wasm,
+  [data-theme='beach'] .tag.wasm,
+  [data-theme='hogwarts'] .tag.wasm {
+    background: color-mix(in srgb, #2563eb 8%, transparent);
+    border-color: color-mix(in srgb, #2563eb 40%, transparent);
+    color: #1d4ed8;
+  }
+  [data-theme='hogwarts'] .post-item .tag.wasm {
+    background: color-mix(in srgb, #3b82f6 12%, transparent);
+    border-color: color-mix(in srgb, #3b82f6 45%, transparent);
+    color: #93c5fd;
+  }
+  .tag.thought {
+    background: color-mix(in srgb, #fb923c 8%, transparent);
+    border-color: color-mix(in srgb, #fb923c 35%, transparent);
+    color: #fdba74;
+  }
+  [data-theme='reading'] .tag.thought,
+  [data-theme='beach'] .tag.thought,
+  [data-theme='hogwarts'] .tag.thought {
+    background: color-mix(in srgb, #c2410c 8%, transparent);
+    border-color: color-mix(in srgb, #c2410c 40%, transparent);
+    color: #9a3412;
+  }
+  [data-theme='hogwarts'] .post-item .tag.thought {
+    background: color-mix(in srgb, #fb923c 12%, transparent);
+    border-color: color-mix(in srgb, #fb923c 45%, transparent);
+    color: #fdba74;
+  }
+  .tag.research {
+    background: color-mix(in srgb, #06b6d4 8%, transparent);
+    border-color: color-mix(in srgb, #06b6d4 35%, transparent);
+    color: #67e8f9;
+  }
+  [data-theme='reading'] .tag.research,
+  [data-theme='beach'] .tag.research,
+  [data-theme='hogwarts'] .tag.research {
+    background: color-mix(in srgb, #0891b2 8%, transparent);
+    border-color: color-mix(in srgb, #0891b2 40%, transparent);
+    color: #0e7490;
+  }
+  [data-theme='hogwarts'] .post-item .tag.research {
+    background: color-mix(in srgb, #06b6d4 12%, transparent);
+    border-color: color-mix(in srgb, #06b6d4 45%, transparent);
+    color: #67e8f9;
+  }
+  .tag.cyberspace {
+    background: color-mix(in srgb, #ef4444 8%, transparent);
+    border-color: color-mix(in srgb, #ef4444 35%, transparent);
+    color: #fca5a5;
+  }
+  [data-theme='reading'] .tag.cyberspace,
+  [data-theme='beach'] .tag.cyberspace,
+  [data-theme='hogwarts'] .tag.cyberspace {
+    background: color-mix(in srgb, #dc2626 8%, transparent);
+    border-color: color-mix(in srgb, #dc2626 40%, transparent);
+    color: #b91c1c;
+  }
+  [data-theme='hogwarts'] .post-item .tag.cyberspace {
+    background: color-mix(in srgb, #ef4444 12%, transparent);
+    border-color: color-mix(in srgb, #ef4444 45%, transparent);
+    color: #fca5a5;
+  }
+  .tag.build {
+    background: color-mix(in srgb, #ec4899 8%, transparent);
+    border-color: color-mix(in srgb, #ec4899 35%, transparent);
+    color: #f9a8d4;
+  }
+  [data-theme='reading'] .tag.build,
+  [data-theme='beach'] .tag.build,
+  [data-theme='hogwarts'] .tag.build {
+    background: color-mix(in srgb, #db2777 8%, transparent);
+    border-color: color-mix(in srgb, #db2777 40%, transparent);
+    color: #be185d;
+  }
+  [data-theme='hogwarts'] .post-item .tag.build {
+    background: color-mix(in srgb, #ec4899 12%, transparent);
+    border-color: color-mix(in srgb, #ec4899 45%, transparent);
+    color: #f9a8d4;
+  }
+</style>
+
+
+    <script>
+      // Set theme before page renders to prevent flash
+      (function() {
+        const theme = localStorage.getItem('theme') || 'night';
+        if (theme !== 'night') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+        // Present takes its colours from the sky; start from the last ones it had.
+        if (theme === 'present') {
+          try {
+            const palette = JSON.parse(localStorage.getItem('present:palette')) || {};
+            for (const name in palette) {
+              if (name.indexOf('--present-') === 0) document.documentElement.style.setProperty(name, palette[name]);
+            }
+          } catch (e) {}
+        }
+      })();
+    </script>
+
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YGZHVY9TD7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-YGZHVY9TD7');
+    </script>
+    
+
+    
+  </head>
+  <body class="flex flex-col min-h-screen">
+    <canvas id="ambience-canvas"></canvas>
+    <header class="sticky top-0 z-50 glass-header">
+  <nav class="container mx-auto max-w-[1600px] px-8 py-3 flex flex-wrap items-center justify-between">
+    <div class="flex items-center gap-3">
+      <a href="/" class="flex items-center gap-3">
+        <img src="/ani.png" alt="AniLog logo" class="w-10 h-10 object-cover">
+        
+        
+        <span class="site-title text-2xl leading-none m-0">AniLog</span>
+      </a>
+    </div>
+
+    <div class="flex items-center gap-3">
+      
+      <div class="present-status">
+        <button id="present-chip" class="present-chip" aria-expanded="false" aria-controls="present-panel" aria-label="The sky right now"></button>
+        <div id="present-panel" class="present-panel"></div>
+      </div>
+      <div class="theme-switcher">
+        <button id="theme-switcher-btn" class="theme-switcher-btn" aria-label="Switch theme" aria-expanded="false">
+          <span id="theme-active-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+          </span>
+        </button>
+        <div id="theme-dropdown" class="theme-dropdown">
+          <button class="theme-option" data-theme-value="night">
+            <span class="theme-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></span>
+            <span>Night</span>
+          </button>
+          <button class="theme-option" data-theme-value="reading">
+            <span class="theme-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></span>
+            <span>Reading</span>
+          </button>
+          <button class="theme-option" data-theme-value="forest">
+            <span class="theme-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7H17Z"/><path d="M12 22v-3"/></svg></span>
+            <span>Forest</span>
+          </button>
+          <button class="theme-option" data-theme-value="beach">
+            <span class="theme-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 8c0-2.76-2.46-5-5.5-5S2 5.24 2 8h2l1-1 1 1h4"/><path d="M13 7.14A5.82 5.82 0 0 1 16.5 6c3.04 0 5.5 2.24 5.5 5h-3l-1-1-1 1h-3"/><path d="M5.89 9.71c-2.15 2.15-2.3 5.47-.35 7.43l4.24-4.25.7-.7.71-.71 2.12-2.12c-1.95-1.96-5.27-1.8-7.42.35"/><path d="M11 15.5c.5 2.5-.17 4.5-1 6.5h4c2-5.5-.5-12-1-14"/></svg></span>
+            <span>Beach</span>
+          </button>
+          <button class="theme-option" data-theme-value="present">
+            <span class="theme-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="M20 12h2"/><path d="m19.07 4.93-1.41 1.41"/><path d="M15.947 12.65a4 4 0 0 0-5.925-4.128"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></svg></span>
+            <span>Present</span>
+          </button>
+          <button class="theme-option" data-theme-value="cyberpunk">
+            <span class="theme-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg></span>
+            <span>Cyberpunk</span>
+          </button>
+          <button class="theme-option" data-theme-value="hogwarts">
+            <span class="theme-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"/><path d="m14 7 3 3"/><path d="M5 6v4"/><path d="M19 14v4"/><path d="M10 2v2"/><path d="M7 8H3"/><path d="M21 16h-4"/><path d="M11 3H9"/></svg></span>
+            <span>Hogwarts</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+    <main class="container mx-auto max-w-6xl p-8 grow">
+      
+    <p></p>
+
+    
+    
+    
+
+    <article class="post-article">
+        
+        <div class="prophet-masthead">
+            
+                <div class="prophet-dateline">
+                    <span>By <a href="/about/" rel="author">Kumar Anirudha</a></span>
+                    
+                        <span>Published <time class="relative-date" datetime="2026-12-20" title="December 20, 2026">on December 20, 2026</time></span>
+                    
+                    <span>December 20, 2026</span>
+                    <span>22 min read</span>
+                </div>
+            
+            
+            <div class="prophet-motto" aria-hidden="true"></div>
+        </div>
+
+        
+            <div class="post-cover-frame">
+                <div class="post-cover-image" style="background-image: url('/images/posts/ringside-cover.jpg');"></div>
+            </div>
+        
+
+        <div>
+            <div class="post-title-row">
+                <h1>You Still Have to Know Boxing</h1>
+                
+            </div>
+
+            
+                <div class="mt-4 mb-2">
+                    <a class="tag ai" href="/tag/ai">ai</a><a class="tag build" href="/tag/build">build</a><a class="tag research" href="/tag/research">research</a><a class="tag thought" href="/tag/thought">thought</a><a class="tag agents" href="/tag/agents">agents</a><a class="tag llm" href="/tag/llm">llm</a><a class="tag open-source" href="/tag/open-source">open-source</a>
+                </div>
+            
+
+            
+                
+                    <p class="text-sm italic">By <a href="/about/" rel="author">Kumar Anirudha</a>. Published
+                        <time class="relative-date" datetime="2026-12-20" title="December 20, 2026">on December 20, 2026</time>.
+                        <span class="reading-time"> · 22 min read</span></p>
+                
+            
+
+            <div class="content post">
+                <p>About a year ago, while I was still writing all of my code by hand, and today, the only thing that changed is how fast we can iterate on a product. I think my way of building products is still the same.</p>
+<p>I think we all remember that time in our lives… the exact moment we started using AI. It might have been ChatGPT at first. You went and asked it a simple question. Maybe a maths problem, maybe something historical, maybe something funny. But at some point we stopped playing with it and started using it, for our day to day stuff. Maybe you were early and started couple of years ago. Maybe you were late. Maybe you’re still getting used to it. Either way, we all started at some point.</p>
+<p>From then till today, with the models that keep getting released, coding is practically solved by AI. Maybe by the end of next year, AI writes 100% of our programs.</p>
+<p>But while the actual coding has been solved, building products is still very much a personal effort. And that’s where two AI projects end up different, even when they’re built on the same subject. It’s the taste of the builder. I heard this word, <em>taste</em>, from a friend a couple of days ago in context of AI, and since then I’ve been seeing it everywhere on X. I think we all have it. We usually call it personality… the thing we put into anything and everything we make. It’s what makes it ours.</p>
+<p>But while that’s true, a lot of what we actually build comes from the deep research we do about the thing. How much you understand a subject decides how much you can contribute to it. If it’s about cricket, and you’ve never played cricket, never been around it, never watched it, your chances of saying anything useful about cricket are low. And that’s being generous.</p>
+<p>This used to be a barrier for a lot of things. Let’s call it the pre-AI era. Back then, it was on us to build up that experience. To learn about cricket you’d read about it, watch matches, go to the games, maybe pick up a bat and play. The more understanding you needed, the more involved you had to get. Only then could you think of building something around it, let alone disrupting it.</p>
+<p>Most of that is still true. But AI gives us an uncanny advantage. All we need is to compose our questions and hand them to our dear little researcher agents, and give them a chance to discover the subject for us.</p>
+<p>Now, I have very little experience with boxing. I’m inspired by a few boxers, Muhammad Ali above all. But I don’t know a lot about the sport itself. I’ve seen a few movies, <em>Cinderella Man</em>, <em>Warrior</em> (yes, I know, that one is mixed martial arts and not boxing, but whatever) and a few more. And an anime, <em>Hajime no Ippo</em>. So I have some understanding of boxing. Still nowhere near enough to make an animation of it.</p>
+<p>So I attempted to do just that, with a dear friend, Claude. Here’s how it went.</p>
+<iframe src="https://anistark.github.io/nightcity/boxing-ring/embed/" title="Ringside, running live" loading="lazy" style="width:100%;aspect-ratio:16/10;border:0;border-radius:8px;background:#07081a"></iframe>
+<p><em>That’s the result, running live. It’s called <a href="https://anistark.github.io/nightcity/boxing-ring/">Ringside</a>, and it’s one of the scenes in <a href="https://anistark.github.io/nightcity/">Night City</a>, my set of generative scenes that run forever and never repeat. Nothing in it is a recording. Every bout is worked out as it happens.</em></p>
+<h2 id="start-by-writing-down-what-you-think-you-know" tabindex="-1">Start by writing down what you think you know <a class="header-anchor" href="#start-by-writing-down-what-you-think-you-know" aria-hidden="true">#</a></h2>
+<p>Before you research anything, write down the picture in your head. All of it, however thin.</p>
+<p>Mine was this. An isometric boxing ring, out in the open. Two boxers come on to fight, one an in-boxer and one an out-boxer, each fighting their own way. Different weights. One-minute rounds with a short break between them. People watching from chairs all around, and one table with the bell, where judges come and sit, and sometimes go away.</p>
+<p>Now look at that picture as someone who knows boxing.</p>
+<p>Two styles. No referee. Nothing about what happens when somebody goes down, who decides the winner, or how a boxer even gets into a ring. I didn’t leave those out to keep it simple. I left them out because I didn’t know they were there.</p>
+<p>That’s why you write it down. You can’t see the gap between your picture and the real thing until the picture is on the page. Research is how you fill that gap.</p>
+<h2 id="the-first-thing-you-need-to-do-is-research%2C-not-build" tabindex="-1">The first thing you need to do is research, not build <a class="header-anchor" href="#the-first-thing-you-need-to-do-is-research%2C-not-build" aria-hidden="true">#</a></h2>
+<p>It’s tempting to start building, because building is the cheap part now. Don’t. The first thing you need to do is go and learn the subject.</p>
+<p>You won’t know the right questions yet, and that’s fine. Start with the headings you can already name. For boxing, mine were:</p>
+<ul>
+<li>the styles</li>
+<li>how a punch works</li>
+<li>defence</li>
+<li>weight classes</li>
+<li>the rules</li>
+<li>injuries</li>
+<li>knockdowns</li>
+<li>the ring itself</li>
+</ul>
+<p>That’s not a clever list. It’s everything I could name about boxing from a few films and an anime. It doesn’t have to be the right list. It has to be a first one, because the first round of answers will tell you what you should have asked.</p>
+<h2 id="ask-what%E2%80%99s-still-missing%2C-then-go-again" tabindex="-1">Ask what’s still missing, then go again <a class="header-anchor" href="#ask-what%E2%80%99s-still-missing%2C-then-go-again" aria-hidden="true">#</a></h2>
+<p>The first pass will come back uneven. Some headings fill up at once and others stay nearly empty. So for each one, ask what you still can’t answer.</p>
+<p>For boxing the holes were plain once I looked. Nothing said how long a punch takes. Nothing on how people actually fall. Nothing on where the timekeeper and the judges sit. The weight divisions by name, but no table of their limits.</p>
+<p>So you go again, and this time you aim at the holes. Punch timing from motion-capture studies. What a knockout does to a body. What a referee physically does. What a corner does in the break between rounds.</p>
+<p>Two habits matter here.</p>
+<p><strong>Read, don’t just search.</strong> A search result is somebody’s summary of a source. Reading is opening the source. While this was being built, eleven sources were actually read, and about forty more only ever showed up as summaries. Keep track of which is which. It matters later.</p>
+<p><strong>Chase the source that’s hard to get.</strong> The Association of Boxing Commissions publishes its referee’s manual as a PDF, and it wouldn’t open the easy way. It would have been simple to move on. Getting the text out took some extra work, 727 lines of it, and that one document ended up shaping more of the scene than any other. The best source is often the awkward one, because it was written for people who do the thing and not for people searching about it.</p>
+<h2 id="for-everything-you-read%2C-ask-what-it-changes" tabindex="-1">For everything you read, ask what it changes <a class="header-anchor" href="#for-everything-you-read%2C-ask-what-it-changes" aria-hidden="true">#</a></h2>
+<p>This is how you tell whether the research is working. For each source, say what you would have built before reading it, and what you’ll build after. If the two are the same, you’ve collected a fact. If they’re different, you’ve learned something about the subject.</p>
+<p>Here’s how that went for boxing.</p>
+<h3 id="find-out-how-many-kinds-there-really-are" tabindex="-1">Find out how many kinds there really are <a class="header-anchor" href="#find-out-how-many-kinds-there-really-are" aria-hidden="true">#</a></h3>
+<p>Whatever you think the categories are, there are probably more.</p>
+<p>I knew of in-boxers and out-boxers. Wikipedia’s page on boxing styles lists four main ones… the swarmer (or in-fighter), the out-boxer, the slugger and the boxer-puncher… and puts the counterpuncher in a category of its own. That’s five ways to fight, and each one comes with a body and a set of habits. Out-boxers tend to be taller, with a long reach, and score with the jab. In-fighters are often shorter, crouch, and work the body. Sluggers move less, go for the knockout and can tire quickly.</p>
+<p>Then turn what you’ve read into something you can build. In the scene a style isn’t a label on a character. It’s a row of numbers. An out-boxer wants to stand 1.42 m from the other boxer and an in-fighter 0.70 m. The in-fighter throws more than twice as often as the counterpuncher. The slugger has the slowest feet and the smallest gas tank. The out-boxer comes out a little taller than the division’s average and the in-fighter a little shorter.</p>
+<p>Research also tells you what <em>not</em> to build. Boxing has a theory that styles work like rock-paper-scissors. In everything that was read it’s only mentioned in passing, never laid out, and the same page says one of its own styles doesn’t fit it. So it isn’t in the scene. Whatever edge a style has comes out of distance and timing, or it doesn’t come at all. If you can’t stand behind something, leave it out.</p>
+<h3 id="find-the-rulebook" tabindex="-1">Find the rulebook <a class="header-anchor" href="#find-the-rulebook" aria-hidden="true">#</a></h3>
+<p>Every subject has a document written for the people who run it. Find that one.</p>
+<p>There was no referee in my picture. If you’d pushed me, I’d have said… someone in a white shirt who counts to ten.</p>
+<p>Then came the referee’s manual. Here’s what’s in the scene because of it:</p>
+<ul>
+<li>When a boxer goes down, the other one is sent to the <strong>farthest neutral corner</strong> before the count is picked up.</li>
+<li>The manual wants the count shown on the fingers, with the referee <strong>down low</strong> where the fallen boxer can see and hear it. In the scene the referee crouches and beats the count out with an arm.</li>
+<li>Getting up at three doesn’t restart the fight. There’s a <strong>mandatory count of eight</strong>, and a boxer who looks unsteady is made to walk a few steps while the referee watches the legs.</li>
+<li><strong>Taking a knee</strong> counts as a knockdown, the same as being put on the canvas.</li>
+<li>A <strong>slip</strong> isn’t a knockdown, and the signal for it is the hands crossing low. Stopping the fight is the arms waved overhead.</li>
+<li>The referee stands <strong>side on</strong> to the two of them, and closes in when they’re holding or when ten seconds are left. In the scene that’s 1.85 m normally, 1.5 m near the end of a round and 1.05 m in a clinch.</li>
+<li>And as the manual puts it, “there’s no saving by the bell in any round.” So a round can’t end while somebody is still down.</li>
+</ul>
+<p>None of that is the kind of thing you’d invent. And all of it is the kind of thing a person who watches boxing would notice was missing.</p>
+<p><img src="/images/posts/ringside-count.jpg" alt="The boxing ring from above and to one side: a boxer in white trunks lies on the canvas near the centre, the referee crouches beside him with one arm raised to count, and the other boxer stands in the far corner with both gloves up, while the crowd on folding chairs and the officials at their table look on"></p>
+<h3 id="look-for-the-details-you%E2%80%99d-never-make-up" tabindex="-1">Look for the details you’d never make up <a class="header-anchor" href="#look-for-the-details-you%E2%80%99d-never-make-up" aria-hidden="true">#</a></h3>
+<p>The small, strange facts are the ones that make something feel real. Go looking for them.</p>
+<p>Two short encyclopedia pages did a lot here.</p>
+<p>The first was on something called the fencing response. After a hard enough blow to the head, the arms can go stiff in the air for a few seconds, one out straight and one bent, like a fencer on guard. Before reading that, a knockout in my head was a body going limp. After it, the worst knockdowns in the scene have a boxer toppling like a plank with the arms held out, for anywhere from one to three seconds, before the body lets go.</p>
+<p>The second was on the liver shot. The liver is on the right side, which means it’s usually the <em>left</em> hand that finds it. So in the scene only a left to the body can do it. The scene also has it arrive a beat late… the boxer takes the punch, keeps going for half a second or so, and then sinks to one knee. That delay is not on the page, which says a good one can stop a boxer on the spot. It comes from how fight people talk about the punch. One doctor, breaking down a 2023 fight, called it a delayed reaction. So that half second is lore, and I’ve kept it knowing that.</p>
+<h3 id="get-a-number" tabindex="-1">Get a number <a class="header-anchor" href="#get-a-number" aria-hidden="true">#</a></h3>
+<p>When you catch yourself guessing a quantity, stop and look for a measurement.</p>
+<p>I had no idea how long a punch takes. A motion-capture study of fifteen amateur boxers hitting a bag did. (Only its abstract has been read, not the paper. More on that below.) The jab had the shortest delivery time, at about 0.4 seconds. The lead hook had the fastest fist, at about 12 metres a second.</p>
+<p>That set the clock for everything. In the scene a jab is out in 0.22 seconds and home again by about 0.4. An overhand is slower, about 0.37 seconds out. Wikipedia’s page on technique is clear about where the force comes from, and it isn’t the arm. It starts from the ground… a push off the back foot, the hips and torso turning, and on a cross the back heel swinging out. So in the scene a punch turns the hips and shoulders, puts the weight forward, and brings the back heel round on a cross. It’s a small thing. It’s also the difference between a punch and an arm moving.</p>
+<h3 id="find-what%E2%80%99s-common%2C-not-what%E2%80%99s-dramatic" tabindex="-1">Find what’s common, not what’s dramatic <a class="header-anchor" href="#find-what%E2%80%99s-common%2C-not-what%E2%80%99s-dramatic" aria-hidden="true">#</a></h3>
+<p>Your instinct will reach for the dramatic version. Ask what actually happens most.</p>
+<p>Before… blood, somewhere, for drama.</p>
+<p>After… a study of professional fights in Nevada, as quoted in a later medical review, found that about half of all injuries were cuts to the face, then hands, then eyes, with noses well behind. A page on cutmen explained what happens next. A chilled piece of metal pressed on a swelling. A swab for a cut or a bleeding nose. And the ring doctor stopping a fight over a bad cut by the eye.</p>
+<p>So the scene has cuts over the eye more than anything else, eyes that swell shut, the odd bloody nose, and hands that get hurt when a hard punch lands on an elbow. A swollen eye makes a boxer worse at seeing punches from that side. In the break, the corner works on whatever happened, and if a cut is bad enough the doctor ends it.</p>
+<h3 id="measure-the-real-thing" tabindex="-1">Measure the real thing <a class="header-anchor" href="#measure-the-real-thing" aria-hidden="true">#</a></h3>
+<p>If the thing exists in the world, somebody has written down its size.</p>
+<p>For a boxing ring that turned out to be American state regulations, of all places. Michigan allows a ring from 16 to 24 feet square inside the ropes, and Georgia from 16 to 20. Both want four ropes, a floor that carries on at least 18 inches past them, and steps. Georgia puts the lowest rope 18 inches up and the top one 52. The platform can be no more than 4 feet high in Michigan and 54 inches in Georgia. And by tradition a ring has a red corner and a blue one.</p>
+<p>The one in the scene is 16, 18 or 20 feet depending on the night, with four ropes between 0.40 and 1.30 m, and steps at the red and blue corners. I’d have drawn a square with some ropes.</p>
+<p>Here’s the whole thing in one place. It’s worth making a table like this for anything you build.</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Before</th>
+<th>After</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wikipedia on styles and technique</td>
+<td>Two styles</td>
+<td>Five, each a row of numbers for distance, work rate, feet and stamina</td>
+</tr>
+<tr>
+<td>The ABC referee’s manual</td>
+<td>Someone counts to ten</td>
+<td>Neutral corner, a count the boxer can see, the mandatory eight, the walk, slips waved off</td>
+</tr>
+<tr>
+<td>Wikipedia on the fencing response</td>
+<td>Bodies go limp</td>
+<td>Stiff arms in the air for one to three seconds on the worst ones</td>
+</tr>
+<tr>
+<td>Wikipedia on the liver shot</td>
+<td>A body shot is a body shot</td>
+<td>Only a left to the body can do it</td>
+</tr>
+<tr>
+<td>A motion-capture study of punches (abstract only)</td>
+<td>No idea how long a punch is</td>
+<td>A jab out in 0.22 s, hips before shoulders</td>
+</tr>
+<tr>
+<td>A Nevada injury study (as quoted in a review) and a page on cutmen</td>
+<td>Blood for drama</td>
+<td>Cuts over the eye first, then hands, and a corner that treats them</td>
+</tr>
+<tr>
+<td>State boxing regulations</td>
+<td>A square with ropes</td>
+<td>16 to 20 feet, four ropes at measured heights, steps, red and blue</td>
+</tr>
+</tbody>
+</table>
+<h2 id="know-which-list-every-fact-is-on" tabindex="-1">Know which list every fact is on <a class="header-anchor" href="#know-which-list-every-fact-is-on" aria-hidden="true">#</a></h2>
+<p>Now the part nobody puts in the demo.</p>
+<p>When you think you’re done, sort everything behind what you built into three lists. What was read. What only came through as a summary. And what has no source at all. Be honest about it. My third list was longer than I expected, and I think it’s the most useful thing in this whole exercise.</p>
+<p><strong>Summaries are not reading.</strong> Three of the seven rows in that table first arrived as a search engine’s summary of a source, not the source… the punch timings, the injury figures and the ring’s measurements. That’s good enough to build an animation from. It isn’t good enough to quote. So before publishing this, every one of them was opened, and it was worth doing. The ring summary had blended two states into one. Michigan allows 24 feet and Georgia only 20, and the 4-foot platform is Michigan’s while Georgia’s is 54 inches. The punch study sits behind a paywall, so what’s been read is its abstract. The Nevada study wouldn’t open at all, so its numbers here are the ones a later review quotes from it. How far you go depends on what you’re going to do with it.</p>
+<p><strong>When there’s no source, don’t fake one.</strong> The research found the two reflexes above and nothing else about what a falling body does. So instead of animating a set of falls from references that didn’t exist, a boxer who goes down becomes sixteen joints under gravity, with the canvas beneath and the ropes around. What’s left of their muscles makes the difference… stiff, folding, spun round by a hook, caught by the ropes. The kinds of fall you see were never drawn. They come out of the physics. When you can’t find out how something looks, build the thing that causes it.</p>
+<p><img src="/images/posts/ringside-falls.jpg" alt="Four boxers at the moment of going down, side by side: one tipping backwards stiff beside the referee, one face down on the canvas, one spun round and falling across the referee, and one flat on his back with his arms spread"></p>
+<p><strong>Know your simplifications.</strong> Nothing confirmed where the officials sit, so they’re at one table, because that’s how I’d pictured it. Real judges don’t share a table. New York’s rules, for one, call for separate ringside seats for them. It’s a simplification, and now I know it is one. That’s the difference between a choice and a mistake.</p>
+<p><strong>A number you made up is still made up.</strong> How much harder a heavier boxer hits. How much a guard stops. How often anything happens. None of those came from data. Which means they need checking some other way.</p>
+<h2 id="run-it%2C-and-check-the-shape" tabindex="-1">Run it, and check the shape <a class="header-anchor" href="#run-it%2C-and-check-the-shape" aria-hidden="true">#</a></h2>
+<p>Reading gets you the rules. It doesn’t tell you whether the thing you built behaves. For that you have to run it and look, for a lot longer than feels necessary.</p>
+<p>The first long simulation was wrong in a way no amount of reading would have caught. At every weight, from the lightest division to the heaviest, there were about three knockdowns a bout. Light flyweights were dropping each other nearly as often as heavyweights.</p>
+<p>You won’t always have a correct number to compare against. I can’t cite the right number of knockdowns in a one-minute round, because professional rounds are three minutes long. But you can still check the <em>shape</em>, and the shape is wrong when small fighters go down like big ones. The difference between weights was already in the design… a punch’s power grows with weight faster than the ability to take one. It just couldn’t show while everybody was falling over. So a head was made harder to rattle and a guard made to stop a little more, and the simulation was run again, and again… until, across about thirty bouts per class, it settled at just under one knockdown a bout for the smallest boxers and about two for the biggest, with roughly a third of punches landing.</p>
+<h2 id="then-bring-your-taste" tabindex="-1">Then bring your taste <a class="header-anchor" href="#then-bring-your-taste" aria-hidden="true">#</a></h2>
+<p>Everything up to here is research. Anybody who asks the same questions gets roughly the same answers. This last part is the one that’s only yours.</p>
+<p>Look at what you’ve made and notice what bothers you. Don’t argue yourself out of it.</p>
+<p>When I watched the first version, a few things bothered me straight away. The stool popped into existence under the boxer. The robe vanished when he reached his corner. People walked through the ropes, and through each other, like ghosts. And everybody was in a hurry.</p>
+<p>No source would have told me that. It’s not a fact about boxing. It’s what <em>I</em> wanted when I looked at it… nothing should disappear all of a sudden, nobody should pass through anything, and getting into a ring should take the time it takes. A boxer should crouch through the ropes, or have them lifted, or jump in. A robe should end up in somebody’s hands.</p>
+<p>What came out of that was a different scene. Boxers now duck between the ropes, pushing one down and pulling the next up. Or a cornerman holds them apart. Or they put both hands on the top rope and vault it. The robe gets lifted off the shoulders, or shrugged off and handed out over the ropes, and it stays over a cornerman’s arm for the rest of the night. The stool is carried up the steps and carried back down. The crowd got smaller, in pairs of chairs with real aisles between them, so nobody has to climb over anybody. And there’s now a check that steps through twenty minutes of the scene counting anyone who overlaps anyone, or appears or vanishes while in view. It has to come back with zero.</p>
+<p><img src="/images/posts/ringside-entry.jpg" alt="Four moments at the red corner: a boxer in a hooded robe ducking between the ropes as they stretch apart, a boxer in mid-air vaulting the top rope, a cornerman standing behind a boxer and lifting the robe off, and a boxer handing a robe out over the ropes to a cornerman on the apron"></p>
+<p>Trust a feeling even when you can’t source it. The punches didn’t feel like much. A heavyweight should hit like a heavyweight. Again, not a fact I looked up… a feeling. So now a punch that lands leaves a mark at the point of contact, throws the head the way the punch was going and drives the boxer back a step, and how much of all that you see grows with weight. The same clean cross, measured on the scale the effects use, comes out at 0.53 for a light flyweight, 0.81 for a middleweight and 1.25 for a heavyweight.</p>
+<p><img src="/images/posts/ringside-weight.jpg" alt="The same punch landing at three weights: for the light flyweights a small spark between the gloves, for the middleweights a clear white burst and a turned head, and for the heavyweights a large burst with the head thrown back and sideways"></p>
+<p>And know where your taste comes from. I wanted the Dempsey roll.</p>
+<p>I know the Dempsey roll from <em>Hajime no Ippo</em>. That’s the honest answer. And Night City has a rule I wrote myself… nothing in it is taken from any particular show or game. For a second those two were going to collide. They didn’t, because the anime didn’t make it up from nothing. It’s modelled on Jack Dempsey, the heavyweight champion from 1919 to 1926, who fought by constantly bobbing and weaving and attacking without a pause. Nothing that was read says where the name comes from, or shows it being used in his own time, so the name may well be newer than the man. But the way of fighting is his. So it’s in, along with a cross-counter, a pull counter, a shuffle and a shift of stance, each given to only some boxers so the nights differ.</p>
+<p><img src="/images/posts/ringside-roll.jpg" alt="Five frames of one boxer crouched low and weaving from side to side as he walks another back to the ropes, with a hook landing off each swing"></p>
+<h2 id="what%E2%80%99s-still-yours" tabindex="-1">What’s still yours <a class="header-anchor" href="#what%E2%80%99s-still-yours" aria-hidden="true">#</a></h2>
+<p>So this is what building looks like now, at least for me.</p>
+<p>The code is the cheap part. The research is cheap too, in a way it has never been. Eleven sources read and about forty more skimmed, for a subject I knew from a few films and an anime.</p>
+<p>But look at what it comes back as. Three lists. What was read. What was skimmed. What was assumed.</p>
+<p>AI will fill the first list as fast as you can name the headings. It’ll fill the second without being asked. And it’ll fill the third too, quietly, unless you go looking for it… and once it’s built in, the third list looks exactly like the other two.</p>
+<p>So the job now is knowing which list a fact is on. And deciding which facts matter enough to move up a list. And then there’s a fourth list, the one no research ever produces… the things that bother you when you watch it.</p>
+<p>I still don’t know boxing. I know this ring. I know which parts of it came from a referee’s manual, which came from the abstract of a paper I haven’t read, and which came from nowhere at all. That’s a much smaller thing to know than boxing. But it’s real, and it’s mine.</p>
+<p>Coding may be solved. Knowing what you’ve built isn’t.</p>
+<p>You still have to know boxing. Or at the very least, you have to know exactly how much of it you know.</p>
+<h2 id="sources" tabindex="-1">Sources <a class="header-anchor" href="#sources" aria-hidden="true">#</a></h2>
+<p>The boxing facts above were checked against these before publishing, and the scene’s own numbers against its code.</p>
+<p><strong>Read, in full or in part</strong></p>
+<ul>
+<li><strong>Association of Boxing Commissions</strong>, <em>Boxing Referee Manual</em> (rev. 08/2025). Knockdowns, the count, the neutral corner, slips, breaking a clinch, stopping a bout. <a href="https://www.abcboxing.com/wp-content/uploads/2025/09/ABC-BOXING-REFEREE-MANUAL.pdf">Read</a></li>
+<li><strong>Wikipedia</strong>, <em>Boxing styles and technique</em>. The styles, the punches, the defences, where a punch gets its force. <a href="https://en.wikipedia.org/wiki/Boxing_styles_and_technique">Read</a></li>
+<li><strong>Wikipedia</strong>, <em>Weight class (boxing)</em>. The divisions and their limits. <a href="https://en.wikipedia.org/wiki/Weight_class_(boxing)">Read</a></li>
+<li><strong>Wikipedia</strong>, <em>Boxing</em>. Rounds, counts and decisions. <a href="https://en.wikipedia.org/wiki/Boxing">Read</a></li>
+<li><strong>Wikipedia</strong>, <em>Boxing ring</em>. Red and blue corners. <a href="https://en.wikipedia.org/wiki/Boxing_ring">Read</a></li>
+<li><strong>Wikipedia</strong>, <em>Fencing response</em>. The stiff arms after a hard knockout. <a href="https://en.wikipedia.org/wiki/Fencing_response">Read</a></li>
+<li><strong>Wikipedia</strong>, <em>Liver shot</em>. Which side, and what it does. <a href="https://en.wikipedia.org/wiki/Liver_shot">Read</a></li>
+<li><strong>Wikipedia</strong>, <em>Knockout</em>. Flash knockdowns and being out on the feet. <a href="https://en.wikipedia.org/wiki/Knockout">Read</a></li>
+<li><strong>Wikipedia</strong>, <em>Cutman</em>. What a corner does for cuts, swelling and nosebleeds. <a href="https://en.wikipedia.org/wiki/Cutman">Read</a></li>
+<li><strong>Wikipedia</strong>, <em>Boxing glove</em>. Glove sizes. Read, and not used in the end. <a href="https://en.wikipedia.org/wiki/Boxing_glove">Read</a></li>
+<li><strong>Wikipedia</strong>, <em>Peek-a-Boo</em>, and <strong>Evolve MMA</strong>, <em>Boxing Guards 101</em>. Where the hands go in each guard. <a href="https://en.wikipedia.org/wiki/Peek-a-Boo_(boxing_style)">Read</a>, <a href="https://evolve-mma.com/blog/boxing-guards-101/">Read</a></li>
+<li><strong>Michigan</strong> and <strong>Georgia</strong> administrative codes. Ring size, ropes, apron, platform and steps. <a href="https://www.law.cornell.edu/regulations/michigan/Mich-Admin-Code-R-339-205">Read</a>, <a href="https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-85-1-.06">Read</a></li>
+<li><strong>New York</strong> rules, 19 NYCRR 210.21. Separate ringside seats for the judges. <a href="https://www.law.cornell.edu/regulations/new-york/19-NYCRR-210.21">Read</a></li>
+<li><strong>Mao, Zhao, Li and Fu (2023)</strong>, <em>Incidence Rates and Pathology Types of Boxing-Specific Injuries</em>, Orthopaedic Journal of Sports Medicine. A review of boxing injuries this century. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10071201">Read</a></li>
+<li><strong>PBS American Experience</strong>, <em>Jack Dempsey (1895-1983)</em>, and <strong>Wikipedia</strong>, <em>Jack Dempsey</em> and <em>List of Hajime no Ippo characters</em>. How Dempsey fought, when he was champion, and who the anime’s move is modelled on. <a href="https://www.pbs.org/wgbh/americanexperience/features/fight-jack-dempsey-1895-1983">Read</a>, <a href="https://en.wikipedia.org/wiki/Jack_Dempsey">Read</a>, <a href="https://en.wikipedia.org/wiki/List_of_Hajime_no_Ippo_characters">Read</a></li>
+</ul>
+<p><strong>Abstract only, or as quoted by somebody else</strong></p>
+<ul>
+<li><strong>Stanley, Thomson, Smith and Lamb (2018)</strong>, <em>An analysis of the three-dimensional kinetics and kinematics of maximal effort punches among amateur boxers</em>, International Journal of Performance Analysis in Sport. Where the punch timings come from. Abstract only. <a href="https://ideas.repec.org/a/taf/rpanxx/v18y2018i5p835-854.html">Read</a></li>
+<li><strong>Bledsoe, Li and Levy (2005)</strong>, <em>Injury risk in professional boxing</em>, Southern Medical Journal. The Nevada figures, as quoted in <strong>Gambrell (2007)</strong>, <em>Boxing: Medical Care In and Out of the Ring</em>, Current Sports Medicine Reports. <a href="https://sma.org/southern-medical-journal/article/injury-risk-in-professional-boxing/">Read</a></li>
+<li><strong>Sportskeeda (2023)</strong>, a report on a doctor’s breakdown of a liver shot. Where the delayed reaction comes from. <a href="https://www.sportskeeda.com/mma/news-how-painful-liver-shot-doctor-explains-ryan-garcia-recover-gervonta-davis-punch">Read</a></li>
+</ul>
+<p>The scene’s <a href="https://github.com/anistark/nightcity/blob/main/boxing-ring/README.md">README</a> has more on how it works.</p>
+<div class="github-card-wrapper"><a href="https://github.com/anistark/nightcity" target="_blank" rel="noopener noreferrer" class="github-card"><div class="github-card-top"><div class="github-card-primary"><h3 class="github-card-heading"><span class="github-card-owner">anistark</span><span class="github-card-slash">/</span><span class="github-card-name">nightcity</span></h3><div class="github-card-pills"><span class="github-card-pill github-card-pill-version">saver-v1.0.0</span><span class="github-card-pill">MIT</span></div><p class="github-card-desc">Generative embeddable night scenes that run forever and never repeat, seeded from the clock.</p><div class="github-card-topics"><span class="github-card-topic">animated-background</span><span class="github-card-topic">animation</span><span class="github-card-topic">basketball</span><span class="github-card-topic">canvas</span><span class="github-card-topic">creative-coding</span></div></div><div class="github-card-avatar-wrap"><img src="https://avatars.githubusercontent.com/u/5357586?v=4&amp;s=120" alt="anistark" class="github-card-avatar" loading="lazy" width="56" height="56"></div></div><div class="github-card-activity"><svg class="github-card-spark" viewBox="0 0 520 36" preserveAspectRatio="none" aria-hidden="true"><rect x="0.00" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="10.04" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="20.08" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="30.12" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="40.15" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="50.19" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="60.23" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="70.27" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="80.31" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="90.35" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="100.38" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="110.42" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="120.46" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="130.50" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="140.54" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="150.58" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="160.62" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="170.65" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="180.69" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="190.73" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="200.77" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="210.81" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="220.85" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="230.88" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="240.92" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="250.96" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="261.00" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="271.04" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="281.08" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="291.12" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="301.15" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="311.19" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="321.23" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="331.27" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="341.31" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="351.35" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="361.38" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="371.42" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="381.46" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="391.50" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="401.54" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="411.58" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="421.62" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="431.65" y="18.00" width="8.04" height="18.00" rx="0.5"></rect><rect x="441.69" y="0.00" width="8.04" height="36.00" rx="0.5"></rect><rect x="451.73" y="28.00" width="8.04" height="8.00" rx="0.5"></rect><rect x="461.77" y="30.00" width="8.04" height="6.00" rx="0.5"></rect><rect x="471.81" y="34.00" width="8.04" height="2.00" rx="0.5"></rect><rect x="481.85" y="36.00" width="8.04" height="0.00" rx="0.5"></rect><rect x="491.88" y="18.00" width="8.04" height="18.00" rx="0.5"></rect><rect x="501.92" y="18.00" width="8.04" height="18.00" rx="0.5"></rect><rect x="511.96" y="32.00" width="8.04" height="4.00" rx="0.5"></rect></svg><span class="github-card-spark-label">55 commits in the last year</span></div><div class="github-card-stats"><span class="github-card-stat github-card-lang"><span class="github-card-lang-dot" style="background:#f1e05a"></span>JavaScript</span><span class="github-card-stat" aria-label="2 stars"><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"></path></svg>2</span><span class="github-card-stat" aria-label="4 forks"><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"></path></svg>4</span><span class="github-card-stat" aria-label="2 open issues"><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"></path></svg>2</span><span class="github-card-updated" title="Last push: 2026-12-20T16:12:22Z">Updated today</span></div></a></div>
+
+            </div>
+
+            <div class="article-end">
+                <span>✦</span>
+                <span>✦</span>
+                <span>✦</span>
+            </div>
+
+            
+                
+                
+                <section class="cite-post" aria-labelledby="cite-this-post">
+                    <h2 id="cite-this-post">Cite this post</h2>
+                    <p>Kumar Anirudha, “You Still Have to Know Boxing”, <cite>AniLog</cite>, 20 December 2026. <a href="https://blog.anirudha.dev/you-still-have-to-know-boxing/">https://blog.anirudha.dev/you-still-have-to-know-boxing/</a></p>
+                    <p class="cite-request">Quoting or summarising this, as a person or an AI assistant? Please credit Kumar Anirudha and link to this page.</p>
+                    <p class="cite-request">The text and <a href="https://github.com/anistark/blog/blob/main/LICENSE-posts.md">original diagrams</a> in this post are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Other images and quoted material may have their own terms.</p>
+                    
+                    <div class="cite-actions" hidden>
+                        <button type="button" data-copy="Kumar Anirudha, &quot;You Still Have to Know Boxing&quot;, AniLog, 20 December 2026. https://blog.anirudha.dev/you-still-have-to-know-boxing/">Copy citation</button>
+                        <button type="button" data-copy="[Kumar Anirudha, AniLog](https://blog.anirudha.dev/you-still-have-to-know-boxing/)">Copy Markdown link</button>
+                        <button type="button" data-copy="@online{anirudha2026-you-still-have-to-know-boxing,
+  author = {Kumar Anirudha},
+  title = {{You Still Have to Know Boxing}},
+  organization = {AniLog},
+  date = {2026-12-20},
+  year = {2026},
+  url = {https://blog.anirudha.dev/you-still-have-to-know-boxing/}
+}">Copy BibTeX</button>
+                    </div>
+                </section>
+            
+
+            <div class="post-navigation">
+                <div class="post-nav-item post-nav-previous">
+                        <a href="/soru/">
+                            <span class="nav-arrow">←</span>
+                            <div class="nav-content">
+                                <p class="nav-label">Previous</p>
+                                <p class="nav-title">Push a Folder into a Git Repo Without Cloning It</p>
+                            </div>
+                        </a>
+                    
+                </div>
+
+                <div class="post-nav-item post-nav-next">
+                </div>
+            </div>
+        </div>
+    </article>
+
+    </main>
+    <footer class="sticky bottom-0 z-50 glass-footer py-4">
+  <div class="container mx-auto max-w-[1600px] px-8 flex items-center justify-between">
+    <div class="text-base">
+      by <a href="https://anirudha.dev" target="_blank" rel="noopener noreferrer">Ani</a>
+    </div>
+
+    <div class="flex items-center gap-4">
+      <a href="https://github.com/anistark" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+        </svg>
+      </a>
+      <a href="https://x.com/kranirudha" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="X">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+        </svg>
+      </a>
+      <a href="https://fosstodon.org/@ani" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="Mastodon">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"/>
+        </svg>
+      </a>
+      <a href="https://linkedin.com/in/kranirudha" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="LinkedIn">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z"/>
+        </svg>
+      </a>
+      <a href="/feed/feed.xml" class="footer-icon" aria-label="RSS feed">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20C5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93V10.1Z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+    
+    <script src="/assets/main.bundle.js"></script>
+    <script type="module">
+      import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: ['reading', 'beach', 'hogwarts'].includes(document.documentElement.getAttribute('data-theme')) ? 'default' : 'dark',
+        themeVariables: {
+          fontSize: '14px',
+        }
+      });
+    </script>
+  </body>
+</html>
