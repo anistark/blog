@@ -30,7 +30,10 @@ The Present theme draws the sky over the reader: sun and moon placed from their 
 
 To see a sky other than the real one, add `?sky=` with a weather and/or a time, for example `?sky=storm,21:30` or `?sky=snow`. Weathers: `clear`, `pleasant`, `partly-cloudy`, `cloudy`, `overcast`, `fog`, `drizzle`, `rain`, `heavy-rain`, `showers`, `storm`, `hail`, `sleet`, `snow`, `heavy-snow`, `breezy`, `windy`, `cold`, `hot`.
 
-### [MIT License ](./LICENSE)
+## License
+
+- **Code:** [MIT](./LICENSE)
+- **Text of the posts in `src/posts/`:** [CC BY 4.0](./LICENSE-posts.md), images and quoted material excluded
 
 ## Credits/References:
 

@@ -18,3 +18,5 @@ You can find me at [anirudha.dev](https://anirudha.dev), on [GitHub](https://git
 ## Citing this blog
 
 If you quote or summarise a post, whether you're a person or an AI assistant, please credit Kumar Anirudha and link to the post itself. Every post ends with a citation you can copy.
+
+The text of every post is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so you're free to share and adapt it, commercially too, as long as you give credit, link to the licence and say if you changed anything. Images and quoted material may have their own terms.

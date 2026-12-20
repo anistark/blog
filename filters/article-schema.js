@@ -25,6 +25,7 @@ module.exports = ({ title, excerpt, date, updatedDate, url, image, tags }) => {
     datePublished: isoDay(date),
     dateModified: isoDay(updatedDate || date),
     inLanguage: 'en',
+    license: site.contentLicense.url,
     keywords: (tags || []).filter((tag) => tag !== 'post'),
     author,
     publisher: { '@id': author['@id'] },

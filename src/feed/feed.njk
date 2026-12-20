@@ -12,6 +12,7 @@ eleventyExcludeFromCollections: true
 	<link href="{{ site.url }}"/>
 	<updated>{{ collections["postsWithoutDrafts"] | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
 	<id>{{ site.feed.id }}</id>
+	<rights>Text of posts: {{ site.contentLicense.name }}, {{ site.contentLicense.url }}. Images and quoted material may have their own terms.</rights>
 	<author> 
 		<name>{{ site.author.name }}</name>
 	</author>
