@@ -73,13 +73,13 @@ That's not a clever list. It's everything I could name about boxing from a few f
 
 The first pass will come back uneven. Some headings fill up at once and others stay nearly empty. So for each one, ask what you still can't answer.
 
-For boxing the holes were plain once I looked. Nothing said how long a punch takes. Nothing on how people actually fall. Nothing on where the timekeeper and the judges sit. Seventeen weight divisions, but no table of them.
+For boxing the holes were plain once I looked. Nothing said how long a punch takes. Nothing on how people actually fall. Nothing on where the timekeeper and the judges sit. The weight divisions by name, but no table of their limits.
 
 So you go again, and this time you aim at the holes. Punch timing from motion-capture studies. What a knockout does to a body. What a referee physically does. What a corner does in the break between rounds.
 
 Two habits matter here.
 
-**Read, don't just search.** A search result is somebody's summary of a source. Reading is opening the source. For this project eleven sources were actually read, and about forty more only ever showed up as summaries. Keep track of which is which. It matters later.
+**Read, don't just search.** A search result is somebody's summary of a source. Reading is opening the source. While this was being built, eleven sources were actually read, and about forty more only ever showed up as summaries. Keep track of which is which. It matters later.
 
 **Chase the source that's hard to get.** The Association of Boxing Commissions publishes its referee's manual as a PDF, and it wouldn't open the easy way. It would have been simple to move on. Getting the text out took some extra work, 727 lines of it, and that one document ended up shaping more of the scene than any other. The best source is often the awkward one, because it was written for people who do the thing and not for people searching about it.
 
@@ -93,11 +93,11 @@ Here's how that went for boxing.
 
 Whatever you think the categories are, there are probably more.
 
-I knew of in-boxers and out-boxers. There are five families... the out-boxer, the in-fighter (or swarmer), the slugger, the boxer-puncher and the counterpuncher. And each one comes with a body and a set of habits. Out-boxers tend to be taller, with reach, and live behind the jab. In-fighters are shorter, crouch, and work the body. Sluggers plant their feet, hit the hardest and tire first.
+I knew of in-boxers and out-boxers. Wikipedia's page on boxing styles lists four main ones... the swarmer (or in-fighter), the out-boxer, the slugger and the boxer-puncher... and puts the counterpuncher in a category of its own. That's five ways to fight, and each one comes with a body and a set of habits. Out-boxers tend to be taller, with a long reach, and score with the jab. In-fighters are often shorter, crouch, and work the body. Sluggers move less, go for the knockout and can tire quickly.
 
 Then turn what you've read into something you can build. In the scene a style isn't a label on a character. It's a row of numbers. An out-boxer wants to stand 1.42 m from the other boxer and an in-fighter 0.70 m. The in-fighter throws more than twice as often as the counterpuncher. The slugger has the slowest feet and the smallest gas tank. The out-boxer comes out a little taller than the division's average and the in-fighter a little shorter.
 
-Research also tells you what *not* to build. Boxing has a folk theory that styles work like rock-paper-scissors. One of the sources warned that those matchups are tendencies and not rules, and the page that explains the theory wouldn't load. So it isn't in the scene. Whatever edge a style has comes out of distance and timing, or it doesn't come at all. If you can't stand behind something, leave it out.
+Research also tells you what *not* to build. Boxing has a theory that styles work like rock-paper-scissors. In everything that was read it's only mentioned in passing, never laid out, and the same page says one of its own styles doesn't fit it. So it isn't in the scene. Whatever edge a style has comes out of distance and timing, or it doesn't come at all. If you can't stand behind something, leave it out.
 
 ### Find the rulebook
 
@@ -108,8 +108,8 @@ There was no referee in my picture. If you'd pushed me, I'd have said... someone
 Then came the referee's manual. Here's what's in the scene because of it:
 
 - When a boxer goes down, the other one is sent to the **farthest neutral corner** before the count is picked up.
-- The count is given with the arm, a beat a second, and the referee **gets down low** so the boxer on the canvas can see it.
-- Getting up at three doesn't restart the fight. There's a **mandatory count of eight**, and then the referee has the boxer walk a few steps and looks at the legs before deciding.
+- The manual wants the count shown on the fingers, with the referee **down low** where the fallen boxer can see and hear it. In the scene the referee crouches and beats the count out with an arm.
+- Getting up at three doesn't restart the fight. There's a **mandatory count of eight**, and a boxer who looks unsteady is made to walk a few steps while the referee watches the legs.
 - **Taking a knee** counts as a knockdown, the same as being put on the canvas.
 - A **slip** isn't a knockdown, and the signal for it is the hands crossing low. Stopping the fight is the arms waved overhead.
 - The referee stands **side on** to the two of them, and closes in when they're holding or when ten seconds are left. In the scene that's 1.85 m normally, 1.5 m near the end of a round and 1.05 m in a clinch.
@@ -127,15 +127,15 @@ Two short encyclopedia pages did a lot here.
 
 The first was on something called the fencing response. After a hard enough blow to the head, the arms can go stiff in the air for a few seconds, one out straight and one bent, like a fencer on guard. Before reading that, a knockout in my head was a body going limp. After it, the worst knockdowns in the scene have a boxer toppling like a plank with the arms held out, for anywhere from one to three seconds, before the body lets go.
 
-The second was on the liver shot. The liver is on the right side, which means it's the *left* hand that finds it. And the pain builds instead of switching anything off. So in the scene it's only a left to the body that can do it, and it arrives a beat late... the boxer takes the punch, keeps going for half a second or so, and then sinks to one knee.
+The second was on the liver shot. The liver is on the right side, which means it's usually the *left* hand that finds it. So in the scene only a left to the body can do it. The scene also has it arrive a beat late... the boxer takes the punch, keeps going for half a second or so, and then sinks to one knee. That delay is not on the page, which says a good one can stop a boxer on the spot. It comes from how fight people talk about the punch. One doctor, breaking down a 2023 fight, called it a delayed reaction. So that half second is lore, and I've kept it knowing that.
 
 ### Get a number
 
 When you catch yourself guessing a quantity, stop and look for a measurement.
 
-I had no idea how long a punch takes. A motion-capture study of amateur boxers did. (This one only came through as a search summary, not the paper. More on that below.) A jab is delivered in about 0.4 seconds. The lead hook has the fastest fist, at about 12 metres a second. Another found hooks take longer to arrive than straight punches.
+I had no idea how long a punch takes. A motion-capture study of fifteen amateur boxers hitting a bag did. (Only its abstract has been read, not the paper. More on that below.) The jab had the shortest delivery time, at about 0.4 seconds. The lead hook had the fastest fist, at about 12 metres a second.
 
-That set the clock for everything. In the scene a jab is out in 0.22 seconds and home again by about 0.4. An overhand is slower, about 0.37 seconds out. The biomechanics papers also agreed on where the force comes from... the floor, the back leg, the hips and then the trunk, in that order. So the boxers turn their hips first and their shoulders after, and the back heel comes round on a cross. It's a small thing. It's also the difference between a punch and an arm moving.
+That set the clock for everything. In the scene a jab is out in 0.22 seconds and home again by about 0.4. An overhand is slower, about 0.37 seconds out. Wikipedia's page on technique is clear about where the force comes from, and it isn't the arm. It starts from the ground... a push off the back foot, the hips and torso turning, and on a cross the back heel swinging out. So in the scene a punch turns the hips and shoulders, puts the weight forward, and brings the back heel round on a cross. It's a small thing. It's also the difference between a punch and an arm moving.
 
 ### Find what's common, not what's dramatic
 
@@ -143,7 +143,7 @@ Your instinct will reach for the dramatic version. Ask what actually happens mos
 
 Before... blood, somewhere, for drama.
 
-After... a study of professional fights in Nevada, again through a summary, found that about half of all injuries were cuts to the face, then hands, then eyes, and noses well behind. A page on cutmen explained what happens next. A cold piece of steel pressed on a swelling. A swab for the nose. And a bad cut over the eye being a reason to stop a fight.
+After... a study of professional fights in Nevada, as quoted in a later medical review, found that about half of all injuries were cuts to the face, then hands, then eyes, with noses well behind. A page on cutmen explained what happens next. A chilled piece of metal pressed on a swelling. A swab for a cut or a bleeding nose. And the ring doctor stopping a fight over a bad cut by the eye.
 
 So the scene has cuts over the eye more than anything else, eyes that swell shut, the odd bloody nose, and hands that get hurt when a hard punch lands on an elbow. A swollen eye makes a boxer worse at seeing punches from that side. In the break, the corner works on whatever happened, and if a cut is bad enough the doctor ends it.
 
@@ -151,7 +151,7 @@ So the scene has cuts over the eye more than anything else, eyes that swell shut
 
 If the thing exists in the world, somebody has written down its size.
 
-For a boxing ring that turned out to be American state regulations, of all places, by way of search summaries. A ring is 16 to 24 feet inside the ropes. Four ropes, the lowest about 18 inches up and the top about 52. The floor carries on at least 18 inches past the ropes. The platform is no more than 4 feet high, with steps. One corner is red and the opposite one blue.
+For a boxing ring that turned out to be American state regulations, of all places. Michigan allows a ring from 16 to 24 feet square inside the ropes, and Georgia from 16 to 20. Both want four ropes, a floor that carries on at least 18 inches past them, and steps. Georgia puts the lowest rope 18 inches up and the top one 52. The platform can be no more than 4 feet high in Michigan and 54 inches in Georgia. And by tradition a ring has a red corner and a blue one.
 
 The one in the scene is 16, 18 or 20 feet depending on the night, with four ropes between 0.40 and 1.30 m, and steps at the red and blue corners. I'd have drawn a square with some ropes.
 
@@ -162,10 +162,10 @@ Here's the whole thing in one place. It's worth making a table like this for any
 | Wikipedia on styles and technique | Two styles | Five, each a row of numbers for distance, work rate, feet and stamina |
 | The ABC referee's manual | Someone counts to ten | Neutral corner, a count the boxer can see, the mandatory eight, the walk, slips waved off |
 | Wikipedia on the fencing response | Bodies go limp | Stiff arms in the air for one to three seconds on the worst ones |
-| Wikipedia on the liver shot | A body shot is a body shot | Only the left hand, and it lands half a second late |
-| A motion-capture study of punches (summary only) | No idea how long a punch is | A jab out in 0.22 s, hips before shoulders |
-| A Nevada injury study (summary only) and a page on cutmen | Blood for drama | Cuts over the eye first, then hands, and a corner that treats them |
-| State boxing regulations (summary only) | A square with ropes | 16 to 20 feet, four ropes at measured heights, steps, red and blue |
+| Wikipedia on the liver shot | A body shot is a body shot | Only a left to the body can do it |
+| A motion-capture study of punches (abstract only) | No idea how long a punch is | A jab out in 0.22 s, hips before shoulders |
+| A Nevada injury study (as quoted in a review) and a page on cutmen | Blood for drama | Cuts over the eye first, then hands, and a corner that treats them |
+| State boxing regulations | A square with ropes | 16 to 20 feet, four ropes at measured heights, steps, red and blue |
 
 ## Know which list every fact is on
 
@@ -173,13 +173,13 @@ Now the part nobody puts in the demo.
 
 When you think you're done, sort everything behind what you built into three lists. What was read. What only came through as a summary. And what has no source at all. Be honest about it. My third list was longer than I expected, and I think it's the most useful thing in this whole exercise.
 
-**Summaries are not reading.** Look at that table again. Three of the seven rows rest on a search engine's summary of a source, not on the source. The punch timings, the injury figures and the ring's measurements all came that way. That's good enough to build an animation from. It isn't good enough to quote, and if I were writing *about* boxing instead of drawing it, I'd go and read those papers first. How far you have to go depends on what you're going to do with it.
+**Summaries are not reading.** Three of the seven rows in that table first arrived as a search engine's summary of a source, not the source... the punch timings, the injury figures and the ring's measurements. That's good enough to build an animation from. It isn't good enough to quote. So before publishing this, every one of them was opened, and it was worth doing. The ring summary had blended two states into one. Michigan allows 24 feet and Georgia only 20, and the 4-foot platform is Michigan's while Georgia's is 54 inches. The punch study sits behind a paywall, so what's been read is its abstract. The Nevada study wouldn't open at all, so its numbers here are the ones a later review quotes from it. How far you go depends on what you're going to do with it.
 
 **When there's no source, don't fake one.** The research found the two reflexes above and nothing else about what a falling body does. So instead of animating a set of falls from references that didn't exist, a boxer who goes down becomes sixteen joints under gravity, with the canvas beneath and the ropes around. What's left of their muscles makes the difference... stiff, folding, spun round by a hook, caught by the ropes. The kinds of fall you see were never drawn. They come out of the physics. When you can't find out how something looks, build the thing that causes it.
 
 ![Four boxers at the moment of going down, side by side: one tipping backwards stiff beside the referee, one face down on the canvas, one spun round and falling across the referee, and one flat on his back with his arms spread](/images/posts/ringside-falls.jpg)
 
-**Know your simplifications.** Nothing confirmed where the officials sit, so they're at one table, because that's how I'd pictured it. Real judges sit apart, on different sides of the ring. It's a simplification, and now I know it is one. That's the difference between a choice and a mistake.
+**Know your simplifications.** Nothing confirmed where the officials sit, so they're at one table, because that's how I'd pictured it. Real judges don't share a table. New York's rules, for one, call for separate ringside seats for them. It's a simplification, and now I know it is one. That's the difference between a choice and a mistake.
 
 **A number you made up is still made up.** How much harder a heavier boxer hits. How much a guard stops. How often anything happens. None of those came from data. Which means they need checking some other way.
 
@@ -189,7 +189,7 @@ Reading gets you the rules. It doesn't tell you whether the thing you built beha
 
 The first long simulation was wrong in a way no amount of reading would have caught. At every weight, from the lightest division to the heaviest, there were about three knockdowns a bout. Light flyweights were dropping each other nearly as often as heavyweights.
 
-You won't always have a correct number to compare against. I can't cite the right number of knockdowns in a one-minute round, because nobody fights one-minute rounds. But you can still check the *shape*, and the shape is wrong when small fighters go down like big ones. The difference between weights was already in the design... a punch's power grows with weight faster than the ability to take one. It just couldn't show while everybody was falling over. So a head was made harder to rattle and a guard made to stop a little more, and the simulation was run again, and again... until, across about thirty bouts per class, it settled at just under one knockdown a bout for the smallest boxers and about two for the biggest, with roughly a third of punches landing.
+You won't always have a correct number to compare against. I can't cite the right number of knockdowns in a one-minute round, because professional rounds are three minutes long. But you can still check the *shape*, and the shape is wrong when small fighters go down like big ones. The difference between weights was already in the design... a punch's power grows with weight faster than the ability to take one. It just couldn't show while everybody was falling over. So a head was made harder to rattle and a guard made to stop a little more, and the simulation was run again, and again... until, across about thirty bouts per class, it settled at just under one knockdown a bout for the smallest boxers and about two for the biggest, with roughly a third of punches landing.
 
 ## Then bring your taste
 
@@ -211,7 +211,7 @@ Trust a feeling even when you can't source it. The punches didn't feel like much
 
 And know where your taste comes from. I wanted the Dempsey roll.
 
-I know the Dempsey roll from *Hajime no Ippo*. That's the honest answer. And Night City has a rule I wrote myself... nothing in it is taken from any particular show or game. For a second those two were going to collide. They didn't, because the move isn't the anime's. It's Jack Dempsey's, from the 1920s, and it's as real as a jab. So it's in, along with a cross-counter, a pull counter, a shuffle and a shift of stance, each given to only some boxers so the nights differ.
+I know the Dempsey roll from *Hajime no Ippo*. That's the honest answer. And Night City has a rule I wrote myself... nothing in it is taken from any particular show or game. For a second those two were going to collide. They didn't, because the anime didn't make it up from nothing. It's modelled on Jack Dempsey, the heavyweight champion from 1919 to 1926, who fought by constantly bobbing and weaving and attacking without a pause. Nothing that was read says where the name comes from, or shows it being used in his own time, so the name may well be newer than the man. But the way of fighting is his. So it's in, along with a cross-counter, a pull counter, a shuffle and a shift of stance, each given to only some boxers so the nights differ.
 
 ![Five frames of one boxer crouched low and weaving from side to side as he walks another back to the ropes, with a hook landing off each swing](/images/posts/ringside-roll.jpg)
 
@@ -227,7 +227,7 @@ AI will fill the first list as fast as you can name the headings. It'll fill the
 
 So the job now is knowing which list a fact is on. And deciding which facts matter enough to move up a list. And then there's a fourth list, the one no research ever produces... the things that bother you when you watch it.
 
-I still don't know boxing. I know this ring. I know which parts of it came from a referee's manual, which came from a summary of a paper I haven't opened, and which came from nowhere at all. That's a much smaller thing to know than boxing. But it's real, and it's mine.
+I still don't know boxing. I know this ring. I know which parts of it came from a referee's manual, which came from the abstract of a paper I haven't read, and which came from nowhere at all. That's a much smaller thing to know than boxing. But it's real, and it's mine.
 
 Coding may be solved. Knowing what you've built isn't.
 
@@ -235,26 +235,32 @@ You still have to know boxing. Or at the very least, you have to know exactly ho
 
 ## Sources
 
+The boxing facts above were checked against these before publishing, and the scene's own numbers against its code.
+
 **Read, in full or in part**
 
-- **Association of Boxing Commissions**, *Boxing Referee Manual* (rev. 2025). Knockdowns, the count, the neutral corner, slips, breaking a clinch, stopping a bout. [Read](https://www.abcboxing.com/wp-content/uploads/2025/09/ABC-BOXING-REFEREE-MANUAL.pdf)
-- **Wikipedia**, *Boxing styles and technique*. The five styles, the punches, the defences. [Read](https://en.wikipedia.org/wiki/Boxing_styles_and_technique)
+- **Association of Boxing Commissions**, *Boxing Referee Manual* (rev. 08/2025). Knockdowns, the count, the neutral corner, slips, breaking a clinch, stopping a bout. [Read](https://www.abcboxing.com/wp-content/uploads/2025/09/ABC-BOXING-REFEREE-MANUAL.pdf)
+- **Wikipedia**, *Boxing styles and technique*. The styles, the punches, the defences, where a punch gets its force. [Read](https://en.wikipedia.org/wiki/Boxing_styles_and_technique)
 - **Wikipedia**, *Weight class (boxing)*. The divisions and their limits. [Read](https://en.wikipedia.org/wiki/Weight_class_(boxing))
-- **Wikipedia**, *Boxing*. Rounds, corners, counts and decisions. [Read](https://en.wikipedia.org/wiki/Boxing)
+- **Wikipedia**, *Boxing*. Rounds, counts and decisions. [Read](https://en.wikipedia.org/wiki/Boxing)
+- **Wikipedia**, *Boxing ring*. Red and blue corners. [Read](https://en.wikipedia.org/wiki/Boxing_ring)
 - **Wikipedia**, *Fencing response*. The stiff arms after a hard knockout. [Read](https://en.wikipedia.org/wiki/Fencing_response)
-- **Wikipedia**, *Liver shot*. Which side, and how it feels. [Read](https://en.wikipedia.org/wiki/Liver_shot)
+- **Wikipedia**, *Liver shot*. Which side, and what it does. [Read](https://en.wikipedia.org/wiki/Liver_shot)
 - **Wikipedia**, *Knockout*. Flash knockdowns and being out on the feet. [Read](https://en.wikipedia.org/wiki/Knockout)
 - **Wikipedia**, *Cutman*. What a corner does for cuts, swelling and nosebleeds. [Read](https://en.wikipedia.org/wiki/Cutman)
 - **Wikipedia**, *Boxing glove*. Glove sizes. Read, and not used in the end. [Read](https://en.wikipedia.org/wiki/Boxing_glove)
 - **Wikipedia**, *Peek-a-Boo*, and **Evolve MMA**, *Boxing Guards 101*. Where the hands go in each guard. [Read](https://en.wikipedia.org/wiki/Peek-a-Boo_(boxing_style)), [Read](https://evolve-mma.com/blog/boxing-guards-101/)
+- **Michigan** and **Georgia** administrative codes. Ring size, ropes, apron, platform and steps. [Read](https://www.law.cornell.edu/regulations/michigan/Mich-Admin-Code-R-339-205), [Read](https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-85-1-.06)
+- **New York** rules, 19 NYCRR 210.21. Separate ringside seats for the judges. [Read](https://www.law.cornell.edu/regulations/new-york/19-NYCRR-210.21)
+- **Mao, Zhao, Li and Fu (2023)**, *Incidence Rates and Pathology Types of Boxing-Specific Injuries*, Orthopaedic Journal of Sports Medicine. A review of boxing injuries this century. [Read](https://pmc.ncbi.nlm.nih.gov/articles/PMC10071201)
+- **PBS American Experience**, *Jack Dempsey (1895-1983)*, and **Wikipedia**, *Jack Dempsey* and *List of Hajime no Ippo characters*. How Dempsey fought, when he was champion, and who the anime's move is modelled on. [Read](https://www.pbs.org/wgbh/americanexperience/features/fight-jack-dempsey-1895-1983), [Read](https://en.wikipedia.org/wiki/Jack_Dempsey), [Read](https://en.wikipedia.org/wiki/List_of_Hajime_no_Ippo_characters)
 
-**Through search summaries only**
+**Abstract only, or as quoted by somebody else**
 
-- *An analysis of the three-dimensional kinetics and kinematics of maximal effort punches among amateur boxers* (2018). Where the punch timings come from. [Read](https://chesterrep.openrepository.com/bitstream/handle/10034/621889/IJPAS%20(2018).pdf?sequence=1&isAllowed=y)
-- *Injury risk in professional boxing*, Southern Medical Journal. The Nevada figures. [Read](https://sma.org/southern-medical-journal/article/injury-risk-in-professional-boxing/)
-- A systematic review of boxing injuries this century. [Read](https://pmc.ncbi.nlm.nih.gov/articles/PMC10071201)
-- Ring construction in the **Michigan** and **Georgia** administrative codes. [Read](https://www.law.cornell.edu/regulations/michigan/Mich-Admin-Code-R-339-205), [Read](https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-85-1-.06)
+- **Stanley, Thomson, Smith and Lamb (2018)**, *An analysis of the three-dimensional kinetics and kinematics of maximal effort punches among amateur boxers*, International Journal of Performance Analysis in Sport. Where the punch timings come from. Abstract only. [Read](https://ideas.repec.org/a/taf/rpanxx/v18y2018i5p835-854.html)
+- **Bledsoe, Li and Levy (2005)**, *Injury risk in professional boxing*, Southern Medical Journal. The Nevada figures, as quoted in **Gambrell (2007)**, *Boxing: Medical Care In and Out of the Ring*, Current Sports Medicine Reports. [Read](https://sma.org/southern-medical-journal/article/injury-risk-in-professional-boxing/)
+- **Sportskeeda (2023)**, a report on a doctor's breakdown of a liver shot. Where the delayed reaction comes from. [Read](https://www.sportskeeda.com/mma/news-how-painful-liver-shot-doctor-explains-ryan-garcia-recover-gervonta-davis-punch)
 
-The complete list, including what had no source, is in the scene's [README](https://github.com/anistark/nightcity/blob/main/boxing-ring/README.md).
+The scene's [README](https://github.com/anistark/nightcity/blob/main/boxing-ring/README.md) has more on how it works.
 
 {% githubCard "anistark/nightcity" %}
