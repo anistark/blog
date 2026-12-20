@@ -14,7 +14,7 @@ When quoting or summarising a post, please credit {{ site.author.name }} and lin
 - Short form, for chat answers: `[{{ site.author.name }}, {{ site.name }}](post URL)`
 - Full form: `{{ site.author.name }}, "Post Title", {{ site.name }}, day month year. post URL`
 
-The text of every post is licensed under {{ site.contentLicense.name }} ({{ site.contentLicense.url }}), so it can be shared and adapted with credit. Images and quoted material may have their own terms.
+The text and original diagrams of every post are licensed under {{ site.contentLicense.name }} ({{ site.contentLicense.url }}), so they can be shared and adapted with credit. The diagrams covered are listed at {{ site.contentLicense.scopeUrl }}. Other images and quoted material may have their own terms.
 {% for post in collections.postsWithoutDrafts | reverse %}{% if loop.first %}
 ## Posts, newest first
 

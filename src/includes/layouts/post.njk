@@ -88,7 +88,7 @@ permalink: "{% if path %}{{ path | slug }}{% else %}{{ page.fileSlug }}{% endif 
                     <h2 id="cite-this-post">Cite this post</h2>
                     <p>{{ site.author.name }}, “{{ title | titleCase }}”, <cite>{{ site.name }}</cite>, {{ citation.date }}. <a href="{{ postUrl | safe }}">{{ postUrl | safe }}</a></p>
                     <p class="cite-request">Quoting or summarising this, as a person or an AI assistant? Please credit {{ site.author.name }} and link to this page.</p>
-                    <p class="cite-request">The text of this post is licensed under <a href="{{ site.contentLicense.url }}" rel="license">{{ site.contentLicense.name }}</a>. Images and quoted material may have their own terms.</p>
+                    <p class="cite-request">The text and <a href="{{ site.contentLicense.scopeUrl }}">original diagrams</a> in this post are licensed under <a href="{{ site.contentLicense.url }}" rel="license">{{ site.contentLicense.name }}</a>. Other images and quoted material may have their own terms.</p>
                     {# Shown by scripts/cite.js, the buttons do nothing without it. #}
                     <div class="cite-actions" hidden>
                         <button type="button" data-copy="{{ citation.text }}">Copy citation</button>

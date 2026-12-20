@@ -19,4 +19,4 @@ You can find me at [anirudha.dev](https://anirudha.dev), on [GitHub](https://git
 
 If you quote or summarise a post, whether you're a person or an AI assistant, please credit Kumar Anirudha and link to the post itself. Every post ends with a citation you can copy.
 
-The text of every post is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so you're free to share and adapt it, commercially too, as long as you give credit, link to the licence and say if you changed anything. Images and quoted material may have their own terms.
+The text of every post, and the [diagrams I made](https://github.com/anistark/blog/blob/main/LICENSE-posts.md) for them, are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so you're free to share and adapt them, commercially too, as long as you give credit, link to the licence and say if you changed anything. Other images and quoted material may have their own terms.

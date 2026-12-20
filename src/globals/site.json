@@ -17,7 +17,8 @@
   },
   "contentLicense": {
     "name": "CC BY 4.0",
-    "url": "https://creativecommons.org/licenses/by/4.0/"
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "scopeUrl": "https://github.com/anistark/blog/blob/main/LICENSE-posts.md"
   },
   "images": {
     "og": "og.png"

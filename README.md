@@ -33,7 +33,7 @@ To see a sky other than the real one, add `?sky=` with a weather and/or a time, 
 ## License
 
 - **Code:** [MIT](./LICENSE)
-- **Text of the posts in `src/posts/`:** [CC BY 4.0](./LICENSE-posts.md), images and quoted material excluded
+- **Text and original diagrams of the posts in `src/posts/`:** [CC BY 4.0](./LICENSE-posts.md), other images and quoted material excluded
 
 ## Credits/References:
 
