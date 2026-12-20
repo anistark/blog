@@ -6,7 +6,7 @@ date: 2026-12-20
 updatedDate: 2026-12-20
 featuredImage: /images/posts/ringside-cover.jpg
 socialImage: /images/posts/ringside-cover-og.jpg
-draft: true
+draft: false
 tags:
   - post
   - ai
