@@ -35,9 +35,9 @@ Browser extensions and userscripts change other people's websites. You ask for a
 
 So does anyone check that the scripts keep working? I went looking. [WebGen-Bench](https://arxiv.org/abs/2505.03733), [Vision2Web](https://arxiv.org/abs/2603.26648) and [WebCompass](https://arxiv.org/abs/2604.18224) test building or editing your own site. [WebArena](https://arxiv.org/abs/2307.13854) and [MacroBench](https://arxiv.org/abs/2510.04363) test using or automating a site. The closest work I found has a model change someone else's live page, [to fix accessibility problems](https://arxiv.org/abs/2608.24913) or [to help people through a complicated interface](https://arxiv.org/abs/2604.14668). Those papers ask whether the change helps. I didn't find a public benchmark that asks whether it's still there after you reload, or when you arrive another way.
 
-So I built one. [Userscript Arena](https://anistark.github.io/userscript-arena/) has [55 requests](https://anistark.github.io/userscript-arena/explorer/tasks/) on four live sites: Wikipedia, GitHub, MDN and a Discourse forum. Thirteen models wrote scripts for them. A checker then opened the real site and did what a visitor does: reload, scroll, go back, open another page, arrive by a link. A run passes only if the edit is right every time.
+So I built one. It's called [Userscript Arena](https://anistark.github.io/userscript-arena/), and [v1.0.0 is out now](https://github.com/anistark/userscript-arena/releases/tag/v1.0.0). It has [55 requests](https://anistark.github.io/userscript-arena/explorer/tasks/) on four live sites: Wikipedia, GitHub, MDN and a Discourse forum. Thirteen models wrote scripts for them. A checker then opened the real site and did what a visitor does: reload, scroll, go back, open another page, arrive by a link. A run passes only if the edit is right every time.
 
-**This is independent research.** I designed it, built it with Claude Code and ran it myself. It hasn't been peer reviewed, so the tasks, the checkers and every published run are open for you to check.
+**This is independent research.** I designed it, built it with Claude Code and ran it myself. It hasn't been peer reviewed, so the tasks, the checkers and every published run are open for you to check. The numbers in this post are the ones in v1.0.0. The site will move on as I add runs, but that release won't.
 
 ![The opening run going through seven checks: first load, reload, another thread, back, a jump along the timeline and a thread it never saw all pass, and arriving from a search fails because the box is showing](/images/posts/userscript-arena-checks.gif)
 *The run from the opening, check by check. See [how a run works](https://anistark.github.io/userscript-arena/#how) and [every run at this task](https://anistark.github.io/userscript-arena/explorer/tasks/hide-suggested/).*
@@ -95,7 +95,7 @@ My own testing tool couldn't have shown them the mistake either. I'll come to th
 
 If you had asked me before those fixes, I would have told you the models were worse than they are. It's a known trap. When OpenAI [had people go through SWE-bench](https://openai.com/index/introducing-swe-bench-verified/), it also found tests that turn down correct solutions. I now read failed runs before believing them, and every one of my fixes is in the [research log](https://anistark.github.io/userscript-arena/log/checker/).
 
-**My testing tool had a blind spot.** I found this one while writing this post. The tool ran a draft on whatever page the model opened, even one the script wasn't set to load on. A model that did start from the topic list would have seen its edit work. The tool didn't cause the mistake, since models working from a saved copy made it about as often. But it couldn't reveal it either, so testing may help more than my numbers show. I have fixed the tool. Every run in this post was made before the fix.
+**My testing tool had a blind spot.** I found this one while writing this post. The tool ran a draft on whatever page the model opened, even one the script wasn't set to load on. A model that did start from the topic list would have seen its edit work. The tool didn't cause the mistake, since models working from a saved copy made it about as often. But it couldn't reveal it either, so testing may help more than my numbers show. The fix is in v1.0.0, but every run in this post was made before it, so new runs with testing aren't fully comparable with these.
 
 ## What this doesn't show
 
@@ -117,7 +117,7 @@ Other questions are open to anyone:
 - **When a model says it tested, what did it test?** The model in my opening told the truth and still got it wrong. The published runs show the model's steps, its final report and the real result side by side.
 - **Can models learn this?** Every task gives an automatic pass or fail, so the set could be used for training as well as testing. Keep some tasks aside if you do.
 
-You can start from what exists, and the site has [the steps to run your own model](https://anistark.github.io/userscript-arena/#run). The [repository](https://github.com/anistark/userscript-arena) has the tasks, the checkers and the published runs, packaged for [Harbor](https://harborframework.com) so you can run your own model on them. The code is Apache-2.0 and the data is CC BY 4.0. The [contributing guide](https://github.com/anistark/userscript-arena/blob/main/CONTRIBUTING.md) explains how to add a task or a model.
+You can start from what exists, and the site has [the steps to run your own model](https://anistark.github.io/userscript-arena/#run). [Userscript Arena v1.0.0](https://github.com/anistark/userscript-arena/releases/tag/v1.0.0) has the tasks, the checkers and the published runs, packaged for [Harbor](https://harborframework.com) so you can run your own model on them. It also has 21 newer tasks that I haven't run enough models on to publish. The code is Apache-2.0 and the data is CC BY 4.0. The [contributing guide](https://github.com/anistark/userscript-arena/blob/main/CONTRIBUTING.md) explains how to add a task or a model.
 
 ## The takeaway
 
@@ -127,15 +127,16 @@ The model that hid my box did almost everything right. It wrote the rule, tested
 
 ## References
 
-1. Violentmonkey. _Matching: Matching SPA sites like fb, github, twitter, youtube._ [violentmonkey.github.io](https://violentmonkey.github.io/api/matching/)
-2. MDN Web Docs. _History: pushState() method._ [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/API/History/pushState)
-3. Wanscher, Lorensen, Shafiq, Moghaddam, Alipour. _From Blind Edits to Verified Repair: Building Trustworthy User-Side LLM Agents for Web Accessibility._ 2026. [arXiv:2608.24913](https://arxiv.org/abs/2608.24913)
-4. Hao, Selvakumaran, Sun, Wang. _Beyond Chat and Clicks: GUI Agents for In-Situ Assistance via Live Interface Transformation._ 2026. [arXiv:2604.14668](https://arxiv.org/abs/2604.14668)
-5. Lu et al. _WebGen-Bench: Evaluating LLMs on Generating Interactive and Functional Websites from Scratch._ 2025. [arXiv:2505.03733](https://arxiv.org/abs/2505.03733)
-6. He et al. _Vision2Web: A Hierarchical Benchmark for Visual Website Development with Agent Verification._ 2026. [arXiv:2603.26648](https://arxiv.org/abs/2603.26648)
-7. Lei et al. _WebCompass: Towards Multimodal Web Coding Evaluation for Code Language Models._ 2026. [arXiv:2604.18224](https://arxiv.org/abs/2604.18224)
-8. Zhou et al. _WebArena: A Realistic Web Environment for Building Autonomous Agents._ 2023. [arXiv:2307.13854](https://arxiv.org/abs/2307.13854)
-9. Kim, Kim. _MacroBench: A Novel Testbed for Web Automation Scripts via Large Language Models._ 2025. [arXiv:2510.04363](https://arxiv.org/abs/2510.04363)
-10. OpenAI. _Introducing SWE-bench Verified._ 2024. [openai.com](https://openai.com/index/introducing-swe-bench-verified/)
-11. Greshake, Abdelnabi, Mishra, Endres, Holz, Fritz. _Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection._ 2023. [arXiv:2302.12173](https://arxiv.org/abs/2302.12173)
-12. Harbor Framework Team. _Harbor: A framework for evaluating and optimizing agents and models in container environments._ 2026. [doi:10.5281/zenodo.20953922](https://doi.org/10.5281/zenodo.20953922)
+1. Anirudha. _Userscript Arena: a benchmark for AI models that edit web pages they don't own._ v1.0.0, 2026. [github.com](https://github.com/anistark/userscript-arena/releases/tag/v1.0.0)
+2. Violentmonkey. _Matching: Matching SPA sites like fb, github, twitter, youtube._ [violentmonkey.github.io](https://violentmonkey.github.io/api/matching/)
+3. MDN Web Docs. _History: pushState() method._ [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/API/History/pushState)
+4. Wanscher, Lorensen, Shafiq, Moghaddam, Alipour. _From Blind Edits to Verified Repair: Building Trustworthy User-Side LLM Agents for Web Accessibility._ 2026. [arXiv:2608.24913](https://arxiv.org/abs/2608.24913)
+5. Hao, Selvakumaran, Sun, Wang. _Beyond Chat and Clicks: GUI Agents for In-Situ Assistance via Live Interface Transformation._ 2026. [arXiv:2604.14668](https://arxiv.org/abs/2604.14668)
+6. Lu et al. _WebGen-Bench: Evaluating LLMs on Generating Interactive and Functional Websites from Scratch._ 2025. [arXiv:2505.03733](https://arxiv.org/abs/2505.03733)
+7. He et al. _Vision2Web: A Hierarchical Benchmark for Visual Website Development with Agent Verification._ 2026. [arXiv:2603.26648](https://arxiv.org/abs/2603.26648)
+8. Lei et al. _WebCompass: Towards Multimodal Web Coding Evaluation for Code Language Models._ 2026. [arXiv:2604.18224](https://arxiv.org/abs/2604.18224)
+9. Zhou et al. _WebArena: A Realistic Web Environment for Building Autonomous Agents._ 2023. [arXiv:2307.13854](https://arxiv.org/abs/2307.13854)
+10. Kim, Kim. _MacroBench: A Novel Testbed for Web Automation Scripts via Large Language Models._ 2025. [arXiv:2510.04363](https://arxiv.org/abs/2510.04363)
+11. OpenAI. _Introducing SWE-bench Verified._ 2024. [openai.com](https://openai.com/index/introducing-swe-bench-verified/)
+12. Greshake, Abdelnabi, Mishra, Endres, Holz, Fritz. _Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection._ 2023. [arXiv:2302.12173](https://arxiv.org/abs/2302.12173)
+13. Harbor Framework Team. _Harbor: A framework for evaluating and optimizing agents and models in container environments._ 2026. [doi:10.5281/zenodo.20953922](https://doi.org/10.5281/zenodo.20953922)
