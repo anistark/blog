@@ -2,11 +2,11 @@
 layout: post
 title: The script was right. It just wasn't there.
 excerpt: Independent research on AI editing web pages it doesn't own, and what 2,760 runs taught me. The best models can do it when they can test on the live page. What goes wrong is rarely the edit. It's where the script loads.
-date: 2026-12-30
-updatedDate: 2026-12-30
+date: 2027-01-01
+updatedDate: 2027-01-01
 featuredImage: /images/posts/userscript-arena-cover.svg
 socialImage: /images/posts/userscript-arena-cover-og.png
-draft: true
+draft: false
 tags:
   - post
   - ai
