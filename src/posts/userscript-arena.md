@@ -4,8 +4,8 @@ title: The script was right. It just wasn't there.
 excerpt: What 2,760 runs taught us about AI editing web pages it doesn't own. The best models can do it when they can test on the live page. What goes wrong is rarely the edit. It's where the script loads.
 date: 2026-12-30
 updatedDate: 2026-12-30
-featuredImage: /images/posts/the-script-was-right-cover.svg
-socialImage: /images/posts/the-script-was-right-cover-og.png
+featuredImage: /images/posts/userscript-arena-cover.svg
+socialImage: /images/posts/userscript-arena-cover-og.png
 draft: true
 tags:
   - post
@@ -20,7 +20,7 @@ We asked an AI model to hide the "Suggested topics" box at the bottom of a forum
 
 The rule was correct. It kept working through a reload, a re-render and a jump to another thread. Then we did what people do on forums: we started on another page and clicked through to the thread. The box was still there.
 
-![Two browser windows side by side. A visitor who opens the thread directly gets the script and the Suggested topics box disappears. A visitor who clicks in from the topic list never gets the script, because the forum swaps the content in place, and the box stays](/images/posts/the-script-was-right-arrival.gif)
+![Two browser windows side by side. A visitor who opens the thread directly gets the script and the Suggested topics box disappears. A visitor who clicks in from the topic list never gets the script, because the forum swaps the content in place, and the box stays](/images/posts/userscript-arena-arrival.gif)
 *The same script and the same thread. [Pick an address pattern on the site](https://anistark.github.io/userscript-arena/#scopeDemo) to see where it would load.*
 
 [That run](https://anistark.github.io/userscript-arena/explorer/#run-here-preview-fable-s1-1210-2151--hide-suggested__VUUGGLP) is this whole project in miniature. We set out to learn whether AI models are bad at changing pages they don't control. The short answer is that the best ones aren't. The longer answer is about where they do fail, which isn't where we expected.
@@ -31,14 +31,14 @@ Browser extensions and userscripts change other people's websites. You ask for a
 
 So we built one. [Userscript Arena](https://anistark.github.io/userscript-arena/) has [55 requests](https://anistark.github.io/userscript-arena/explorer/tasks/) on four live sites: Wikipedia, GitHub, MDN and a Discourse forum. Thirteen models wrote scripts for them. A checker then opened the real site and did what a visitor does: reload, scroll, go back, open another page, arrive by a link. A run passes only if the edit is right every time.
 
-![The opening run going through seven checks: first load, reload, another thread, back, a jump along the timeline and a thread it never saw all pass, and arriving from a search fails because the box is showing](/images/posts/the-script-was-right-checks.gif)
+![The opening run going through seven checks: first load, reload, another thread, back, a jump along the timeline and a thread it never saw all pass, and arriving from a search fails because the box is showing](/images/posts/userscript-arena-checks.gif)
 *The run from the opening, check by check. See [how a run works](https://anistark.github.io/userscript-arena/#how) and [every run at this task](https://anistark.github.io/userscript-arena/explorer/tasks/hide-suggested/).*
 
 Each model worked in two ways. In one, it got a saved copy of the page. In the other, it could also test drafts on the live page, up to 20 times.
 
 ## The best models can do it, if they can test
 
-![Bar chart of runs that passed every check on 47 hard tasks. The top four models, Opus 5.6, Opus 5.5, Fable 5.2 and Sonnet 5.6, pass 71% from a saved copy and 88% when testing on the live page. The other nine pass 27% and 40%](/images/posts/the-script-was-right-testing.svg)
+![Bar chart of runs that passed every check on 47 hard tasks. The top four models, Opus 5.6, Opus 5.5, Fable 5.2 and Sonnet 5.6, pass 71% from a saved copy and 88% when testing on the live page. The other nine pass 27% and 40%](/images/posts/userscript-arena-testing.svg)
 *See [the answer in full](https://anistark.github.io/userscript-arena/#answer) and [each model's scores](https://anistark.github.io/userscript-arena/leaderboard/#board).*
 
 We drew the line between the groups after seeing the scores, at the widest gap. The weakest of the top four scored 76% on our main tasks overall. The next model scored 48%.
@@ -47,7 +47,7 @@ With testing, the top four between them solved every hard task at least once, in
 
 One Wikipedia task shows why testing helps. The request was to hide the sidebar and let the article fill the space. Hiding the sidebar is easy, but the text then stops at 948 pixels, held there by a layout rule that isn't in the saved copy. Working from the copy, 5 of 25 runs got past it. With the live page, 22 of 26 did.
 
-![A Wikipedia article. The sidebar disappears and the text widens from 857 to 948 pixels, where it hits a dashed line. On the live page the line goes away and the text reaches 1,077 pixels](/images/posts/the-script-was-right-wall.gif)
+![A Wikipedia article. The sidebar disappears and the text widens from 857 to 948 pixels, where it hits a dashed line. On the live page the line goes away and the text reaches 1,077 pixels](/images/posts/userscript-arena-wall.gif)
 *See [the trap and every run at this task](https://anistark.github.io/userscript-arena/explorer/tasks/width/).*
 
 ## Edits rarely break. They go missing.
@@ -63,7 +63,7 @@ We took every forum script that was right on first load and looked at that one s
 - Set to load on the **whole site**: 377 of 378 still worked when the visitor arrived from another page.
 - Set to anything **narrower**: 2 of 197 did.
 
-![Two grids of dots, one dot per script. Of 378 scripts set to load on the whole site, 377 still work when the visitor arrives from another page. Of 197 set to load on fewer pages, 2 do](/images/posts/the-script-was-right-dots.gif)
+![Two grids of dots, one dot per script. Of 378 scripts set to load on the whole site, 377 still work when the visitor arrives from another page. Of 197 set to load on fewer pages, 2 do](/images/posts/userscript-arena-dots.gif)
 *Every forum script that was right on first load. See [the other ways runs fail](https://anistark.github.io/userscript-arena/explorer/failure-modes/).*
 
 That one setting is expensive. If every run that failed only on arriving had passed, the other nine models would go from 40% to 56% with testing. The top four, who mostly get it right, would go from 88% to 91%.
