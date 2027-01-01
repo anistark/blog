@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="system-ui, sans-serif">
+  <title>Runs that passed every check on 47 hard tasks. Top four models: 71% from a saved copy, 88% when testing on the live page. Other nine models: 27% and 40%</title>
+  <style>
+    .bar { transform-box: fill-box; transform-origin: left center; animation: grow 1s cubic-bezier(.2,.7,.2,1) both; }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
+  </style>
+  <rect width="900" height="430" fill="#1a1a19"/>
+  <text x="60" y="48" font-size="20" font-weight="700" fill="#ffffff">Testing on the live page helps both groups</text>
+  <text x="60" y="74" font-size="15" fill="#c3c2b7">runs that passed every check, 47 hard tasks</text>
+  <rect x="60" y="94" width="12" height="12" rx="3" fill="#7d7c74"/><text x="80" y="105" font-size="14" fill="#c3c2b7">saved copy only</text>
+  <rect x="206" y="94" width="12" height="12" rx="3" fill="#3987e5"/><text x="226" y="105" font-size="14" fill="#c3c2b7">testing on the live page</text>
+  <line x1="310" y1="130" x2="310" y2="352" stroke="#2c2c2a"/><text x="310" y="374" font-size="13" fill="#96958b" text-anchor="middle">0%</text><line x1="435" y1="130" x2="435" y2="352" stroke="#2c2c2a"/><text x="435" y="374" font-size="13" fill="#96958b" text-anchor="middle">25%</text><line x1="560" y1="130" x2="560" y2="352" stroke="#2c2c2a"/><text x="560" y="374" font-size="13" fill="#96958b" text-anchor="middle">50%</text><line x1="685" y1="130" x2="685" y2="352" stroke="#2c2c2a"/><text x="685" y="374" font-size="13" fill="#96958b" text-anchor="middle">75%</text><line x1="810" y1="130" x2="810" y2="352" stroke="#2c2c2a"/><text x="810" y="374" font-size="13" fill="#96958b" text-anchor="middle">100%</text>
+  <text x="290" y="172" font-size="16" font-weight="600" fill="#ffffff" text-anchor="end">Top four models</text>
+  <text x="290" y="193" font-size="13" fill="#c3c2b7" text-anchor="end">Opus 5.6, Opus 5.5,</text>
+  <text x="290" y="211" font-size="13" fill="#c3c2b7" text-anchor="end">Fable 5.2, Sonnet 5.6</text>
+  <path class="bar" style="animation-delay:0s" d="M 310 158 h 351 a 4 4 0 0 1 4 4 v 14 a 4 4 0 0 1 -4 4 h -351 z" fill="#7d7c74"/><text x="677" y="175" font-size="17" font-weight="700" fill="#ffffff">71%</text>
+  <path class="bar" style="animation-delay:0.25s" d="M 310 184 h 436 a 4 4 0 0 1 4 4 v 14 a 4 4 0 0 1 -4 4 h -436 z" fill="#3987e5"/><text x="762" y="201" font-size="17" font-weight="700" fill="#ffffff">88%</text>
+  <text x="290" y="284" font-size="16" font-weight="600" fill="#ffffff" text-anchor="end">The other nine</text>
+  <path class="bar" style="animation-delay:0.1s" d="M 310 266 h 131 a 4 4 0 0 1 4 4 v 14 a 4 4 0 0 1 -4 4 h -131 z" fill="#7d7c74"/><text x="457" y="283" font-size="17" font-weight="700" fill="#ffffff">27%</text>
+  <path class="bar" style="animation-delay:0.35s" d="M 310 292 h 196 a 4 4 0 0 1 4 4 v 14 a 4 4 0 0 1 -4 4 h -196 z" fill="#3987e5"/><text x="522" y="309" font-size="17" font-weight="700" fill="#ffffff">40%</text>
+  <text x="60" y="408" font-size="13" fill="#96958b">Every model counts the same. The groups were drawn after seeing the scores, at the widest gap.</text>
+</svg>
